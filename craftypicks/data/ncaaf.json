@@ -1435,7 +1435,9 @@
       "away": "Kansas State Wildcats",
       "model": {
         "home_win_prob": 0.5836678351723673,
-        "away_win_prob": 0.4163321648276327
+        "away_win_prob": 0.4163321648276327,
+        "market_home_prob": 0.6750312469954812,
+        "disagreement": -9.1
       },
       "line_note": [
         "Spread: Iowa State Cyclones -4.5 · Total 52.5",
@@ -1450,21 +1452,21 @@
           "name": "Kansas State Wildcats",
           "color": "330a57",
           "rank": null,
-          "record": "4-7",
-          "games": 11,
+          "record": "4-8",
+          "games": 12,
           "fpi": 60,
           "power_rank": 60,
           "rank_label": "FPI",
           "stats": {
             "ats": [
               5,
-              5,
+              6,
               1
             ],
-            "pts": 29.09,
-            "opp": 26.91,
-            "giv": 1.09,
-            "tak": 0.82,
+            "pts": 28.33,
+            "opp": 27.83,
+            "giv": 1.17,
+            "tak": 0.75,
             "ypp": 5.8
           }
         },
@@ -1473,22 +1475,22 @@
           "name": "Iowa State Cyclones",
           "color": "ae192d",
           "rank": null,
-          "record": "5-6",
-          "games": 11,
+          "record": "6-6",
+          "games": 12,
           "fpi": 57,
           "power_rank": 57,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              4,
+              5,
               6,
               1
             ],
-            "pts": 29.18,
-            "opp": 29.18,
-            "giv": 1.18,
-            "tak": 1.09,
-            "ypp": 6.1
+            "pts": 29.92,
+            "opp": 28.42,
+            "giv": 1.08,
+            "tak": 1.17,
+            "ypp": 6.3
           }
         }
       },
@@ -1496,9 +1498,9 @@
         "side": "away",
         "team": "Kansas State Wildcats",
         "line": 4.5,
-        "cover": 0.5339,
-        "gap": 1.2,
-        "raw": 2.5,
+        "cover": 0.5231,
+        "gap": 0.8,
+        "raw": 1.7,
         "check": false,
         "tier": "pass",
         "stretch": 0.89
@@ -4439,8 +4441,8 @@
     }
   ],
   "summary": {
-    "graded": 165,
-    "pending": 41,
+    "graded": 166,
+    "pending": 40,
     "brier": 0.1852,
     "market_brier": null,
     "fpi_ats": [
@@ -6989,7 +6991,8 @@
       "p_home": 0.5795390056751288,
       "mkt_home": null,
       "spread_home": null,
-      "fpi_margin": 2.8100000000000005
+      "fpi_margin": 2.8100000000000005,
+      "home_won": true
     },
     {
       "event_id": "401869947",
