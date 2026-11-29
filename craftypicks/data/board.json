@@ -1,314 +1,38 @@
 {
- "generated_at": "2026-11-28T10:19:55-05:00",
- "date": "2026-11-28",
+ "generated_at": "2026-11-29T07:04:21-05:00",
+ "date": "2026-11-29",
  "leagues": {
   "ncaab": {
    "label": "NCAAB",
    "games": [
     {
-     "event_id": "espn-401920890",
-     "espn_id": "401920890",
+     "event_id": "espn-401923306",
+     "espn_id": "401923306",
      "league": "ncaab",
-     "commence_time": "2026-11-28T17:00Z",
-     "home": "Seton Hall Pirates",
-     "away": "Siena Saints",
-     "markets": {
-      "spreads": {
-       "point": -16.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 158.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.9402,
-      "away_win_prob": 0.0598,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       81.3,
-       64.2
-      ],
-      "margin": 17.1,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Siena Saints",
-      "line": 16.5,
-      "cover": 0.5089,
-      "gap": 0.3,
-      "raw": 0.6,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 3,
-       "l": 1,
-       "streak": "L1",
-       "l10_w": 3,
-       "l10_l": 1
-      },
-      "away_form": {
-       "w": 3,
-       "l": 2,
-       "streak": "L1",
-       "l10_w": 3,
-       "l10_l": 2
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401920849",
-     "espn_id": "401920849",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T17:00Z",
-     "home": "St. Thomas Tommies",
-     "away": "Princeton Tigers",
+     "commence_time": "2026-11-29T17:00Z",
+     "home": "Maine Black Bears",
+     "away": "Niagara Purple Eagles",
      "markets": {
       "spreads": {
        "point": -2.5,
        "side_a": "home"
       },
       "totals": {
-       "point": 143.5
+       "point": 137.5
       }
      },
      "model": {
-      "home_win_prob": 0.5234,
-      "away_win_prob": 0.4766,
+      "home_win_prob": 0.6438,
+      "away_win_prob": 0.3562,
       "market_home_prob": null,
       "disagreement": null,
       "suspect": false,
       "source": "bpi",
       "proj": [
-       77.0,
-       76.3
+       71.5,
+       67.4
       ],
-      "margin": 0.6,
-      "edge": 0.0,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Princeton Tigers",
-      "line": 2.5,
-      "cover": 0.528,
-      "gap": 0.8,
-      "raw": 1.6,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401918961",
-     "espn_id": "401918961",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T17:00Z",
-     "home": "NC State Wolfpack",
-     "away": "Elon Phoenix",
-     "markets": {
-      "spreads": {
-       "point": -20.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 149.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.9607,
-      "away_win_prob": 0.0393,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       85.9,
-       66.6
-      ],
-      "margin": 19.4,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Elon Phoenix",
-      "line": 20.5,
-      "cover": 0.5283,
-      "gap": 1.0,
-      "raw": 2.0,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 5,
-       "l": 0,
-       "streak": "W5",
-       "l10_w": 5,
-       "l10_l": 0
-      },
-      "away_form": {
-       "w": 2,
-       "l": 3,
-       "streak": "L3",
-       "l10_w": 2,
-       "l10_l": 3
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401927389",
-     "espn_id": "401927389",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T18:00Z",
-     "home": "Northern Iowa Panthers",
-     "away": "Robert Morris Colonials",
-     "markets": {
-      "spreads": {
-       "point": -6.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 147.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.647,
-      "away_win_prob": 0.353,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       77.1,
-       73.0
-      ],
-      "margin": 4.2,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Robert Morris Colonials",
-      "line": 6.5,
-      "cover": 0.5266,
-      "gap": 0.8,
-      "raw": 1.6,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 2,
-       "l": 3,
-       "streak": "W1",
-       "l10_w": 2,
-       "l10_l": 3
-      },
-      "away_form": {
-       "w": 0,
-       "l": 3,
-       "streak": "L3",
-       "l10_w": 0,
-       "l10_l": 3
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401926212",
-     "espn_id": "401926212",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T18:00Z",
-     "home": "Purdue Fort Wayne Mastodons",
-     "away": "Wofford Terriers",
-     "markets": {
-      "spreads": {
-       "point": -2.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 154.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.689,
-      "away_win_prob": 0.311,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       80.9,
-       75.4
-      ],
-      "margin": 5.4,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Purdue Fort Wayne Mastodons",
-      "line": -2.5,
-      "cover": 0.5732,
-      "gap": 2.1,
-      "raw": 4.2,
-      "check": false,
-      "tier": "lean",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401921414",
-     "espn_id": "401921414",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T18:00Z",
-     "home": "Radford Highlanders",
-     "away": "Hampton Pirates",
-     "markets": {
-      "spreads": {
-       "point": -2.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 133.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.7058,
-      "away_win_prob": 0.2942,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       73.7,
-       67.8
-      ],
-      "margin": 6.0,
+      "margin": 4.1,
       "edge": 0.0,
       "ev_home": null,
       "ev_away": null
@@ -316,61 +40,61 @@
      "line_source": "espn",
      "ats": {
       "side": "home",
-      "team": "Radford Highlanders",
+      "team": "Maine Black Bears",
       "line": -2.5,
-      "cover": 0.5559,
-      "gap": 1.6,
-      "raw": 3.2,
+      "cover": 0.542,
+      "gap": 1.2,
+      "raw": 2.4,
       "check": false,
       "tier": "pass",
-      "stretch": 1.11
+      "stretch": 1.14
      },
      "detail": {
       "home_form": {
+       "w": 1,
+       "l": 4,
+       "streak": "L3",
+       "l10_w": 1,
+       "l10_l": 4
+      },
+      "away_form": {
        "w": 0,
        "l": 4,
        "streak": "L4",
        "l10_w": 0,
        "l10_l": 4
       },
-      "away_form": {
-       "w": 0,
-       "l": 3,
-       "streak": "L3",
-       "l10_w": 0,
-       "l10_l": 3
-      },
       "series": []
      }
     },
     {
-     "event_id": "espn-401920775",
-     "espn_id": "401920775",
+     "event_id": "espn-401920776",
+     "espn_id": "401920776",
      "league": "ncaab",
-     "commence_time": "2026-11-28T18:00Z",
+     "commence_time": "2026-11-29T17:00Z",
      "home": "Colgate Raiders",
-     "away": "Vermont Catamounts",
+     "away": "Merrimack Warriors",
      "markets": {
       "spreads": {
-       "point": -3.5,
+       "point": -1.5,
        "side_a": "home"
       },
       "totals": {
-       "point": 141.5
+       "point": 128.5
       }
      },
      "model": {
-      "home_win_prob": 0.6413,
-      "away_win_prob": 0.3587,
+      "home_win_prob": 0.6373,
+      "away_win_prob": 0.3627,
       "market_home_prob": null,
       "disagreement": null,
       "suspect": false,
       "source": "bpi",
       "proj": [
-       80.1,
-       76.1
+       76.1,
+       72.2
       ],
-      "margin": 4.0,
+      "margin": 3.9,
       "edge": 0.0,
       "ev_home": null,
       "ev_away": null
@@ -379,13 +103,13 @@
      "ats": {
       "side": "home",
       "team": "Colgate Raiders",
-      "line": -3.5,
-      "cover": 0.5035,
-      "gap": 0.1,
-      "raw": 0.2,
+      "line": -1.5,
+      "cover": 0.5584,
+      "gap": 1.6,
+      "raw": 3.3,
       "check": false,
       "tier": "pass",
-      "stretch": 1.11
+      "stretch": 1.14
      },
      "detail": {
       "home_form": {
@@ -397,301 +121,42 @@
       },
       "away_form": {
        "w": 1,
-       "l": 3,
+       "l": 4,
        "streak": "L2",
        "l10_w": 1,
-       "l10_l": 3
+       "l10_l": 4
       },
       "series": []
      }
     },
     {
-     "event_id": "espn-401920310",
-     "espn_id": "401920310",
+     "event_id": "espn-401911189",
+     "espn_id": "401911189",
      "league": "ncaab",
-     "commence_time": "2026-11-28T18:00Z",
-     "home": "Georgia Tech Yellow Jackets",
-     "away": "Alcorn State Braves",
+     "commence_time": "2026-11-29T18:00Z",
+     "home": "Dayton Flyers",
+     "away": "Memphis Tigers",
      "markets": {
       "spreads": {
-       "point": -26.5,
+       "point": 6.5,
        "side_a": "home"
       },
       "totals": {
-       "point": 162.5
+       "point": 152.5
       }
      },
      "model": {
-      "home_win_prob": 0.9649,
-      "away_win_prob": 0.0351,
+      "home_win_prob": 0.2535,
+      "away_win_prob": 0.7465,
       "market_home_prob": null,
       "disagreement": null,
       "suspect": false,
       "source": "bpi",
       "proj": [
-       83.2,
-       63.3
+       72.5,
+       79.8
       ],
-      "margin": 19.9,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Alcorn State Braves",
-      "line": 26.5,
-      "cover": 0.5478,
-      "gap": 1.8,
-      "raw": 3.6,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401911395",
-     "espn_id": "401911395",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T18:00Z",
-     "home": "Gardner-Webb Runnin' Bulldogs",
-     "away": "North Carolina Central Eagles",
-     "markets": {
-      "spreads": {
-       "point": -2.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 135.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.4377,
-      "away_win_prob": 0.5623,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       72.7,
-       74.4
-      ],
-      "margin": -1.7,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "North Carolina Central Eagles",
-      "line": 2.5,
-      "cover": 0.6108,
-      "gap": 3.2,
-      "raw": 6.4,
-      "check": false,
-      "tier": "lean",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401926757",
-     "espn_id": "401926757",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T18:30Z",
-     "home": "Pepperdine Waves",
-     "away": "Lehigh Mountain Hawks",
-     "markets": {
-      "spreads": {
-       "point": -10.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 146.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.7396,
-      "away_win_prob": 0.2604,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       77.1,
-       70.0
-      ],
-      "margin": 7.1,
-      "edge": 0.0,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Lehigh Mountain Hawks",
-      "line": 10.5,
-      "cover": 0.5127,
-      "gap": 0.4,
-      "raw": 0.8,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 0,
-       "l": 2,
-       "streak": "L2",
-       "l10_w": 0,
-       "l10_l": 2
-      },
-      "away_form": {
-       "w": 3,
-       "l": 2,
-       "streak": "W2",
-       "l10_w": 3,
-       "l10_l": 2
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401924779",
-     "espn_id": "401924779",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "Morgan State Bears",
-     "away": "Manhattan Jaspers",
-     "markets": {
-      "spreads": {
-       "point": -2.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 149.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.6025,
-      "away_win_prob": 0.3975,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       72.4,
-       69.6
-      ],
-      "margin": 2.9,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Morgan State Bears",
-      "line": -2.5,
-      "cover": 0.5767,
-      "gap": 2.2,
-      "raw": 4.4,
-      "check": false,
-      "tier": "lean",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401922224",
-     "espn_id": "401922224",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "Columbia Lions",
-     "away": "North Florida Ospreys",
-     "markets": {
-      "spreads": {
-       "point": -13.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 156.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.9113,
-      "away_win_prob": 0.0887,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       79.0,
-       64.2
-      ],
-      "margin": 14.8,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Columbia Lions",
-      "line": -13.5,
-      "cover": 0.5337,
-      "gap": 1.1,
-      "raw": 2.2,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 3,
-       "l": 1,
-       "streak": "W3",
-       "l10_w": 3,
-       "l10_l": 1
-      },
-      "away_form": {
-       "w": 1,
-       "l": 3,
-       "streak": "L3",
-       "l10_w": 1,
-       "l10_l": 3
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401921245",
-     "espn_id": "401921245",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "Navy Midshipmen",
-     "away": "Central Connecticut Blue Devils",
-     "markets": {
-      "spreads": {
-       "point": 1.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 126.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.5067,
-      "away_win_prob": 0.4933,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       73.4,
-       73.3
-      ],
-      "margin": 0.2,
+      "margin": -7.3,
       "edge": 0.0,
       "ev_home": null,
       "ev_away": null
@@ -699,228 +164,14 @@
      "line_source": "espn",
      "ats": {
       "side": "home",
-      "team": "Navy Midshipmen",
-      "line": 1.5,
-      "cover": 0.5373,
-      "gap": 1.1,
-      "raw": 2.1,
+      "team": "Dayton Flyers",
+      "line": 6.5,
+      "cover": 0.5067,
+      "gap": 0.2,
+      "raw": 0.4,
       "check": false,
       "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401921158",
-     "espn_id": "401921158",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "North Carolina A&T Aggies",
-     "away": "Delaware State Hornets",
-     "markets": {
-      "spreads": {
-       "point": -10.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 140.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.7855,
-      "away_win_prob": 0.2145,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       75.6,
-       66.9
-      ],
-      "margin": 8.7,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Delaware State Hornets",
-      "line": 10.5,
-      "cover": 0.5285,
-      "gap": 0.9,
-      "raw": 1.8,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401921031",
-     "espn_id": "401921031",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "UNC Asheville Bulldogs",
-     "away": "Georgia Southern Eagles",
-     "markets": {
-      "spreads": {
-       "point": 1.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 157.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.5728,
-      "away_win_prob": 0.4272,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       76.1,
-       74.1
-      ],
-      "margin": 2.0,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "UNC Asheville Bulldogs",
-      "line": 1.5,
-      "cover": 0.5619,
-      "gap": 1.8,
-      "raw": 3.5,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 1,
-       "l": 4,
-       "streak": "L2",
-       "l10_w": 1,
-       "l10_l": 4
-      },
-      "away_form": {
-       "w": 1,
-       "l": 4,
-       "streak": "L4",
-       "l10_w": 1,
-       "l10_l": 4
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401920977",
-     "espn_id": "401920977",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "Chattanooga Mocs",
-     "away": "Troy Trojans",
-     "markets": {
-      "spreads": {
-       "point": -5.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 146.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.6225,
-      "away_win_prob": 0.3775,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       78.9,
-       75.4
-      ],
-      "margin": 3.4,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Chattanooga Mocs",
-      "line": -5.5,
-      "cover": 0.5017,
-      "gap": 0.1,
-      "raw": 0.1,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 2,
-       "l": 2,
-       "streak": "W2",
-       "l10_w": 2,
-       "l10_l": 2
-      },
-      "away_form": {
-       "w": 2,
-       "l": 3,
-       "streak": "W1",
-       "l10_w": 2,
-       "l10_l": 3
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401920859",
-     "espn_id": "401920859",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "Marshall Thundering Herd",
-     "away": "East Texas A&M Lions",
-     "markets": {
-      "spreads": {
-       "point": -7.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 146.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.8252,
-      "away_win_prob": 0.1748,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       76.3,
-       66.0
-      ],
-      "margin": 10.3,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Marshall Thundering Herd",
-      "line": -7.5,
-      "cover": 0.5378,
-      "gap": 1.1,
-      "raw": 2.3,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
+      "stretch": 1.14
      },
      "detail": {
       "home_form": {
@@ -932,235 +183,21 @@
       },
       "away_form": {
        "w": 3,
-       "l": 2,
-       "streak": "L1",
-       "l10_w": 3,
-       "l10_l": 2
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401920728",
-     "espn_id": "401920728",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "Iowa Hawkeyes",
-     "away": "Prairie View A&M Panthers",
-     "markets": {
-      "spreads": {
-       "point": -33.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 137.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.99,
-      "away_win_prob": 0.01,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       89.5,
-       59.2
-      ],
-      "margin": 30.3,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Prairie View A&M Panthers",
-      "line": 33.5,
-      "cover": 0.5571,
-      "gap": 2.3,
-      "raw": 4.6,
-      "check": false,
-      "tier": "lean",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401920415",
-     "espn_id": "401920415",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "High Point Panthers",
-     "away": "The Citadel Bulldogs",
-     "markets": {
-      "spreads": {
-       "point": -26.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 143.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.9737,
-      "away_win_prob": 0.0263,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       83.5,
-       62.2
-      ],
-      "margin": 21.3,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "The Citadel Bulldogs",
-      "line": 26.5,
-      "cover": 0.6308,
-      "gap": 5.0,
-      "raw": 10.0,
-      "check": true,
-      "tier": "check",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 5,
-       "l": 0,
-       "streak": "W5",
-       "l10_w": 5,
-       "l10_l": 0
-      },
-      "away_form": {
-       "w": 1,
-       "l": 2,
-       "streak": "L1",
-       "l10_w": 1,
-       "l10_l": 2
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401920350",
-     "espn_id": "401920350",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "Presbyterian Blue Hose",
-     "away": "Sacramento State Hornets",
-     "markets": {
-      "spreads": {
-       "point": -2.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 156.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.6322,
-      "away_win_prob": 0.3678,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       75.5,
-       71.8
-      ],
-      "margin": 3.7,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Presbyterian Blue Hose",
-      "line": -2.5,
-      "cover": 0.528,
-      "gap": 0.8,
-      "raw": 1.6,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401920077",
-     "espn_id": "401920077",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "George Mason Patriots",
-     "away": "Marist Red Foxes",
-     "markets": {
-      "spreads": {
-       "point": -21.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 130.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.9136,
-      "away_win_prob": 0.0864,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       78.0,
-       63.0
-      ],
-      "margin": 15.0,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Marist Red Foxes",
-      "line": 21.5,
-      "cover": 0.5863,
-      "gap": 3.1,
-      "raw": 6.2,
-      "check": false,
-      "tier": "lean",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 4,
        "l": 1,
        "streak": "W1",
-       "l10_w": 4,
+       "l10_w": 3,
        "l10_l": 1
-      },
-      "away_form": {
-       "w": 2,
-       "l": 3,
-       "streak": "W1",
-       "l10_w": 2,
-       "l10_l": 3
       },
       "series": []
      }
     },
     {
-     "event_id": "espn-401919787",
-     "espn_id": "401919787",
+     "event_id": "espn-401927392",
+     "espn_id": "401927392",
      "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "Niagara Purple Eagles",
-     "away": "Le Moyne Dolphins",
+     "commence_time": "2026-11-29T18:00Z",
+     "home": "Massachusetts Minutemen",
+     "away": "Loyola Chicago Ramblers",
      "markets": {
       "spreads": {
        "point": 1.5,
@@ -1171,124 +208,17 @@
       }
      },
      "model": {
-      "home_win_prob": 0.3999,
-      "away_win_prob": 0.6001,
+      "home_win_prob": 0.5448,
+      "away_win_prob": 0.4552,
       "market_home_prob": null,
       "disagreement": null,
       "suspect": false,
       "source": "bpi",
       "proj": [
-       70.5,
-       73.3
+       71.7,
+       70.5
       ],
-      "margin": -2.8,
-      "edge": 0.0,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Le Moyne Dolphins",
-      "line": -1.5,
-      "cover": 0.5532,
-      "gap": 1.5,
-      "raw": 3.0,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 0,
-       "l": 4,
-       "streak": "L4",
-       "l10_w": 0,
-       "l10_l": 4
-      },
-      "away_form": {
-       "w": 1,
-       "l": 3,
-       "streak": "L1",
-       "l10_w": 1,
-       "l10_l": 3
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401919736",
-     "espn_id": "401919736",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "Bradley Braves",
-     "away": "Chicago State Cougars",
-     "markets": {
-      "spreads": {
-       "point": -14.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 129.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.8859,
-      "away_win_prob": 0.1141,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       79.5,
-       66.3
-      ],
-      "margin": 13.3,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Chicago State Cougars",
-      "line": 14.5,
-      "cover": 0.503,
-      "gap": 0.1,
-      "raw": 0.2,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401911202",
-     "espn_id": "401911202",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "Harvard Crimson",
-     "away": "Fordham Rams",
-     "markets": {
-      "spreads": {
-       "point": 2.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 140.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.435,
-      "away_win_prob": 0.565,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       70.1,
-       71.9
-      ],
-      "margin": -1.8,
+      "margin": 1.2,
       "edge": 3.5,
       "ev_home": null,
       "ev_away": null
@@ -1296,105 +226,26 @@
      "line_source": "espn",
      "ats": {
       "side": "home",
-      "team": "Harvard Crimson",
-      "line": 2.5,
-      "cover": 0.514,
-      "gap": 0.4,
-      "raw": 0.8,
+      "team": "Massachusetts Minutemen",
+      "line": 1.5,
+      "cover": 0.5619,
+      "gap": 1.8,
+      "raw": 3.5,
       "check": false,
       "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 0,
-       "l": 4,
-       "streak": "L4",
-       "l10_w": 0,
-       "l10_l": 4
-      },
-      "away_form": {
-       "w": 4,
-       "l": 1,
-       "streak": "W4",
-       "l10_w": 4,
-       "l10_l": 1
-      },
-      "series": []
+      "stretch": 1.14
      }
     },
     {
-     "event_id": "espn-401911031",
-     "espn_id": "401911031",
+     "event_id": "espn-401921415",
+     "espn_id": "401921415",
      "league": "ncaab",
-     "commence_time": "2026-11-28T19:00Z",
-     "home": "Southern Indiana Screaming Eagles",
-     "away": "Ball State Cardinals",
+     "commence_time": "2026-11-29T18:00Z",
+     "home": "UMass Lowell River Hawks",
+     "away": "Radford Highlanders",
      "markets": {
       "spreads": {
-       "point": 3.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 138.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.4206,
-      "away_win_prob": 0.5794,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       69.6,
-       71.8
-      ],
-      "margin": -2.2,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Southern Indiana Screaming Eagles",
-      "line": 3.5,
-      "cover": 0.5346,
-      "gap": 1.0,
-      "raw": 2.0,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 0,
-       "l": 4,
-       "streak": "L4",
-       "l10_w": 0,
-       "l10_l": 4
-      },
-      "away_form": {
-       "w": 0,
-       "l": 4,
-       "streak": "L4",
-       "l10_w": 0,
-       "l10_l": 4
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401929048",
-     "espn_id": "401929048",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T20:00Z",
-     "home": "Coastal Carolina Chanticleers",
-     "away": "Western Illinois Leathernecks",
-     "markets": {
-      "spreads": {
-       "point": -10.5,
+       "point": -1.5,
        "side_a": "home"
       },
       "totals": {
@@ -1402,40 +253,40 @@
       }
      },
      "model": {
-      "home_win_prob": 0.7954,
-      "away_win_prob": 0.2046,
+      "home_win_prob": 0.53,
+      "away_win_prob": 0.47,
       "market_home_prob": null,
       "disagreement": null,
       "suspect": false,
       "source": "bpi",
       "proj": [
-       73.8,
-       64.7
+       71.7,
+       70.8
       ],
-      "margin": 9.1,
-      "edge": 3.5,
+      "margin": 0.8,
+      "edge": 0.0,
       "ev_home": null,
       "ev_away": null
      },
      "line_source": "espn",
      "ats": {
-      "side": "away",
-      "team": "Western Illinois Leathernecks",
-      "line": 10.5,
-      "cover": 0.5538,
-      "gap": 1.7,
-      "raw": 3.4,
+      "side": "home",
+      "team": "UMass Lowell River Hawks",
+      "line": -1.5,
+      "cover": 0.5195,
+      "gap": 0.6,
+      "raw": 1.1,
       "check": false,
       "tier": "pass",
-      "stretch": 1.11
+      "stretch": 1.14
      },
      "detail": {
       "home_form": {
-       "w": 1,
-       "l": 3,
-       "streak": "L1",
-       "l10_w": 1,
-       "l10_l": 3
+       "w": 3,
+       "l": 1,
+       "streak": "W1",
+       "l10_w": 3,
+       "l10_l": 1
       },
       "away_form": {
        "w": 0,
@@ -1448,539 +299,15 @@
      }
     },
     {
-     "event_id": "espn-401928848",
-     "espn_id": "401928848",
+     "event_id": "espn-401920238",
+     "espn_id": "401920238",
      "league": "ncaab",
-     "commence_time": "2026-11-28T20:00Z",
-     "home": "Valparaiso Beacons",
-     "away": "Toledo Rockets",
+     "commence_time": "2026-11-29T18:00Z",
+     "home": "App State Mountaineers",
+     "away": "Dartmouth Big Green",
      "markets": {
       "spreads": {
-       "point": -4.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 152.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.6544,
-      "away_win_prob": 0.3456,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       76.5,
-       72.1
-      ],
-      "margin": 4.4,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Valparaiso Beacons",
-      "line": -4.5,
-      "cover": 0.5392,
-      "gap": 1.1,
-      "raw": 2.3,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 2,
-       "l": 1,
-       "streak": "L1",
-       "l10_w": 2,
-       "l10_l": 1
-      },
-      "away_form": {
-       "w": 2,
-       "l": 3,
-       "streak": "W1",
-       "l10_w": 2,
-       "l10_l": 3
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401926796",
-     "espn_id": "401926796",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T20:00Z",
-     "home": "UNC Wilmington Seahawks",
-     "away": "Liberty Flames",
-     "markets": {
-      "spreads": {
-       "point": -4.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 148.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.6004,
-      "away_win_prob": 0.3996,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       78.9,
-       76.1
-      ],
-      "margin": 2.8,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "UNC Wilmington Seahawks",
-      "line": -4.5,
-      "cover": 0.5103,
-      "gap": 0.3,
-      "raw": 0.6,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 2,
-       "l": 1,
-       "streak": "L1",
-       "l10_w": 2,
-       "l10_l": 1
-      },
-      "away_form": {
-       "w": 2,
-       "l": 1,
-       "streak": "W2",
-       "l10_w": 2,
-       "l10_l": 1
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401926229",
-     "espn_id": "401926229",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T20:00Z",
-     "home": "New Mexico State Aggies",
-     "away": "Denver Pioneers",
-     "markets": {
-      "spreads": {
-       "point": -3.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 139.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.6012,
-      "away_win_prob": 0.3988,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       76.9,
-       74.0
-      ],
-      "margin": 2.8,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Denver Pioneers",
-      "line": 3.5,
-      "cover": 0.5242,
-      "gap": 0.7,
-      "raw": 1.4,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401924913",
-     "espn_id": "401924913",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T20:00Z",
-     "home": "UNLV Rebels",
-     "away": "UT Rio Grande Valley Vaqueros",
-     "markets": {
-      "spreads": {
-       "point": -10.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 149.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.8592,
-      "away_win_prob": 0.1408,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       78.9,
-       67.1
-      ],
-      "margin": 11.8,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "UT Rio Grande Valley Vaqueros",
-      "line": 10.5,
-      "cover": 0.5412,
-      "gap": 1.3,
-      "raw": 2.6,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 3,
-       "l": 2,
-       "streak": "L2",
-       "l10_w": 3,
-       "l10_l": 2
-      },
-      "away_form": {
-       "w": 1,
-       "l": 2,
-       "streak": "L2",
-       "l10_w": 1,
-       "l10_l": 2
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401921009",
-     "espn_id": "401921009",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T20:00Z",
-     "home": "Kansas City Roos",
-     "away": "Southeast Missouri State Redhawks",
-     "markets": {
-      "spreads": {
-       "point": -2.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 146.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.6221,
-      "away_win_prob": 0.3779,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       74.4,
-       70.9
-      ],
-      "margin": 3.4,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Southeast Missouri State Redhawks",
-      "line": 2.5,
-      "cover": 0.5035,
-      "gap": 0.1,
-      "raw": 0.2,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401920917",
-     "espn_id": "401920917",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T20:00Z",
-     "home": "Eastern Illinois Panthers",
-     "away": "Northern Illinois Huskies",
-     "markets": {
-      "spreads": {
-       "point": 10.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 139.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.262,
-      "away_win_prob": 0.738,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       72.2,
-       79.3
-      ],
-      "margin": -7.0,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Eastern Illinois Panthers",
-      "line": 10.5,
-      "cover": 0.5412,
-      "gap": 1.3,
-      "raw": 2.6,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 0,
-       "l": 5,
-       "streak": "L5",
-       "l10_w": 0,
-       "l10_l": 5
-      },
-      "away_form": {
-       "w": 2,
-       "l": 3,
-       "streak": "L1",
-       "l10_w": 2,
-       "l10_l": 3
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401911312",
-     "espn_id": "401911312",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T20:00Z",
-     "home": "Air Force Falcons",
-     "away": "Brown Bears",
-     "markets": {
-      "spreads": {
-       "point": -2.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 159.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.473,
-      "away_win_prob": 0.527,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       72.4,
-       73.1
-      ],
-      "margin": -0.7,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Brown Bears",
-      "line": 2.5,
-      "cover": 0.5438,
-      "gap": 1.2,
-      "raw": 2.5,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 2,
-       "l": 2,
-       "streak": "L1",
-       "l10_w": 2,
-       "l10_l": 2
-      },
-      "away_form": {
-       "w": 2,
-       "l": 4,
-       "streak": "W1",
-       "l10_w": 2,
-       "l10_l": 4
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401929172",
-     "espn_id": "401929172",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T20:30Z",
-     "home": "Boise State Broncos",
-     "away": "North Texas Mean Green",
-     "markets": {
-      "spreads": {
-       "point": -4.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 153.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.623,
-      "away_win_prob": 0.377,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       75.4,
-       71.9
-      ],
-      "margin": 3.4,
-      "edge": 0.0,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "North Texas Mean Green",
-      "line": 4.5,
-      "cover": 0.5188,
-      "gap": 0.6,
-      "raw": 1.1,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 2,
-       "l": 1,
-       "streak": "L1",
-       "l10_w": 2,
-       "l10_l": 1
-      },
-      "away_form": {
-       "w": 2,
-       "l": 1,
-       "streak": "W1",
-       "l10_w": 2,
-       "l10_l": 1
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401924811",
-     "espn_id": "401924811",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T20:30Z",
-     "home": "Hofstra Pride",
-     "away": "Merrimack Warriors",
-     "markets": {
-      "spreads": {
-       "point": -1.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 124.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.6403,
-      "away_win_prob": 0.3597,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       73.2,
-       69.2
-      ],
-      "margin": 4.0,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Hofstra Pride",
-      "line": -1.5,
-      "cover": 0.5514,
-      "gap": 1.4,
-      "raw": 2.9,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 1,
-       "l": 3,
-       "streak": "L1",
-       "l10_w": 1,
-       "l10_l": 3
-      },
-      "away_form": {
-       "w": 1,
-       "l": 4,
-       "streak": "L2",
-       "l10_w": 1,
-       "l10_l": 4
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401911032",
-     "espn_id": "401911032",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T20:30Z",
-     "home": "Buffalo Bulls",
-     "away": "Towson Tigers",
-     "markets": {
-      "spreads": {
-       "point": 3.5,
+       "point": -8.5,
        "side_a": "home"
       },
       "totals": {
@@ -1988,248 +315,17 @@
       }
      },
      "model": {
-      "home_win_prob": 0.3788,
-      "away_win_prob": 0.6212,
+      "home_win_prob": 0.8411,
+      "away_win_prob": 0.1589,
       "market_home_prob": null,
       "disagreement": null,
       "suspect": false,
       "source": "bpi",
       "proj": [
-       69.1,
-       72.5
+       78.1,
+       67.1
       ],
-      "margin": -3.4,
-      "edge": 0.0,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Buffalo Bulls",
-      "line": 3.5,
-      "cover": 0.5294,
-      "gap": 0.8,
-      "raw": 1.7,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 1,
-       "l": 2,
-       "streak": "W1",
-       "l10_w": 1,
-       "l10_l": 2
-      },
-      "away_form": {
-       "w": 3,
-       "l": 3,
-       "streak": "L1",
-       "l10_w": 3,
-       "l10_l": 3
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401926218",
-     "espn_id": "401926218",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T21:00Z",
-     "home": "Eastern Kentucky Colonels",
-     "away": "Tennessee Tech Golden Eagles",
-     "markets": {
-      "spreads": {
-       "point": 5.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 169.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.4381,
-      "away_win_prob": 0.5619,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       74.3,
-       76.0
-      ],
-      "margin": -1.7,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Eastern Kentucky Colonels",
-      "line": 5.5,
-      "cover": 0.5919,
-      "gap": 2.8,
-      "raw": 5.5,
-      "check": false,
-      "tier": "lean",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 1,
-       "l": 1,
-       "streak": "W1",
-       "l10_w": 1,
-       "l10_l": 1
-      },
-      "away_form": {
-       "w": 2,
-       "l": 2,
-       "streak": "W1",
-       "l10_w": 2,
-       "l10_l": 2
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401925033",
-     "espn_id": "401925033",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T21:00Z",
-     "home": "Louisiana Ragin' Cajuns",
-     "away": "McNeese Cowboys",
-     "markets": {
-      "spreads": {
-       "point": 7.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 136.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.341,
-      "away_win_prob": 0.659,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       71.0,
-       75.5
-      ],
-      "margin": -4.5,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Louisiana Ragin' Cajuns",
-      "line": 7.5,
-      "cover": 0.5411,
-      "gap": 1.2,
-      "raw": 2.5,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 0,
-       "l": 3,
-       "streak": "L3",
-       "l10_w": 0,
-       "l10_l": 3
-      },
-      "away_form": {
-       "w": 1,
-       "l": 1,
-       "streak": "L1",
-       "l10_w": 1,
-       "l10_l": 1
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401920924",
-     "espn_id": "401920924",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T21:00Z",
-     "home": "Mount St. Mary's Mountaineers",
-     "away": "Drexel Dragons",
-     "markets": {
-      "spreads": {
-       "point": 4.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 137.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.3903,
-      "away_win_prob": 0.6097,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       70.7,
-       73.7
-      ],
-      "margin": -3.1,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Mount St. Mary's Mountaineers",
-      "line": 4.5,
-      "cover": 0.5273,
-      "gap": 0.8,
-      "raw": 1.6,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401920906",
-     "espn_id": "401920906",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T21:00Z",
-     "home": "Stony Brook Seawolves",
-     "away": "Delaware Blue Hens",
-     "markets": {
-      "spreads": {
-       "point": -5.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 136.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.6392,
-      "away_win_prob": 0.3608,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       73.6,
-       69.7
-      ],
-      "margin": 3.9,
+      "margin": 11.0,
       "edge": 3.5,
       "ev_home": null,
       "ev_away": null
@@ -2237,392 +333,26 @@
      "line_source": "espn",
      "ats": {
       "side": "away",
-      "team": "Delaware Blue Hens",
-      "line": 5.5,
-      "cover": 0.5017,
+      "team": "Dartmouth Big Green",
+      "line": 8.5,
+      "cover": 0.5033,
       "gap": 0.1,
-      "raw": 0.1,
+      "raw": 0.2,
       "check": false,
       "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 0,
-       "l": 2,
-       "streak": "L2",
-       "l10_w": 0,
-       "l10_l": 2
-      },
-      "away_form": {
-       "w": 1,
-       "l": 2,
-       "streak": "W1",
-       "l10_w": 1,
-       "l10_l": 2
-      },
-      "series": []
+      "stretch": 1.14
      }
     },
     {
-     "event_id": "espn-401920436",
-     "espn_id": "401920436",
+     "event_id": "espn-401920280",
+     "espn_id": "401920280",
      "league": "ncaab",
-     "commence_time": "2026-11-28T21:00Z",
-     "home": "Utah Valley Wolverines",
-     "away": "San Jos\u00e9 State Spartans",
+     "commence_time": "2026-11-29T18:30Z",
+     "home": "UIC Flames",
+     "away": "Canisius Golden Griffins",
      "markets": {
       "spreads": {
-       "point": -6.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 153.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.7577,
-      "away_win_prob": 0.2423,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       81.3,
-       73.7
-      ],
-      "margin": 7.7,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Utah Valley Wolverines",
-      "line": -6.5,
-      "cover": 0.5167,
-      "gap": 0.5,
-      "raw": 1.0,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401917954",
-     "espn_id": "401917954",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T21:00Z",
-     "home": "Furman Paladins",
-     "away": "Austin Peay Governors",
-     "markets": {
-      "spreads": {
-       "point": -7.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 150.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.8522,
-      "away_win_prob": 0.1478,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       76.9,
-       65.4
-      ],
-      "margin": 11.5,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Furman Paladins",
-      "line": -7.5,
-      "cover": 0.5688,
-      "gap": 2.1,
-      "raw": 4.2,
-      "check": false,
-      "tier": "lean",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 4,
-       "l": 1,
-       "streak": "W1",
-       "l10_w": 4,
-       "l10_l": 1
-      },
-      "away_form": {
-       "w": 0,
-       "l": 2,
-       "streak": "L2",
-       "l10_w": 0,
-       "l10_l": 2
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401917549",
-     "espn_id": "401917549",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T21:00Z",
-     "home": "San Diego Toreros",
-     "away": "Northern Colorado Bears",
-     "markets": {
-      "spreads": {
-       "point": -13.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 146.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.7725,
-      "away_win_prob": 0.2275,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       77.7,
-       69.5
-      ],
-      "margin": 8.2,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Northern Colorado Bears",
-      "line": 13.5,
-      "cover": 0.5806,
-      "gap": 2.6,
-      "raw": 5.3,
-      "check": false,
-      "tier": "lean",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401912214",
-     "espn_id": "401912214",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T21:00Z",
-     "home": "American University Eagles",
-     "away": "UMass Lowell River Hawks",
-     "markets": {
-      "spreads": {
-       "point": -4.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 142.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.6216,
-      "away_win_prob": 0.3784,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       74.2,
-       70.8
-      ],
-      "margin": 3.4,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "UMass Lowell River Hawks",
-      "line": 4.5,
-      "cover": 0.5443,
-      "gap": 1.3,
-      "raw": 2.6,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401923305",
-     "espn_id": "401923305",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T21:30Z",
-     "home": "Lafayette Leopards",
-     "away": "Maine Black Bears",
-     "markets": {
-      "spreads": {
-       "point": -7.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 134.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.7155,
-      "away_win_prob": 0.2845,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       72.3,
-       66.0
-      ],
-      "margin": 6.3,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Lafayette Leopards",
-      "line": -7.5,
-      "cover": 0.5164,
-      "gap": 0.5,
-      "raw": 1.0,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 1,
-       "l": 3,
-       "streak": "W1",
-       "l10_w": 1,
-       "l10_l": 3
-      },
-      "away_form": {
-       "w": 1,
-       "l": 4,
-       "streak": "L3",
-       "l10_w": 1,
-       "l10_l": 4
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401920160",
-     "espn_id": "401920160",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T22:00Z",
-     "home": "Cal State Fullerton Titans",
-     "away": "Weber State Wildcats",
-     "markets": {
-      "spreads": {
-       "point": -10.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 166.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.852,
-      "away_win_prob": 0.148,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       80.9,
-       69.4
-      ],
-      "margin": 11.5,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Cal State Fullerton Titans",
-      "line": -10.5,
-      "cover": 0.5349,
-      "gap": 1.1,
-      "raw": 2.2,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401920139",
-     "espn_id": "401920139",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T22:00Z",
-     "home": "Cal State Bakersfield Roadrunners",
-     "away": "Northern Arizona Lumberjacks",
-     "markets": {
-      "spreads": {
-       "point": -6.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 147.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.7044,
-      "away_win_prob": 0.2956,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       80.6,
-       74.7
-      ],
-      "margin": 5.9,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Cal State Bakersfield Roadrunners",
-      "line": -6.5,
-      "cover": 0.5349,
-      "gap": 1.1,
-      "raw": 2.1,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401917548",
-     "espn_id": "401917548",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T22:00Z",
-     "home": "Seattle U Redhawks",
-     "away": "UC Irvine Anteaters",
-     "markets": {
-      "spreads": {
-       "point": -5.5,
+       "point": -22.5,
        "side_a": "home"
       },
       "totals": {
@@ -2630,17 +360,17 @@
       }
      },
      "model": {
-      "home_win_prob": 0.6697,
-      "away_win_prob": 0.3303,
+      "home_win_prob": 0.9613,
+      "away_win_prob": 0.0387,
       "market_home_prob": null,
       "disagreement": null,
       "suspect": false,
       "source": "bpi",
       "proj": [
-       71.1,
-       66.3
+       81.9,
+       62.5
       ],
-      "margin": 4.8,
+      "margin": 19.4,
       "edge": 3.5,
       "ev_home": null,
       "ev_away": null
@@ -2648,219 +378,22 @@
      "line_source": "espn",
      "ats": {
       "side": "away",
-      "team": "UC Irvine Anteaters",
-      "line": 5.5,
-      "cover": 0.5202,
-      "gap": 0.6,
-      "raw": 1.2,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401929413",
-     "espn_id": "401929413",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T23:00Z",
-     "home": "South Dakota State Jackrabbits",
-     "away": "South Alabama Jaguars",
-     "markets": {
-      "spreads": {
-       "point": 1.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 139.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.6117,
-      "away_win_prob": 0.3883,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       78.4,
-       75.3
-      ],
-      "margin": 3.1,
-      "edge": 0.0,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "South Dakota State Jackrabbits",
-      "line": 1.5,
-      "cover": 0.595,
-      "gap": 2.7,
-      "raw": 5.4,
+      "team": "Canisius Golden Griffins",
+      "line": 22.5,
+      "cover": 0.5636,
+      "gap": 2.3,
+      "raw": 4.6,
       "check": false,
       "tier": "lean",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401927367",
-     "espn_id": "401927367",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T23:00Z",
-     "home": "North Dakota State Bison",
-     "away": "Drake Bulldogs",
-     "markets": {
-      "spreads": {
-       "point": 4.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 142.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.3205,
-      "away_win_prob": 0.6795,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       72.5,
-       77.7
-      ],
-      "margin": -5.1,
-      "edge": 0.0,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Drake Bulldogs",
-      "line": -4.5,
-      "cover": 0.5154,
-      "gap": 0.5,
-      "raw": 0.9,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401921186",
-     "espn_id": "401921186",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T23:00Z",
-     "home": "Pennsylvania Quakers",
-     "away": "Bucknell Bison",
-     "markets": {
-      "spreads": {
-       "point": -15.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 148.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.9069,
-      "away_win_prob": 0.0931,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       80.8,
-       66.2
-      ],
-      "margin": 14.5,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Bucknell Bison",
-      "line": 15.5,
-      "cover": 0.5209,
-      "gap": 0.7,
-      "raw": 1.4,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
+      "stretch": 1.14
      },
      "detail": {
       "home_form": {
-       "w": 1,
-       "l": 3,
-       "streak": "L2",
-       "l10_w": 1,
-       "l10_l": 3
-      },
-      "away_form": {
-       "w": 1,
-       "l": 4,
+       "w": 3,
+       "l": 1,
        "streak": "W1",
-       "l10_w": 1,
-       "l10_l": 4
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401911242",
-     "espn_id": "401911242",
-     "league": "ncaab",
-     "commence_time": "2026-11-28T23:00Z",
-     "home": "Richmond Spiders",
-     "away": "VMI Keydets",
-     "markets": {
-      "spreads": {
-       "point": -14.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 148.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.9267,
-      "away_win_prob": 0.0733,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       81.6,
-       65.7
-      ],
-      "margin": 16.0,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "VMI Keydets",
-      "line": 14.5,
-      "cover": 0.5212,
-      "gap": 0.7,
-      "raw": 1.4,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 2,
-       "l": 2,
-       "streak": "L2",
-       "l10_w": 2,
-       "l10_l": 2
+       "l10_w": 3,
+       "l10_l": 1
       },
       "away_form": {
        "w": 1,
@@ -2873,12 +406,12 @@
      }
     },
     {
-     "event_id": "espn-401921065",
-     "espn_id": "401921065",
+     "event_id": "espn-401928808",
+     "espn_id": "401928808",
      "league": "ncaab",
-     "commence_time": "2026-11-29T00:00Z",
-     "home": "San Francisco Dons",
-     "away": "Bethune-Cookman Wildcats",
+     "commence_time": "2026-11-29T19:00Z",
+     "home": "Green Bay Phoenix",
+     "away": "North Dakota Fighting Hawks",
      "markets": {
       "spreads": {
        "point": -9.5,
@@ -2889,17 +422,17 @@
       }
      },
      "model": {
-      "home_win_prob": 0.7093,
-      "away_win_prob": 0.2907,
+      "home_win_prob": 0.7435,
+      "away_win_prob": 0.2565,
       "market_home_prob": null,
       "disagreement": null,
       "suspect": false,
       "source": "bpi",
       "proj": [
-       77.3,
-       71.2
+       78.7,
+       71.5
       ],
-      "margin": 6.1,
+      "margin": 7.2,
       "edge": 3.5,
       "ev_home": null,
       "ev_away": null
@@ -2907,228 +440,566 @@
      "line_source": "espn",
      "ats": {
       "side": "away",
-      "team": "Bethune-Cookman Wildcats",
+      "team": "North Dakota Fighting Hawks",
       "line": 9.5,
-      "cover": 0.5321,
-      "gap": 1.0,
-      "raw": 2.0,
+      "cover": 0.5417,
+      "gap": 1.3,
+      "raw": 2.6,
       "check": false,
       "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 4,
-       "l": 1,
-       "streak": "W1",
-       "l10_w": 4,
-       "l10_l": 1
-      },
-      "away_form": {
-       "w": 0,
-       "l": 5,
-       "streak": "L5",
-       "l10_w": 0,
-       "l10_l": 5
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401920954",
-     "espn_id": "401920954",
-     "league": "ncaab",
-     "commence_time": "2026-11-29T00:00Z",
-     "home": "Southern Illinois Salukis",
-     "away": "Portland State Vikings",
-     "markets": {
-      "spreads": {
-       "point": -6.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 154.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.6298,
-      "away_win_prob": 0.3702,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       74.7,
-       71.1
-      ],
-      "margin": 3.6,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Portland State Vikings",
-      "line": 6.5,
-      "cover": 0.5597,
-      "gap": 1.8,
-      "raw": 3.6,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401920197",
-     "espn_id": "401920197",
-     "league": "ncaab",
-     "commence_time": "2026-11-29T00:00Z",
-     "home": "Monmouth Hawks",
-     "away": "Saint Joseph's Hawks",
-     "markets": {
-      "spreads": {
-       "point": 3.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 147.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.4753,
-      "away_win_prob": 0.5247,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       69.5,
-       70.2
-      ],
-      "margin": -0.7,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Saint Joseph's Hawks",
-      "line": -3.5,
-      "cover": 0.5017,
-      "gap": 0.1,
-      "raw": 0.1,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
+      "stretch": 1.14
      },
      "detail": {
       "home_form": {
        "w": 1,
        "l": 3,
-       "streak": "L1",
+       "streak": "L2",
        "l10_w": 1,
        "l10_l": 3
       },
       "away_form": {
-       "w": 5,
-       "l": 0,
-       "streak": "W5",
-       "l10_w": 5,
-       "l10_l": 0
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401917550",
-     "espn_id": "401917550",
-     "league": "ncaab",
-     "commence_time": "2026-11-29T00:00Z",
-     "home": "Santa Clara Broncos",
-     "away": "Utah Tech Trailblazers",
-     "markets": {
-      "spreads": {
-       "point": -16.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 165.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.872,
-      "away_win_prob": 0.128,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       83.1,
-       70.6
-      ],
-      "margin": 12.5,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Utah Tech Trailblazers",
-      "line": 16.5,
-      "cover": 0.591,
-      "gap": 3.1,
-      "raw": 6.2,
-      "check": false,
-      "tier": "lean",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 5,
-       "l": 0,
-       "streak": "W5",
-       "l10_w": 5,
-       "l10_l": 0
-      },
-      "away_form": {
-       "w": 0,
+       "w": 2,
        "l": 3,
-       "streak": "L3",
-       "l10_w": 0,
+       "streak": "W1",
+       "l10_w": 2,
        "l10_l": 3
       },
       "series": []
      }
     },
     {
-     "event_id": "espn-401912232",
-     "espn_id": "401912232",
+     "event_id": "espn-401926815",
+     "espn_id": "401926815",
      "league": "ncaab",
-     "commence_time": "2026-11-29T00:00Z",
-     "home": "Army Black Knights",
-     "away": "Rider Broncs",
+     "commence_time": "2026-11-29T19:00Z",
+     "home": "Charleston Cougars",
+     "away": "Howard Bison",
      "markets": {
       "spreads": {
        "point": -8.5,
        "side_a": "home"
       },
       "totals": {
-       "point": 135.5
+       "point": 156.5
       }
      },
      "model": {
-      "home_win_prob": 0.834,
-      "away_win_prob": 0.166,
+      "home_win_prob": 0.7883,
+      "away_win_prob": 0.2117,
       "market_home_prob": null,
       "disagreement": null,
       "suspect": false,
       "source": "bpi",
       "proj": [
-       78.9,
+       78.5,
+       69.7
+      ],
+      "margin": 8.8,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "home",
+      "team": "Charleston Cougars",
+      "line": -8.5,
+      "cover": 0.526,
+      "gap": 0.8,
+      "raw": 1.6,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 2,
+       "l": 0,
+       "streak": "W2",
+       "l10_w": 2,
+       "l10_l": 0
+      },
+      "away_form": {
+       "w": 3,
+       "l": 3,
+       "streak": "L1",
+       "l10_w": 3,
+       "l10_l": 3
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401925866",
+     "espn_id": "401925866",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T19:00Z",
+     "home": "Tulsa Golden Hurricane",
+     "away": "IU Indianapolis Jaguars",
+     "markets": {
+      "spreads": {
+       "point": -13.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 156.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.897,
+      "away_win_prob": 0.103,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       82.1,
        68.2
+      ],
+      "margin": 13.9,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "IU Indianapolis Jaguars",
+      "line": 13.5,
+      "cover": 0.5275,
+      "gap": 0.9,
+      "raw": 1.8,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401924898",
+     "espn_id": "401924898",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T19:00Z",
+     "home": "New Mexico Lobos",
+     "away": "Utah State Aggies",
+     "markets": {
+      "spreads": {
+       "point": 1.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 162.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.4132,
+      "away_win_prob": 0.5868,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       77.7,
+       80.1
+      ],
+      "margin": -2.4,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Utah State Aggies",
+      "line": -1.5,
+      "cover": 0.5284,
+      "gap": 0.8,
+      "raw": 1.6,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 3,
+       "l": 1,
+       "streak": "L1",
+       "l10_w": 3,
+       "l10_l": 1
+      },
+      "away_form": {
+       "w": 5,
+       "l": 0,
+       "streak": "W5",
+       "l10_w": 5,
+       "l10_l": 0
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401924764",
+     "espn_id": "401924764",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T19:00Z",
+     "home": "Fairfield Stags",
+     "away": "Central Connecticut Blue Devils",
+     "markets": {
+      "spreads": {
+       "point": -8.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 133.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.7167,
+      "away_win_prob": 0.2833,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       75.5,
+       69.2
+      ],
+      "margin": 6.3,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Central Connecticut Blue Devils",
+      "line": 8.5,
+      "cover": 0.5389,
+      "gap": 1.2,
+      "raw": 2.4,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401924745",
+     "espn_id": "401924745",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T19:00Z",
+     "home": "Yale Bulldogs",
+     "away": "Quinnipiac Bobcats",
+     "markets": {
+      "spreads": {
+       "point": -9.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 140.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.822,
+      "away_win_prob": 0.178,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       80.0,
+       69.9
+      ],
+      "margin": 10.2,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Quinnipiac Bobcats",
+      "line": 9.5,
+      "cover": 0.5064,
+      "gap": 0.2,
+      "raw": 0.4,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 2,
+       "l": 3,
+       "streak": "W1",
+       "l10_w": 2,
+       "l10_l": 3
+      },
+      "away_form": {
+       "w": 2,
+       "l": 3,
+       "streak": "L2",
+       "l10_w": 2,
+       "l10_l": 3
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401923263",
+     "espn_id": "401923263",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T19:00Z",
+     "home": "Florida Atlantic Owls",
+     "away": "Davidson Wildcats",
+     "markets": {
+      "spreads": {
+       "point": 1.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 144.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.3994,
+      "away_win_prob": 0.6006,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       72.2,
+       75.0
+      ],
+      "margin": -2.8,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Davidson Wildcats",
+      "line": -1.5,
+      "cover": 0.516,
+      "gap": 0.5,
+      "raw": 0.9,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 3,
+       "l": 1,
+       "streak": "W2",
+       "l10_w": 3,
+       "l10_l": 1
+      },
+      "away_form": {
+       "w": 3,
+       "l": 2,
+       "streak": "L2",
+       "l10_w": 3,
+       "l10_l": 2
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401921288",
+     "espn_id": "401921288",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T19:00Z",
+     "home": "Holy Cross Crusaders",
+     "away": "New Hampshire Wildcats",
+     "markets": {
+      "spreads": {
+       "point": 4.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 139.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.3946,
+      "away_win_prob": 0.6054,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       65.9,
+       68.9
+      ],
+      "margin": -2.9,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "home",
+      "team": "Holy Cross Crusaders",
+      "line": 4.5,
+      "cover": 0.5034,
+      "gap": 0.1,
+      "raw": 0.2,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 0,
+       "l": 5,
+       "streak": "L5",
+       "l10_w": 0,
+       "l10_l": 5
+      },
+      "away_form": {
+       "w": 3,
+       "l": 2,
+       "streak": "W1",
+       "l10_w": 3,
+       "l10_l": 2
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401921098",
+     "espn_id": "401921098",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T19:00Z",
+     "home": "Arkansas State Red Wolves",
+     "away": "Rice Owls",
+     "markets": {
+      "spreads": {
+       "point": -6.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 170.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.6398,
+      "away_win_prob": 0.3602,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       76.6,
+       72.7
+      ],
+      "margin": 3.9,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Rice Owls",
+      "line": 6.5,
+      "cover": 0.5333,
+      "gap": 1.0,
+      "raw": 2.0,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401920869",
+     "espn_id": "401920869",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T19:00Z",
+     "home": "Sacred Heart Pioneers",
+     "away": "NJIT Highlanders",
+     "markets": {
+      "spreads": {
+       "point": -7.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 149.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.8246,
+      "away_win_prob": 0.1754,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       78.3,
+       68.1
+      ],
+      "margin": 10.3,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "home",
+      "team": "Sacred Heart Pioneers",
+      "line": -7.5,
+      "cover": 0.5817,
+      "gap": 2.5,
+      "raw": 5.0,
+      "check": false,
+      "tier": "lean",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 1,
+       "l": 3,
+       "streak": "L2",
+       "l10_w": 1,
+       "l10_l": 3
+      },
+      "away_form": {
+       "w": 1,
+       "l": 6,
+       "streak": "L4",
+       "l10_w": 1,
+       "l10_l": 6
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401917984",
+     "espn_id": "401917984",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T19:00Z",
+     "home": "Tulane Green Wave",
+     "away": "UL Monroe Warhawks",
+     "markets": {
+      "spreads": {
+       "point": -10.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 150.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.8345,
+      "away_win_prob": 0.1655,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       79.9,
+       69.2
       ],
       "margin": 10.7,
       "edge": 3.5,
@@ -3137,24 +1008,41 @@
      },
      "line_source": "espn",
      "ats": {
-      "side": "home",
-      "team": "Army Black Knights",
-      "line": -8.5,
-      "cover": 0.5599,
-      "gap": 1.9,
-      "raw": 3.7,
+      "side": "away",
+      "team": "UL Monroe Warhawks",
+      "line": 10.5,
+      "cover": 0.5095,
+      "gap": 0.3,
+      "raw": 0.6,
       "check": false,
       "tier": "pass",
-      "stretch": 1.11
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 2,
+       "l": 2,
+       "streak": "L1",
+       "l10_w": 2,
+       "l10_l": 2
+      },
+      "away_form": {
+       "w": 0,
+       "l": 6,
+       "streak": "L6",
+       "l10_w": 0,
+       "l10_l": 6
+      },
+      "series": []
      }
     },
     {
-     "event_id": "espn-401911381",
-     "espn_id": "401911381",
+     "event_id": "espn-401917905",
+     "espn_id": "401917905",
      "league": "ncaab",
-     "commence_time": "2026-11-29T00:00Z",
-     "home": "Charleston Southern Buccaneers",
-     "away": "Morehead State Eagles",
+     "commence_time": "2026-11-29T19:00Z",
+     "home": "South Carolina Upstate Spartans",
+     "away": "West Georgia Wolves",
      "markets": {
       "spreads": {
        "point": -1.5,
@@ -3165,130 +1053,40 @@
       }
      },
      "model": {
-      "home_win_prob": 0.6315,
-      "away_win_prob": 0.3685,
+      "home_win_prob": 0.5824,
+      "away_win_prob": 0.4176,
       "market_home_prob": null,
       "disagreement": null,
       "suspect": false,
       "source": "bpi",
       "proj": [
-       76.3,
-       72.6
+       72.5,
+       70.2
       ],
-      "margin": 3.7,
-      "edge": 0.0,
+      "margin": 2.3,
+      "edge": 3.5,
       "ev_home": null,
       "ev_away": null
      },
      "line_source": "espn",
      "ats": {
       "side": "home",
-      "team": "Charleston Southern Buccaneers",
+      "team": "South Carolina Upstate Spartans",
       "line": -1.5,
-      "cover": 0.5266,
-      "gap": 0.8,
-      "raw": 1.5,
+      "cover": 0.5249,
+      "gap": 0.7,
+      "raw": 1.4,
       "check": false,
       "tier": "pass",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401925783",
-     "espn_id": "401925783",
-     "league": "ncaab",
-     "commence_time": "2026-11-29T00:30Z",
-     "home": "Duquesne Dukes",
-     "away": "South Carolina State Bulldogs",
-     "markets": {
-      "spreads": {
-       "point": -19.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 141.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.8611,
-      "away_win_prob": 0.1389,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       77.5,
-       65.6
-      ],
-      "margin": 11.9,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "South Carolina State Bulldogs",
-      "line": 19.5,
-      "cover": 0.624,
-      "gap": 4.4,
-      "raw": 8.8,
-      "check": false,
-      "tier": "best",
-      "stretch": 1.11
-     }
-    },
-    {
-     "event_id": "espn-401919851",
-     "espn_id": "401919851",
-     "league": "ncaab",
-     "commence_time": "2026-11-29T01:00Z",
-     "home": "Notre Dame Fighting Irish",
-     "away": "Stonehill Skyhawks",
-     "markets": {
-      "spreads": {
-       "point": -29.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 148.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.9899,
-      "away_win_prob": 0.0101,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       87.4,
-       61.9
-      ],
-      "margin": 25.6,
-      "edge": 3.5,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "away",
-      "team": "Stonehill Skyhawks",
-      "line": 29.5,
-      "cover": 0.586,
-      "gap": 3.4,
-      "raw": 6.7,
-      "check": false,
-      "tier": "lean",
-      "stretch": 1.11
+      "stretch": 1.14
      },
      "detail": {
       "home_form": {
-       "w": 6,
-       "l": 1,
-       "streak": "W2",
-       "l10_w": 6,
-       "l10_l": 1
+       "w": 0,
+       "l": 5,
+       "streak": "L5",
+       "l10_w": 0,
+       "l10_l": 5
       },
       "away_form": {
        "w": 0,
@@ -3301,95 +1099,33 @@
      }
     },
     {
-     "event_id": "espn-401916308",
-     "espn_id": "401916308",
+     "event_id": "espn-401926869",
+     "espn_id": "401926869",
      "league": "ncaab",
-     "commence_time": "2026-11-29T01:00Z",
-     "home": "Minnesota Golden Gophers",
-     "away": "California Golden Bears",
+     "commence_time": "2026-11-29T19:30Z",
+     "home": "Oregon State Beavers",
+     "away": "Milwaukee Panthers",
      "markets": {
       "spreads": {
-       "point": -6.5,
+       "point": -18.5,
        "side_a": "home"
       },
       "totals": {
-       "point": 143.5
+       "point": 158.5
       }
      },
      "model": {
-      "home_win_prob": 0.7532,
-      "away_win_prob": 0.2468,
+      "home_win_prob": 0.8922,
+      "away_win_prob": 0.1078,
       "market_home_prob": null,
       "disagreement": null,
       "suspect": false,
       "source": "bpi",
       "proj": [
-       78.8,
-       71.2
+       82.7,
+       69.1
       ],
-      "margin": 7.5,
-      "edge": 0.0,
-      "ev_home": null,
-      "ev_away": null
-     },
-     "line_source": "espn",
-     "ats": {
-      "side": "home",
-      "team": "Minnesota Golden Gophers",
-      "line": -6.5,
-      "cover": 0.505,
-      "gap": 0.1,
-      "raw": 0.3,
-      "check": false,
-      "tier": "pass",
-      "stretch": 1.11
-     },
-     "detail": {
-      "home_form": {
-       "w": 5,
-       "l": 0,
-       "streak": "W5",
-       "l10_w": 5,
-       "l10_l": 0
-      },
-      "away_form": {
-       "w": 2,
-       "l": 2,
-       "streak": "W1",
-       "l10_w": 2,
-       "l10_l": 2
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "espn-401917551",
-     "espn_id": "401917551",
-     "league": "ncaab",
-     "commence_time": "2026-11-29T03:00Z",
-     "home": "UC San Diego Tritons",
-     "away": "Loyola Marymount Lions",
-     "markets": {
-      "spreads": {
-       "point": -1.5,
-       "side_a": "home"
-      },
-      "totals": {
-       "point": 153.5
-      }
-     },
-     "model": {
-      "home_win_prob": 0.5372,
-      "away_win_prob": 0.4628,
-      "market_home_prob": null,
-      "disagreement": null,
-      "suspect": false,
-      "source": "bpi",
-      "proj": [
-       76.7,
-       75.7
-      ],
-      "margin": 1.0,
+      "margin": 13.6,
       "edge": 3.5,
       "ev_home": null,
       "ev_away": null
@@ -3397,21 +1133,342 @@
      "line_source": "espn",
      "ats": {
       "side": "away",
-      "team": "Loyola Marymount Lions",
-      "line": 1.5,
-      "cover": 0.5373,
-      "gap": 1.1,
-      "raw": 2.1,
+      "team": "Milwaukee Panthers",
+      "line": 18.5,
+      "cover": 0.5376,
+      "gap": 1.3,
+      "raw": 2.6,
       "check": false,
       "tier": "pass",
-      "stretch": 1.11
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401924823",
+     "espn_id": "401924823",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T19:30Z",
+     "home": "Hofstra Pride",
+     "away": "Vermont Catamounts",
+     "markets": {
+      "spreads": {
+       "point": -1.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 131.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.5709,
+      "away_win_prob": 0.4291,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       75.2,
+       73.3
+      ],
+      "margin": 2.0,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Vermont Catamounts",
+      "line": 1.5,
+      "cover": 0.5018,
+      "gap": 0.1,
+      "raw": 0.1,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
      },
      "detail": {
       "home_form": {
-       "w": 2,
-       "l": 1,
+       "w": 1,
+       "l": 3,
+       "streak": "L1",
+       "l10_w": 1,
+       "l10_l": 3
+      },
+      "away_form": {
+       "w": 1,
+       "l": 3,
+       "streak": "L2",
+       "l10_w": 1,
+       "l10_l": 3
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401919788",
+     "espn_id": "401919788",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T19:30Z",
+     "home": "Lafayette Leopards",
+     "away": "Le Moyne Dolphins",
+     "markets": {
+      "spreads": {
+       "point": -6.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 144.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.6744,
+      "away_win_prob": 0.3256,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       74.5,
+       69.6
+      ],
+      "margin": 5.0,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Le Moyne Dolphins",
+      "line": 6.5,
+      "cover": 0.5067,
+      "gap": 0.2,
+      "raw": 0.4,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 1,
+       "l": 3,
        "streak": "W1",
-       "l10_w": 2,
+       "l10_w": 1,
+       "l10_l": 3
+      },
+      "away_form": {
+       "w": 1,
+       "l": 3,
+       "streak": "L1",
+       "l10_w": 1,
+       "l10_l": 3
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401925821",
+     "espn_id": "401925821",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T20:00Z",
+     "home": "Charlotte 49ers",
+     "away": "Western Carolina Catamounts",
+     "markets": {
+      "spreads": {
+       "point": -11.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 146.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.7682,
+      "away_win_prob": 0.2318,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       79.4,
+       71.3
+      ],
+      "margin": 8.1,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Western Carolina Catamounts",
+      "line": 11.5,
+      "cover": 0.5779,
+      "gap": 2.5,
+      "raw": 5.0,
+      "check": false,
+      "tier": "lean",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 3,
+       "l": 2,
+       "streak": "W1",
+       "l10_w": 3,
+       "l10_l": 2
+      },
+      "away_form": {
+       "w": 1,
+       "l": 3,
+       "streak": "L2",
+       "l10_w": 1,
+       "l10_l": 3
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401922254",
+     "espn_id": "401922254",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T20:00Z",
+     "home": "Florida State Seminoles",
+     "away": "West Florida Argonauts",
+     "markets": {
+      "spreads": {
+       "point": -27.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 154.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.9529,
+      "away_win_prob": 0.0471,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       84.1,
+       65.6
+      ],
+      "margin": 18.4,
+      "edge": 0.0,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "West Florida Argonauts",
+      "line": 27.5,
+      "cover": 0.6603,
+      "gap": 6.2,
+      "raw": 12.5,
+      "check": true,
+      "tier": "check",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401922049",
+     "espn_id": "401922049",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T20:00Z",
+     "home": "Longwood Lancers",
+     "away": "Maryland Eastern Shore Hawks",
+     "markets": {
+      "spreads": {
+       "point": -14.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 140.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.8996,
+      "away_win_prob": 0.1004,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       77.4,
+       63.4
+      ],
+      "margin": 14.1,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "home",
+      "team": "Longwood Lancers",
+      "line": -14.5,
+      "cover": 0.5121,
+      "gap": 0.4,
+      "raw": 0.8,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401920722",
+     "espn_id": "401920722",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T20:00Z",
+     "home": "Wyoming Cowboys",
+     "away": "Eastern Washington Eagles",
+     "markets": {
+      "spreads": {
+       "point": -12.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 150.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.7996,
+      "away_win_prob": 0.2004,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       80.4,
+       71.2
+      ],
+      "margin": 9.2,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Eastern Washington Eagles",
+      "line": 12.5,
+      "cover": 0.5139,
+      "gap": 0.5,
+      "raw": 0.9,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 3,
+       "l": 1,
+       "streak": "W2",
+       "l10_w": 3,
        "l10_l": 1
       },
       "away_form": {
@@ -3425,33 +1482,354 @@
      }
     },
     {
-     "event_id": "espn-401920536",
-     "espn_id": "401920536",
+     "event_id": "espn-401919043",
+     "espn_id": "401919043",
      "league": "ncaab",
-     "commence_time": "2026-11-29T03:30Z",
-     "home": "Creighton Bluejays",
-     "away": "Louisville Cardinals",
+     "commence_time": "2026-11-29T20:00Z",
+     "home": "Oklahoma State Cowboys",
+     "away": "Tennessee State Tigers",
      "markets": {
       "spreads": {
-       "point": 5.5,
+       "point": -23.5,
        "side_a": "home"
       },
       "totals": {
-       "point": 158.5
+       "point": 171.5
       }
      },
      "model": {
-      "home_win_prob": 0.4414,
-      "away_win_prob": 0.5586,
+      "home_win_prob": 0.9731,
+      "away_win_prob": 0.0269,
       "market_home_prob": null,
       "disagreement": null,
       "suspect": false,
       "source": "bpi",
       "proj": [
-       76.8,
-       78.5
+       86.2,
+       65.0
       ],
-      "margin": -1.6,
+      "margin": 21.2,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Tennessee State Tigers",
+      "line": 23.5,
+      "cover": 0.5452,
+      "gap": 1.6,
+      "raw": 3.3,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401911255",
+     "espn_id": "401911255",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T20:30Z",
+     "home": "Saint Louis Billikens",
+     "away": "South Florida Bulls",
+     "markets": {
+      "spreads": {
+       "point": -5.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 166.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.7027,
+      "away_win_prob": 0.2973,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       79.0,
+       73.1
+      ],
+      "margin": 5.9,
+      "edge": 0.0,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "South Florida Bulls",
+      "line": 5.5,
+      "cover": 0.5253,
+      "gap": 0.8,
+      "raw": 1.5,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 3,
+       "l": 1,
+       "streak": "L1",
+       "l10_w": 3,
+       "l10_l": 1
+      },
+      "away_form": {
+       "w": 3,
+       "l": 2,
+       "streak": "W2",
+       "l10_w": 3,
+       "l10_l": 2
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401922232",
+     "espn_id": "401922232",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T21:00Z",
+     "home": "Houston Cougars",
+     "away": "Queens University Royals",
+     "markets": {
+      "spreads": {
+       "point": -36.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 155.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.99,
+      "away_win_prob": 0.01,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       95.3,
+       66.0
+      ],
+      "margin": 29.3,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Queens University Royals",
+      "line": 36.5,
+      "cover": 0.5853,
+      "gap": 3.5,
+      "raw": 7.1,
+      "check": false,
+      "tier": "lean",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 5,
+       "l": 0,
+       "streak": "W5",
+       "l10_w": 5,
+       "l10_l": 0
+      },
+      "away_form": {
+       "w": 3,
+       "l": 2,
+       "streak": "W1",
+       "l10_w": 3,
+       "l10_l": 2
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401929368",
+     "espn_id": "401929368",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T21:00Z",
+     "home": "Texas Southern Tigers",
+     "away": "Tarleton State Texans",
+     "markets": {
+      "spreads": {
+       "point": 6.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 152.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.4292,
+      "away_win_prob": 0.5708,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       71.3,
+       73.3
+      ],
+      "margin": -2.0,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "home",
+      "team": "Texas Southern Tigers",
+      "line": 6.5,
+      "cover": 0.5531,
+      "gap": 1.6,
+      "raw": 3.2,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 0,
+       "l": 5,
+       "streak": "L5",
+       "l10_w": 0,
+       "l10_l": 5
+      },
+      "away_form": {
+       "w": 2,
+       "l": 1,
+       "streak": "W2",
+       "l10_w": 2,
+       "l10_l": 1
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401928390",
+     "espn_id": "401928390",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T21:00Z",
+     "home": "Southern Miss Golden Eagles",
+     "away": "Grambling Tigers",
+     "markets": {
+      "spreads": {
+       "point": -8.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 151.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.7005,
+      "away_win_prob": 0.2995,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       75.5,
+       69.8
+      ],
+      "margin": 5.8,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Grambling Tigers",
+      "line": 8.5,
+      "cover": 0.5486,
+      "gap": 1.5,
+      "raw": 3.0,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401926145",
+     "espn_id": "401926145",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T21:00Z",
+     "home": "SIU Edwardsville Cougars",
+     "away": "UTSA Roadrunners",
+     "markets": {
+      "spreads": {
+       "point": -1.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 143.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.5432,
+      "away_win_prob": 0.4568,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       71.5,
+       70.4
+      ],
+      "margin": 1.2,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "home",
+      "team": "SIU Edwardsville Cougars",
+      "line": -1.5,
+      "cover": 0.5071,
+      "gap": 0.2,
+      "raw": 0.4,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401925831",
+     "espn_id": "401925831",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T21:00Z",
+     "home": "Boise State Broncos",
+     "away": "North Dakota State Bison",
+     "markets": {
+      "spreads": {
+       "point": -10.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 154.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.8665,
+      "away_win_prob": 0.1335,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       81.4,
+       69.2
+      ],
+      "margin": 12.2,
       "edge": 0.0,
       "ev_home": null,
       "ev_away": null
@@ -3459,21 +1837,539 @@
      "line_source": "espn",
      "ats": {
       "side": "home",
-      "team": "Creighton Bluejays",
-      "line": 5.5,
-      "cover": 0.5738,
-      "gap": 2.2,
-      "raw": 4.4,
+      "team": "Boise State Broncos",
+      "line": -10.5,
+      "cover": 0.5254,
+      "gap": 0.8,
+      "raw": 1.6,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401921192",
+     "espn_id": "401921192",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T21:00Z",
+     "home": "Bryant Bulldogs",
+     "away": "Iona Gaels",
+     "markets": {
+      "spreads": {
+       "point": -1.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 127.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.4944,
+      "away_win_prob": 0.5056,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       68.4,
+       68.5
+      ],
+      "margin": -0.2,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Iona Gaels",
+      "line": 1.5,
+      "cover": 0.5071,
+      "gap": 0.2,
+      "raw": 0.4,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 2,
+       "l": 4,
+       "streak": "W1",
+       "l10_w": 2,
+       "l10_l": 4
+      },
+      "away_form": {
+       "w": 2,
+       "l": 4,
+       "streak": "L4",
+       "l10_w": 2,
+       "l10_l": 4
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401920965",
+     "espn_id": "401920965",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T21:00Z",
+     "home": "East Tennessee State Buccaneers",
+     "away": "Morehead State Eagles",
+     "markets": {
+      "spreads": {
+       "point": -13.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 138.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.8666,
+      "away_win_prob": 0.1334,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       81.8,
+       69.5
+      ],
+      "margin": 12.2,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Morehead State Eagles",
+      "line": 13.5,
+      "cover": 0.5321,
+      "gap": 1.1,
+      "raw": 2.1,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401918456",
+     "espn_id": "401918456",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T21:00Z",
+     "home": "James Madison Dukes",
+     "away": "William & Mary Tribe",
+     "markets": {
+      "spreads": {
+       "point": -6.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 159.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.8453,
+      "away_win_prob": 0.1547,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       80.5,
+       69.4
+      ],
+      "margin": 11.2,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "home",
+      "team": "James Madison Dukes",
+      "line": -6.5,
+      "cover": 0.5827,
+      "gap": 2.5,
+      "raw": 5.0,
       "check": false,
       "tier": "lean",
-      "stretch": 1.11
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 3,
+       "l": 2,
+       "streak": "W3",
+       "l10_w": 3,
+       "l10_l": 2
+      },
+      "away_form": {
+       "w": 2,
+       "l": 2,
+       "streak": "W1",
+       "l10_w": 2,
+       "l10_l": 2
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401917552",
+     "espn_id": "401917552",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T21:00Z",
+     "home": "Stanford Cardinal",
+     "away": "Portland Pilots",
+     "markets": {
+      "spreads": {
+       "point": -16.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 146.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.8894,
+      "away_win_prob": 0.1106,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       80.4,
+       67.0
+      ],
+      "margin": 13.5,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Portland Pilots",
+      "line": 16.5,
+      "cover": 0.6025,
+      "gap": 3.5,
+      "raw": 7.0,
+      "check": false,
+      "tier": "lean",
+      "stretch": 1.14
      },
      "detail": {
       "home_form": {
        "w": 4,
        "l": 1,
-       "streak": "W2",
+       "streak": "W1",
        "l10_w": 4,
+       "l10_l": 1
+      },
+      "away_form": {
+       "w": 2,
+       "l": 2,
+       "streak": "W1",
+       "l10_w": 2,
+       "l10_l": 2
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401912215",
+     "espn_id": "401912215",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T21:00Z",
+     "home": "American University Eagles",
+     "away": "Hampton Pirates",
+     "markets": {
+      "spreads": {
+       "point": -8.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 133.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.8487,
+      "away_win_prob": 0.1513,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       76.5,
+       65.2
+      ],
+      "margin": 11.3,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "home",
+      "team": "American University Eagles",
+      "line": -8.5,
+      "cover": 0.5535,
+      "gap": 1.6,
+      "raw": 3.3,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401925067",
+     "espn_id": "401925067",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T22:00Z",
+     "home": "Texas State Bobcats",
+     "away": "Nicholls Colonels",
+     "markets": {
+      "spreads": {
+       "point": -19.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 142.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.9442,
+      "away_win_prob": 0.0558,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       82.3,
+       64.8
+      ],
+      "margin": 17.5,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Nicholls Colonels",
+      "line": 19.5,
+      "cover": 0.51,
+      "gap": 0.3,
+      "raw": 0.7,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401922213",
+     "espn_id": "401922213",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T22:00Z",
+     "home": "LSU New Orleans Privateers",
+     "away": "Florida Gulf Coast Eagles",
+     "markets": {
+      "spreads": {
+       "point": 1.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 147.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.3632,
+      "away_win_prob": 0.6368,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       71.9,
+       75.7
+      ],
+      "margin": -3.8,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Florida Gulf Coast Eagles",
+      "line": -1.5,
+      "cover": 0.5461,
+      "gap": 1.3,
+      "raw": 2.6,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401916320",
+     "espn_id": "401916320",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T22:30Z",
+     "home": "Ohio State Buckeyes",
+     "away": "Lipscomb Bisons",
+     "markets": {
+      "spreads": {
+       "point": -24.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 161.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.9563,
+      "away_win_prob": 0.0437,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       85.7,
+       66.9
+      ],
+      "margin": 18.8,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Lipscomb Bisons",
+      "line": 24.5,
+      "cover": 0.5903,
+      "gap": 3.4,
+      "raw": 6.7,
+      "check": false,
+      "tier": "lean",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 3,
+       "l": 2,
+       "streak": "W1",
+       "l10_w": 3,
+       "l10_l": 2
+      },
+      "away_form": {
+       "w": 3,
+       "l": 3,
+       "streak": "L1",
+       "l10_w": 3,
+       "l10_l": 3
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "espn-401929182",
+     "espn_id": "401929182",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T23:00Z",
+     "home": "Fresno State Bulldogs",
+     "away": "South Dakota State Jackrabbits",
+     "markets": {
+      "spreads": {
+       "point": -2.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 149.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.4478,
+      "away_win_prob": 0.5522,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       75.1,
+       76.6
+      ],
+      "margin": -1.4,
+      "edge": 0.0,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "South Dakota State Jackrabbits",
+      "line": 2.5,
+      "cover": 0.575,
+      "gap": 2.1,
+      "raw": 4.3,
+      "check": false,
+      "tier": "lean",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401925830",
+     "espn_id": "401925830",
+     "league": "ncaab",
+     "commence_time": "2026-11-29T23:30Z",
+     "home": "North Texas Mean Green",
+     "away": "Drake Bulldogs",
+     "markets": {
+      "spreads": {
+       "point": -1.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 140.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.5594,
+      "away_win_prob": 0.4406,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       75.3,
+       73.7
+      ],
+      "margin": 1.6,
+      "edge": 0.0,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Drake Bulldogs",
+      "line": 1.5,
+      "cover": 0.5071,
+      "gap": 0.2,
+      "raw": 0.4,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     },
+     "detail": {
+      "home_form": {
+       "w": 2,
+       "l": 1,
+       "streak": "W1",
+       "l10_w": 2,
        "l10_l": 1
       },
       "away_form": {
@@ -3485,11 +2381,101 @@
       },
       "series": []
      }
+    },
+    {
+     "event_id": "espn-401925898",
+     "espn_id": "401925898",
+     "league": "ncaab",
+     "commence_time": "2026-11-30T00:30Z",
+     "home": "Washington Huskies",
+     "away": "Norfolk State Spartans",
+     "markets": {
+      "spreads": {
+       "point": -23.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 144.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.9813,
+      "away_win_prob": 0.0187,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       86.1,
+       63.3
+      ],
+      "margin": 22.9,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Norfolk State Spartans",
+      "line": 23.5,
+      "cover": 0.522,
+      "gap": 0.8,
+      "raw": 1.6,
+      "check": false,
+      "tier": "pass",
+      "stretch": 1.14
+     }
+    },
+    {
+     "event_id": "espn-401911348",
+     "espn_id": "401911348",
+     "league": "ncaab",
+     "commence_time": "2026-11-30T01:00Z",
+     "home": "Grand Canyon Lopes",
+     "away": "Incarnate Word Cardinals",
+     "markets": {
+      "spreads": {
+       "point": -32.5,
+       "side_a": "home"
+      },
+      "totals": {
+       "point": 154.5
+      }
+     },
+     "model": {
+      "home_win_prob": 0.99,
+      "away_win_prob": 0.01,
+      "market_home_prob": null,
+      "disagreement": null,
+      "suspect": false,
+      "source": "bpi",
+      "proj": [
+       86.0,
+       60.0
+      ],
+      "margin": 26.0,
+      "edge": 3.5,
+      "ev_home": null,
+      "ev_away": null
+     },
+     "line_source": "espn",
+     "ats": {
+      "side": "away",
+      "team": "Incarnate Word Cardinals",
+      "line": 32.5,
+      "cover": 0.5811,
+      "gap": 3.2,
+      "raw": 6.5,
+      "check": false,
+      "tier": "lean",
+      "stretch": 1.14
+     }
     }
    ]
   }
  },
  "counts": {
-  "ncaab": 63
+  "ncaab": 45
  }
 }
