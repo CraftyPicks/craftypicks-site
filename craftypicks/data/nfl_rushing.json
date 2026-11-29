@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "date_label": "Saturday, November 28, 2026",
+  "date": "2026-11-29",
+  "date_label": "Sunday, November 29, 2026",
   "rows": [
     {
       "player_id": "00-0037840",
@@ -618,7 +618,7 @@
       "weight": 0.75,
       "opp_allowed": 123.8,
       "league_allowed": 113.9,
-      "def_factor": 1.086,
+      "def_factor": 1.087,
       "week": 12,
       "game_id": "2026_12_PHI_DAL",
       "commence_time": "2026-11-26T16:30:00-05:00",
@@ -778,7 +778,7 @@
       "weight": 0.0,
       "opp_allowed": 123.8,
       "league_allowed": 113.9,
-      "def_factor": 1.086,
+      "def_factor": 1.087,
       "week": 12,
       "game_id": "2026_12_PHI_DAL",
       "commence_time": "2026-11-26T16:30:00-05:00",
@@ -926,7 +926,7 @@
       "weight": 0.733,
       "opp_allowed": 102.9,
       "league_allowed": 113.9,
-      "def_factor": 0.903,
+      "def_factor": 0.904,
       "week": 12,
       "game_id": "2026_12_KC_BUF",
       "commence_time": "2026-11-26T20:20:00-05:00",
@@ -1166,7 +1166,7 @@
       "weight": 0.733,
       "opp_allowed": 102.9,
       "league_allowed": 113.9,
-      "def_factor": 0.903,
+      "def_factor": 0.904,
       "week": 12,
       "game_id": "2026_12_KC_BUF",
       "commence_time": "2026-11-26T20:20:00-05:00",
@@ -1542,23 +1542,17 @@
       "team": "ATL",
       "opponent": "MIN",
       "position": "RB",
-      "per_game": 92.8,
-      "baseline": 92.8,
-      "projection": 92.7,
-      "weight": 0.714,
-      "opp_allowed": 113.8,
+      "per_game": 96.7,
+      "baseline": 96.7,
+      "projection": 101.3,
+      "weight": 0.733,
+      "opp_allowed": 119.4,
       "league_allowed": 113.9,
-      "def_factor": 0.999,
+      "def_factor": 1.048,
       "week": 12,
       "game_id": "2026_12_ATL_MIN",
       "commence_time": "2026-11-29T13:00:00-05:00",
       "recent": [
-        {
-          "season": 2026,
-          "week": 1,
-          "opponent": "PIT",
-          "value": 83.0
-        },
         {
           "season": 2026,
           "week": 2,
@@ -1612,6 +1606,12 @@
           "week": 10,
           "opponent": "KC",
           "value": 71.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "MIN",
+          "value": 151.0
         }
       ],
       "actual": null
@@ -1622,23 +1622,17 @@
       "team": "IND",
       "opponent": "NYG",
       "position": "RB",
-      "per_game": 75.5,
-      "baseline": 75.5,
-      "projection": 83.0,
-      "weight": 0.733,
-      "opp_allowed": 125.2,
+      "per_game": 79.1,
+      "baseline": 79.1,
+      "projection": 89.8,
+      "weight": 0.75,
+      "opp_allowed": 129.3,
       "league_allowed": 113.9,
-      "def_factor": 1.099,
+      "def_factor": 1.135,
       "week": 12,
       "game_id": "2026_12_NYG_IND",
       "commence_time": "2026-11-29T13:00:00-05:00",
       "recent": [
-        {
-          "season": 2026,
-          "week": 2,
-          "opponent": "KC",
-          "value": 92.0
-        },
         {
           "season": 2026,
           "week": 3,
@@ -1692,6 +1686,12 @@
           "week": 11,
           "opponent": "HOU",
           "value": 21.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "NYG",
+          "value": 133.0
         }
       ],
       "actual": null
@@ -1704,11 +1704,11 @@
       "position": "RB",
       "per_game": 66.4,
       "baseline": 66.4,
-      "projection": 80.3,
+      "projection": 78.1,
       "weight": 0.429,
-      "opp_allowed": 137.9,
+      "opp_allowed": 134.1,
       "league_allowed": 113.9,
-      "def_factor": 1.211,
+      "def_factor": 1.177,
       "week": 12,
       "game_id": "2026_12_NYJ_MIA",
       "commence_time": "2026-11-29T13:00:00-05:00",
@@ -1782,23 +1782,17 @@
       "team": "NYG",
       "opponent": "IND",
       "position": "RB",
-      "per_game": 61.2,
-      "baseline": 61.2,
-      "projection": 67.6,
-      "weight": 0.667,
-      "opp_allowed": 125.7,
+      "per_game": 60.6,
+      "baseline": 60.6,
+      "projection": 67.2,
+      "weight": 0.692,
+      "opp_allowed": 126.3,
       "league_allowed": 113.9,
-      "def_factor": 1.103,
+      "def_factor": 1.109,
       "week": 12,
       "game_id": "2026_12_NYG_IND",
       "commence_time": "2026-11-29T13:00:00-05:00",
       "recent": [
-        {
-          "season": 2025,
-          "week": 7,
-          "opponent": "DEN",
-          "value": 60.0
-        },
         {
           "season": 2025,
           "week": 8,
@@ -1852,86 +1846,12 @@
           "week": 11,
           "opponent": "JAX",
           "value": 34.0
-        }
-      ],
-      "actual": null
-    },
-    {
-      "player_id": "00-0038120",
-      "name": "Breece Hall",
-      "team": "NYJ",
-      "opponent": "MIA",
-      "position": "RB",
-      "per_game": 61.7,
-      "baseline": 61.7,
-      "projection": 65.4,
-      "weight": 0.6,
-      "opp_allowed": 120.8,
-      "league_allowed": 113.9,
-      "def_factor": 1.06,
-      "week": 12,
-      "game_id": "2026_12_NYJ_MIA",
-      "commence_time": "2026-11-29T13:00:00-05:00",
-      "recent": [
-        {
-          "season": 2025,
-          "week": 14,
-          "opponent": "MIA",
-          "value": 43.0
-        },
-        {
-          "season": 2025,
-          "week": 15,
-          "opponent": "JAX",
-          "value": 23.0
-        },
-        {
-          "season": 2025,
-          "week": 16,
-          "opponent": "NO",
-          "value": 54.0
-        },
-        {
-          "season": 2025,
-          "week": 17,
-          "opponent": "NE",
-          "value": 111.0
         },
         {
           "season": 2026,
-          "week": 1,
-          "opponent": "TEN",
-          "value": 102.0
-        },
-        {
-          "season": 2026,
-          "week": 2,
-          "opponent": "GB",
-          "value": 29.0
-        },
-        {
-          "season": 2026,
-          "week": 3,
-          "opponent": "DET",
-          "value": 32.0
-        },
-        {
-          "season": 2026,
-          "week": 9,
-          "opponent": "KC",
-          "value": 61.0
-        },
-        {
-          "season": 2026,
-          "week": 10,
-          "opponent": "BUF",
-          "value": 41.0
-        },
-        {
-          "season": 2026,
-          "week": 11,
-          "opponent": "LAC",
-          "value": 86.0
+          "week": 12,
+          "opponent": "IND",
+          "value": 53.0
         }
       ],
       "actual": null
@@ -1942,23 +1862,17 @@
       "team": "BAL",
       "opponent": "HOU",
       "position": "RB",
-      "per_game": 77.9,
-      "baseline": 77.9,
-      "projection": 65.2,
-      "weight": 0.733,
-      "opp_allowed": 95.4,
+      "per_game": 78.2,
+      "baseline": 78.2,
+      "projection": 67.0,
+      "weight": 0.75,
+      "opp_allowed": 97.6,
       "league_allowed": 113.9,
-      "def_factor": 0.838,
+      "def_factor": 0.857,
       "week": 12,
       "game_id": "2026_12_BAL_HOU",
       "commence_time": "2026-11-29T13:00:00-05:00",
       "recent": [
-        {
-          "season": 2026,
-          "week": 2,
-          "opponent": "NO",
-          "value": 68.0
-        },
         {
           "season": 2026,
           "week": 3,
@@ -2012,86 +1926,12 @@
           "week": 11,
           "opponent": "CAR",
           "value": 94.0
-        }
-      ],
-      "actual": null
-    },
-    {
-      "player_id": "00-0036973",
-      "name": "Travis Etienne",
-      "team": "NO",
-      "opponent": "CIN",
-      "position": "RB",
-      "per_game": 53.2,
-      "baseline": 53.2,
-      "projection": 61.8,
-      "weight": 0.556,
-      "opp_allowed": 132.4,
-      "league_allowed": 113.9,
-      "def_factor": 1.162,
-      "week": 12,
-      "game_id": "2026_12_NO_CIN",
-      "commence_time": "2026-11-29T13:00:00-05:00",
-      "recent": [
-        {
-          "season": 2025,
-          "week": 14,
-          "opponent": "IND",
-          "value": 74.0
-        },
-        {
-          "season": 2025,
-          "week": 15,
-          "opponent": "NYJ",
-          "value": 32.0
-        },
-        {
-          "season": 2025,
-          "week": 16,
-          "opponent": "DEN",
-          "value": 50.0
-        },
-        {
-          "season": 2025,
-          "week": 17,
-          "opponent": "IND",
-          "value": 76.0
-        },
-        {
-          "season": 2025,
-          "week": 18,
-          "opponent": "TEN",
-          "value": 32.0
         },
         {
           "season": 2026,
-          "week": 1,
-          "opponent": "DET",
-          "value": 46.0
-        },
-        {
-          "season": 2026,
-          "week": 2,
-          "opponent": "BAL",
-          "value": 25.0
-        },
-        {
-          "season": 2026,
-          "week": 3,
-          "opponent": "LV",
-          "value": 57.0
-        },
-        {
-          "season": 2026,
-          "week": 10,
-          "opponent": "CAR",
-          "value": 14.0
-        },
-        {
-          "season": 2026,
-          "week": 11,
-          "opponent": "CHI",
-          "value": 76.0
+          "week": 12,
+          "opponent": "HOU",
+          "value": 83.0
         }
       ],
       "actual": null
@@ -2102,23 +1942,17 @@
       "team": "MIA",
       "opponent": "NYJ",
       "position": "RB",
-      "per_game": 50.4,
-      "baseline": 50.4,
-      "projection": 61.0,
-      "weight": 0.692,
-      "opp_allowed": 137.9,
+      "per_game": 51.4,
+      "baseline": 51.4,
+      "projection": 60.5,
+      "weight": 0.714,
+      "opp_allowed": 134.1,
       "league_allowed": 113.9,
-      "def_factor": 1.211,
+      "def_factor": 1.177,
       "week": 12,
       "game_id": "2026_12_NYJ_MIA",
       "commence_time": "2026-11-29T13:00:00-05:00",
       "recent": [
-        {
-          "season": 2025,
-          "week": 18,
-          "opponent": "NE",
-          "value": 9.0
-        },
         {
           "season": 2026,
           "week": 2,
@@ -2172,6 +2006,252 @@
           "week": 11,
           "opponent": "BUF",
           "value": 69.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "NYJ",
+          "value": 65.0
+        }
+      ],
+      "actual": null
+    },
+    {
+      "player_id": "00-0038120",
+      "name": "Breece Hall",
+      "team": "NYJ",
+      "opponent": "MIA",
+      "position": "RB",
+      "per_game": 58.2,
+      "baseline": 58.2,
+      "projection": 60.1,
+      "weight": 0.636,
+      "opp_allowed": 117.7,
+      "league_allowed": 113.9,
+      "def_factor": 1.033,
+      "week": 12,
+      "game_id": "2026_12_NYJ_MIA",
+      "commence_time": "2026-11-29T13:00:00-05:00",
+      "recent": [
+        {
+          "season": 2025,
+          "week": 15,
+          "opponent": "JAX",
+          "value": 23.0
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "opponent": "NO",
+          "value": 54.0
+        },
+        {
+          "season": 2025,
+          "week": 17,
+          "opponent": "NE",
+          "value": 111.0
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "opponent": "TEN",
+          "value": 102.0
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "opponent": "GB",
+          "value": 29.0
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "opponent": "DET",
+          "value": 32.0
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "opponent": "KC",
+          "value": 61.0
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "opponent": "BUF",
+          "value": 41.0
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "opponent": "LAC",
+          "value": 86.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "MIA",
+          "value": 23.0
+        }
+      ],
+      "actual": null
+    },
+    {
+      "player_id": "00-0036973",
+      "name": "Travis Etienne",
+      "team": "NO",
+      "opponent": "CIN",
+      "position": "RB",
+      "per_game": 52.5,
+      "baseline": 52.5,
+      "projection": 59.7,
+      "weight": 0.6,
+      "opp_allowed": 129.3,
+      "league_allowed": 113.9,
+      "def_factor": 1.136,
+      "week": 12,
+      "game_id": "2026_12_NO_CIN",
+      "commence_time": "2026-11-29T13:00:00-05:00",
+      "recent": [
+        {
+          "season": 2025,
+          "week": 15,
+          "opponent": "NYJ",
+          "value": 32.0
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "opponent": "DEN",
+          "value": 50.0
+        },
+        {
+          "season": 2025,
+          "week": 17,
+          "opponent": "IND",
+          "value": 76.0
+        },
+        {
+          "season": 2025,
+          "week": 18,
+          "opponent": "TEN",
+          "value": 32.0
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "opponent": "DET",
+          "value": 46.0
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "opponent": "BAL",
+          "value": 25.0
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "opponent": "LV",
+          "value": 57.0
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "opponent": "CAR",
+          "value": 14.0
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "opponent": "CHI",
+          "value": 76.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "CIN",
+          "value": 47.0
+        }
+      ],
+      "actual": null
+    },
+    {
+      "player_id": "00-0035261",
+      "name": "Tony Pollard",
+      "team": "TEN",
+      "opponent": "JAX",
+      "position": "RB",
+      "per_game": 71.2,
+      "baseline": 71.2,
+      "projection": 56.7,
+      "weight": 0.733,
+      "opp_allowed": 90.8,
+      "league_allowed": 113.9,
+      "def_factor": 0.797,
+      "week": 12,
+      "game_id": "2026_12_TEN_JAX",
+      "commence_time": "2026-11-29T13:00:00-05:00",
+      "recent": [
+        {
+          "season": 2026,
+          "week": 2,
+          "opponent": "PHI",
+          "value": 64.0
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "opponent": "NYG",
+          "value": 74.0
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "opponent": "BAL",
+          "value": 48.0
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "opponent": "HOU",
+          "value": 52.0
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "opponent": "IND",
+          "value": 76.0
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "opponent": "CLE",
+          "value": 129.0
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "opponent": "CIN",
+          "value": 117.0
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "opponent": "JAX",
+          "value": 33.0
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "opponent": "DAL",
+          "value": 110.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "JAX",
+          "value": 75.0
         }
       ],
       "actual": null
@@ -2184,11 +2264,11 @@
       "position": "RB",
       "per_game": 51.7,
       "baseline": 51.7,
-      "projection": 56.1,
+      "projection": 55.1,
       "weight": 0.714,
-      "opp_allowed": 123.5,
+      "opp_allowed": 121.4,
       "league_allowed": 113.9,
-      "def_factor": 1.084,
+      "def_factor": 1.066,
       "week": 12,
       "game_id": "2026_12_TEN_JAX",
       "commence_time": "2026-11-29T13:00:00-05:00",
@@ -2262,23 +2342,17 @@
       "team": "NYJ",
       "opponent": "MIA",
       "position": "RB",
-      "per_game": 52.6,
-      "baseline": 52.6,
-      "projection": 55.8,
-      "weight": 0.733,
-      "opp_allowed": 120.8,
+      "per_game": 52.7,
+      "baseline": 52.7,
+      "projection": 54.4,
+      "weight": 0.75,
+      "opp_allowed": 117.7,
       "league_allowed": 113.9,
-      "def_factor": 1.06,
+      "def_factor": 1.033,
       "week": 12,
       "game_id": "2026_12_NYJ_MIA",
       "commence_time": "2026-11-29T13:00:00-05:00",
       "recent": [
-        {
-          "season": 2026,
-          "week": 2,
-          "opponent": "GB",
-          "value": 7.0
-        },
         {
           "season": 2026,
           "week": 3,
@@ -2332,6 +2406,12 @@
           "week": 11,
           "opponent": "LAC",
           "value": 75.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "MIA",
+          "value": 54.0
         }
       ],
       "actual": null
@@ -2342,23 +2422,17 @@
       "team": "MIN",
       "opponent": "ATL",
       "position": "RB",
-      "per_game": 52.4,
-      "baseline": 52.4,
-      "projection": 55.7,
-      "weight": 0.714,
-      "opp_allowed": 121.1,
+      "per_game": 51.6,
+      "baseline": 51.6,
+      "projection": 54.4,
+      "weight": 0.733,
+      "opp_allowed": 120.2,
       "league_allowed": 113.9,
-      "def_factor": 1.063,
+      "def_factor": 1.055,
       "week": 12,
       "game_id": "2026_12_ATL_MIN",
       "commence_time": "2026-11-29T13:00:00-05:00",
       "recent": [
-        {
-          "season": 2026,
-          "week": 1,
-          "opponent": "GB",
-          "value": 40.0
-        },
         {
           "season": 2026,
           "week": 2,
@@ -2412,6 +2486,12 @@
           "week": 11,
           "opponent": "SF",
           "value": 30.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "ATL",
+          "value": 40.0
         }
       ],
       "actual": null
@@ -2422,23 +2502,17 @@
       "team": "CIN",
       "opponent": "NO",
       "position": "RB",
-      "per_game": 49.1,
-      "baseline": 49.1,
-      "projection": 55.3,
-      "weight": 0.714,
-      "opp_allowed": 128.3,
+      "per_game": 47.6,
+      "baseline": 47.6,
+      "projection": 53.5,
+      "weight": 0.733,
+      "opp_allowed": 128.2,
       "league_allowed": 113.9,
-      "def_factor": 1.126,
+      "def_factor": 1.125,
       "week": 12,
       "game_id": "2026_12_NO_CIN",
       "commence_time": "2026-11-29T13:00:00-05:00",
       "recent": [
-        {
-          "season": 2026,
-          "week": 1,
-          "opponent": "TB",
-          "value": 56.0
-        },
         {
           "season": 2026,
           "week": 2,
@@ -2492,86 +2566,12 @@
           "week": 11,
           "opponent": "WAS",
           "value": 6.0
-        }
-      ],
-      "actual": null
-    },
-    {
-      "player_id": "00-0035261",
-      "name": "Tony Pollard",
-      "team": "TEN",
-      "opponent": "JAX",
-      "position": "RB",
-      "per_game": 70.9,
-      "baseline": 70.9,
-      "projection": 55.0,
-      "weight": 0.714,
-      "opp_allowed": 88.5,
-      "league_allowed": 113.9,
-      "def_factor": 0.776,
-      "week": 12,
-      "game_id": "2026_12_TEN_JAX",
-      "commence_time": "2026-11-29T13:00:00-05:00",
-      "recent": [
-        {
-          "season": 2026,
-          "week": 1,
-          "opponent": "NYJ",
-          "value": 35.0
         },
         {
           "season": 2026,
-          "week": 2,
-          "opponent": "PHI",
-          "value": 64.0
-        },
-        {
-          "season": 2026,
-          "week": 3,
-          "opponent": "NYG",
-          "value": 74.0
-        },
-        {
-          "season": 2026,
-          "week": 4,
-          "opponent": "BAL",
-          "value": 48.0
-        },
-        {
-          "season": 2026,
-          "week": 5,
-          "opponent": "HOU",
-          "value": 52.0
-        },
-        {
-          "season": 2026,
-          "week": 6,
-          "opponent": "IND",
-          "value": 76.0
-        },
-        {
-          "season": 2026,
-          "week": 7,
-          "opponent": "CLE",
-          "value": 129.0
-        },
-        {
-          "season": 2026,
-          "week": 8,
-          "opponent": "CIN",
-          "value": 117.0
-        },
-        {
-          "season": 2026,
-          "week": 10,
-          "opponent": "JAX",
-          "value": 33.0
-        },
-        {
-          "season": 2026,
-          "week": 11,
-          "opponent": "DAL",
-          "value": 110.0
+          "week": 12,
+          "opponent": "NO",
+          "value": 27.0
         }
       ],
       "actual": null
@@ -2582,23 +2582,17 @@
       "team": "MIN",
       "opponent": "ATL",
       "position": "RB",
-      "per_game": 46.8,
-      "baseline": 46.8,
-      "projection": 49.8,
-      "weight": 0.6,
-      "opp_allowed": 121.1,
+      "per_game": 47.9,
+      "baseline": 47.9,
+      "projection": 50.5,
+      "weight": 0.636,
+      "opp_allowed": 120.2,
       "league_allowed": 113.9,
-      "def_factor": 1.063,
+      "def_factor": 1.055,
       "week": 12,
       "game_id": "2026_12_ATL_MIN",
       "commence_time": "2026-11-29T13:00:00-05:00",
       "recent": [
-        {
-          "season": 2025,
-          "week": 14,
-          "opponent": "WAS",
-          "value": 52.0
-        },
         {
           "season": 2025,
           "week": 15,
@@ -2652,6 +2646,12 @@
           "week": 11,
           "opponent": "SF",
           "value": 38.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "ATL",
+          "value": 58.0
         }
       ],
       "actual": null
@@ -2662,13 +2662,13 @@
       "team": "NO",
       "opponent": "CIN",
       "position": "RB",
-      "per_game": 36.5,
-      "baseline": 36.5,
-      "projection": 42.4,
-      "weight": 0.429,
-      "opp_allowed": 132.4,
+      "per_game": 34.5,
+      "baseline": 34.5,
+      "projection": 39.2,
+      "weight": 0.5,
+      "opp_allowed": 129.3,
       "league_allowed": 113.9,
-      "def_factor": 1.162,
+      "def_factor": 1.136,
       "week": 12,
       "game_id": "2026_12_NO_CIN",
       "commence_time": "2026-11-29T13:00:00-05:00",
@@ -2720,6 +2720,12 @@
           "week": 10,
           "opponent": "CAR",
           "value": 6.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "CIN",
+          "value": 21.0
         }
       ],
       "actual": null
@@ -2730,23 +2736,17 @@
       "team": "HOU",
       "opponent": "BAL",
       "position": "RB",
-      "per_game": 43.6,
-      "baseline": 43.6,
-      "projection": 41.7,
-      "weight": 0.692,
-      "opp_allowed": 108.8,
+      "per_game": 41.4,
+      "baseline": 41.4,
+      "projection": 38.8,
+      "weight": 0.714,
+      "opp_allowed": 106.7,
       "league_allowed": 113.9,
-      "def_factor": 0.955,
+      "def_factor": 0.937,
       "week": 12,
       "game_id": "2026_12_BAL_HOU",
       "commence_time": "2026-11-29T13:00:00-05:00",
       "recent": [
-        {
-          "season": 2025,
-          "week": 18,
-          "opponent": "IND",
-          "value": 48.0
-        },
         {
           "season": 2026,
           "week": 1,
@@ -2800,6 +2800,12 @@
           "week": 10,
           "opponent": "CLE",
           "value": 50.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "BAL",
+          "value": 13.0
         }
       ],
       "actual": null
@@ -2810,23 +2816,17 @@
       "team": "HOU",
       "opponent": "BAL",
       "position": "RB",
-      "per_game": 41.3,
-      "baseline": 41.3,
-      "projection": 39.5,
-      "weight": 0.6,
-      "opp_allowed": 108.8,
+      "per_game": 40.8,
+      "baseline": 40.8,
+      "projection": 38.2,
+      "weight": 0.636,
+      "opp_allowed": 106.7,
       "league_allowed": 113.9,
-      "def_factor": 0.955,
+      "def_factor": 0.937,
       "week": 12,
       "game_id": "2026_12_BAL_HOU",
       "commence_time": "2026-11-29T13:00:00-05:00",
       "recent": [
-        {
-          "season": 2025,
-          "week": 15,
-          "opponent": "LA",
-          "value": 32.0
-        },
         {
           "season": 2025,
           "week": 16,
@@ -2880,6 +2880,12 @@
           "week": 11,
           "opponent": "IND",
           "value": 107.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "BAL",
+          "value": 35.0
         }
       ],
       "actual": null
@@ -2890,23 +2896,17 @@
       "team": "JAX",
       "opponent": "TEN",
       "position": "RB",
-      "per_game": 30.5,
-      "baseline": 30.5,
+      "per_game": 31.0,
+      "baseline": 31.0,
       "projection": 33.1,
-      "weight": 0.714,
-      "opp_allowed": 123.5,
+      "weight": 0.733,
+      "opp_allowed": 121.4,
       "league_allowed": 113.9,
-      "def_factor": 1.084,
+      "def_factor": 1.066,
       "week": 12,
       "game_id": "2026_12_TEN_JAX",
       "commence_time": "2026-11-29T13:00:00-05:00",
       "recent": [
-        {
-          "season": 2026,
-          "week": 1,
-          "opponent": "CLE",
-          "value": 23.0
-        },
         {
           "season": 2026,
           "week": 2,
@@ -2960,6 +2960,12 @@
           "week": 11,
           "opponent": "NYG",
           "value": 28.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "TEN",
+          "value": 38.0
         }
       ],
       "actual": null
@@ -2972,11 +2978,11 @@
       "position": "RB",
       "per_game": 30.5,
       "baseline": 30.5,
-      "projection": 30.5,
+      "projection": 32.0,
       "weight": 0.6,
-      "opp_allowed": 113.8,
+      "opp_allowed": 119.4,
       "league_allowed": 113.9,
-      "def_factor": 0.999,
+      "def_factor": 1.048,
       "week": 12,
       "game_id": "2026_12_ATL_MIN",
       "commence_time": "2026-11-29T13:00:00-05:00",
@@ -3052,11 +3058,11 @@
       "position": "RB",
       "per_game": 26.5,
       "baseline": 26.5,
-      "projection": 29.2,
+      "projection": 30.1,
       "weight": 1.0,
-      "opp_allowed": 125.2,
+      "opp_allowed": 129.3,
       "league_allowed": 113.9,
-      "def_factor": 1.099,
+      "def_factor": 1.135,
       "week": 12,
       "game_id": "2026_12_NYG_IND",
       "commence_time": "2026-11-29T13:00:00-05:00",
@@ -3130,23 +3136,17 @@
       "team": "CIN",
       "opponent": "NO",
       "position": "RB",
-      "per_game": 22.9,
-      "baseline": 22.9,
-      "projection": 25.8,
-      "weight": 0.714,
-      "opp_allowed": 128.3,
+      "per_game": 25.7,
+      "baseline": 25.7,
+      "projection": 28.9,
+      "weight": 0.733,
+      "opp_allowed": 128.2,
       "league_allowed": 113.9,
-      "def_factor": 1.126,
+      "def_factor": 1.125,
       "week": 12,
       "game_id": "2026_12_NO_CIN",
       "commence_time": "2026-11-29T13:00:00-05:00",
       "recent": [
-        {
-          "season": 2026,
-          "week": 1,
-          "opponent": "TB",
-          "value": 20.0
-        },
         {
           "season": 2026,
           "week": 2,
@@ -3200,6 +3200,12 @@
           "week": 11,
           "opponent": "WAS",
           "value": 26.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "NO",
+          "value": 64.0
         }
       ],
       "actual": null
@@ -3212,11 +3218,11 @@
       "position": "QB",
       "per_game": 27.9,
       "baseline": 27.9,
-      "projection": 23.4,
+      "projection": 23.9,
       "weight": 0.556,
-      "opp_allowed": 95.4,
+      "opp_allowed": 97.6,
       "league_allowed": 113.9,
-      "def_factor": 0.838,
+      "def_factor": 0.857,
       "week": 12,
       "game_id": "2026_12_BAL_HOU",
       "commence_time": "2026-11-29T13:00:00-05:00",
@@ -3290,23 +3296,17 @@
       "team": "NYG",
       "opponent": "IND",
       "position": "RB",
-      "per_game": 20.2,
-      "baseline": 20.2,
-      "projection": 22.3,
-      "weight": 0.636,
-      "opp_allowed": 125.7,
+      "per_game": 20.9,
+      "baseline": 20.9,
+      "projection": 23.2,
+      "weight": 0.667,
+      "opp_allowed": 126.3,
       "league_allowed": 113.9,
-      "def_factor": 1.103,
+      "def_factor": 1.109,
       "week": 12,
       "game_id": "2026_12_NYG_IND",
       "commence_time": "2026-11-29T13:00:00-05:00",
       "recent": [
-        {
-          "season": 2025,
-          "week": 16,
-          "opponent": "MIN",
-          "value": 47.0
-        },
         {
           "season": 2025,
           "week": 17,
@@ -3360,6 +3360,12 @@
           "week": 11,
           "opponent": "JAX",
           "value": 5.0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "IND",
+          "value": 29.0
         }
       ],
       "actual": null
@@ -3372,11 +3378,11 @@
       "position": "RB",
       "per_game": 19.7,
       "baseline": 19.7,
-      "projection": 15.3,
+      "projection": 15.7,
       "weight": 0.333,
-      "opp_allowed": 88.5,
+      "opp_allowed": 90.8,
       "league_allowed": 113.9,
-      "def_factor": 0.776,
+      "def_factor": 0.797,
       "week": 12,
       "game_id": "2026_12_TEN_JAX",
       "commence_time": "2026-11-29T13:00:00-05:00",
@@ -3852,7 +3858,7 @@
       "position": "RB",
       "per_game": 60.8,
       "baseline": 60.8,
-      "projection": 47.0,
+      "projection": 47.1,
       "weight": 0.714,
       "opp_allowed": 88.2,
       "league_allowed": 113.9,
