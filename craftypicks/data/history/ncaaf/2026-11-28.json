@@ -4121,7 +4121,9 @@
 "away": "Boise State Broncos",
 "model": {
 "home_win_prob": 0.05191407577965834,
-"away_win_prob": 0.9480859242203417
+"away_win_prob": 0.9480859242203417,
+"market_home_prob": 0.08755760368663595,
+"disagreement": -3.6
 },
 "line_note": [
 "Spread: Boise State Broncos -21.5 \u00b7 Total 77.5",
@@ -4135,23 +4137,23 @@
 "id": "68",
 "name": "Boise State Broncos",
 "color": "0033a0",
-"rank": 17,
-"record": "9-2",
-"games": 11,
+"rank": null,
+"record": "10-2",
+"games": 12,
 "fpi": 34,
 "power_rank": 34,
 "rank_label": "FPI",
 "stats": {
 "ats": [
 5,
-6,
+7,
 0
 ],
-"pts": 37.91,
-"opp": 26.36,
-"giv": 0.82,
-"tak": 0.91,
-"ypp": 6.8
+"pts": 38.83,
+"opp": 26.5,
+"giv": 0.83,
+"tak": 1.0,
+"ypp": 6.9
 }
 },
 "home": {
@@ -4159,22 +4161,22 @@
 "name": "Colorado State Rams",
 "color": "004c23",
 "rank": null,
-"record": "3-8",
-"games": 11,
+"record": "3-9",
+"games": 12,
 "fpi": 123,
 "power_rank": 123,
 "rank_label": "FPI",
 "stats": {
 "ats": [
-5,
+6,
 6,
 0
 ],
-"pts": 33.73,
-"opp": 47.73,
-"giv": 1.0,
-"tak": 1.36,
-"ypp": 6.7
+"pts": 33.25,
+"opp": 47.83,
+"giv": 1.08,
+"tak": 1.33,
+"ypp": 6.6
 }
 }
 },
@@ -4182,9 +4184,9 @@
 "side": "home",
 "team": "Colorado State Rams",
 "line": 21.5,
-"cover": 0.5714,
-"gap": 3.1,
-"raw": 6.2,
+"cover": 0.568,
+"gap": 3.0,
+"raw": 5.9,
 "check": false,
 "tier": "lean",
 "stretch": 0.89
@@ -4328,7 +4330,9 @@
 "away": "San Diego State Aztecs",
 "model": {
 "home_win_prob": 0.5697969122049459,
-"away_win_prob": 0.4302030877950541
+"away_win_prob": 0.4302030877950541,
+"market_home_prob": 0.6037569709421778,
+"disagreement": -3.4
 },
 "line_note": [
 "Spread: Washington State Cougars -3.5 \u00b7 Total 46.5",
@@ -4343,22 +4347,22 @@
 "name": "San Diego State Aztecs",
 "color": "a6192e",
 "rank": null,
-"record": "6-5",
-"games": 11,
+"record": "6-6",
+"games": 12,
 "fpi": 95,
 "power_rank": 95,
 "rank_label": "FPI",
 "stats": {
 "ats": [
 5,
-6,
+7,
 0
 ],
-"pts": 26.36,
-"opp": 31.09,
-"giv": 1.36,
-"tak": 1.27,
-"ypp": 5.3
+"pts": 25.33,
+"opp": 30.17,
+"giv": 1.33,
+"tak": 1.25,
+"ypp": 5.2
 }
 },
 "home": {
@@ -4366,21 +4370,21 @@
 "name": "Washington State Cougars",
 "color": "a60f2d",
 "rank": null,
-"record": "2-9",
-"games": 11,
+"record": "3-9",
+"games": 12,
 "fpi": 96,
 "power_rank": 96,
 "rank_label": "FPI",
 "stats": {
 "ats": [
-6,
+7,
 5,
 0
 ],
-"pts": 23.45,
-"opp": 26.91,
-"giv": 1.27,
-"tak": 0.82,
+"pts": 23.17,
+"opp": 25.83,
+"giv": 1.25,
+"tak": 0.83,
 "ypp": 5.1
 }
 }
@@ -4389,9 +4393,9 @@
 "side": "away",
 "team": "San Diego State Aztecs",
 "line": 3.5,
-"cover": 0.5124,
-"gap": 0.5,
-"raw": 0.9,
+"cover": 0.5082,
+"gap": 0.3,
+"raw": 0.6,
 "check": false,
 "tier": "pass",
 "stretch": 0.89
@@ -5358,12 +5362,12 @@
 "away_win_prob": 0.486438575351159
 },
 "line_note": [
-"Spread: Fresno State Bulldogs -1.5 \u00b7 Total 59.5",
+"Spread: Fresno State Bulldogs -1.5 \u00b7 Total 60.5",
 "FPI line: Fresno State Bulldogs -0.5"
 ],
 "spread_home": -1.5,
 "fpi_margin": 0.476,
-"total": 59.5,
+"total": 60.5,
 "team_stats": {
 "away": {
 "id": "204",
