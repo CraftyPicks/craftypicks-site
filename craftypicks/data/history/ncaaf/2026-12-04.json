@@ -13,11 +13,12 @@
 "away_win_prob": 0.4855842247887505
 },
 "line_note": [
+"Spread: Georgia Southern Eagles -3.5 \u00b7 Total 50.5",
 "FPI line: Georgia Southern Eagles -0.5"
 ],
-"spread_home": null,
+"spread_home": -3.5,
 "fpi_margin": 0.506,
-"total": null,
+"total": 50.5,
 "team_stats": {
 "away": {
 "id": "2348",
@@ -66,6 +67,17 @@
 }
 }
 },
+"ats": {
+"side": "away",
+"team": "Louisiana Tech Bulldogs",
+"line": 3.5,
+"cover": 0.5288,
+"gap": 1.1,
+"raw": 2.1,
+"check": false,
+"tier": "pass",
+"stretch": 0.89
+},
 "espn_id": "401869546",
 "teams": {
 "home": {
@@ -87,7 +99,14 @@
 "sys_ranks": [
 68,
 56
+],
+"system": {
+"side": "away",
+"reasons": [
+"small",
+"defense"
 ]
+}
 },
 {
 "event_id": "401869535",
@@ -101,33 +120,34 @@
 "away_win_prob": 0.18214674532728747
 },
 "line_note": [
+"Spread: Liberty Flames -12.5 \u00b7 Total 52.5",
 "FPI line: Liberty Flames -12.7"
 ],
-"spread_home": null,
+"spread_home": -12.5,
 "fpi_margin": 12.701,
-"total": null,
+"total": 52.5,
 "team_stats": {
 "away": {
 "id": "55",
 "name": "Jacksonville State Gamecocks",
 "color": "cc0000",
 "rank": null,
-"record": "8-3",
-"games": 11,
+"record": "9-3",
+"games": 12,
 "fpi": 94,
 "power_rank": 94,
 "rank_label": "FPI",
 "stats": {
 "ats": [
-5,
+6,
 5,
 1
 ],
-"pts": 28.27,
-"opp": 20.64,
-"giv": 1.45,
-"tak": 0.91,
-"ypp": 6.4
+"pts": 28.25,
+"opp": 20.08,
+"giv": 1.42,
+"tak": 1.0,
+"ypp": 6.3
 }
 },
 "home": {
@@ -135,24 +155,35 @@
 "name": "Liberty Flames",
 "color": "0a254e",
 "rank": null,
-"record": "10-1",
-"games": 11,
+"record": "11-1",
+"games": 12,
 "fpi": 51,
 "power_rank": 51,
 "rank_label": "FPI",
 "stats": {
 "ats": [
-8,
+9,
 3,
 0
 ],
-"pts": 33.91,
-"opp": 14.45,
-"giv": 0.82,
-"tak": 1.36,
-"ypp": 6.6
+"pts": 35.42,
+"opp": 15.67,
+"giv": 0.83,
+"tak": 1.33,
+"ypp": 6.9
 }
 }
+},
+"ats": {
+"side": "away",
+"team": "Jacksonville State Gamecocks",
+"line": 12.5,
+"cover": 0.5339,
+"gap": 1.4,
+"raw": 2.7,
+"check": false,
+"tier": "pass",
+"stretch": 0.89
 },
 "espn_id": "401869535",
 "teams": {
