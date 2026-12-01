@@ -29,6 +29,12 @@ CollegeBasketballData history; every stat as of the game, closing lines):
           together -- so it is not a separate edge. Graded at the implied
           number; books may post a point either side. Added Nov 2026, after
           looking at 12 splits of the under games.
+  SOFTFAV The underdog getting 20 to 24.5 from a favourite ranked 70th or
+          worse: a mid-ranked team rarely wins by 20+. 78-57 (57.8%) on
+          2021-22 to 2025-26 for the games BIGDOG does not already take
+          (with them, 145-110, 56.9%, 54%+ every season); the 2020-21 COVID
+          season is left out, as the user asked. Cutoffs picked after
+          looking. Added Dec 1, 2026.
 
 They replace the Nov 2026 rules (small dog, defense dog, road dog, favourite
 vs 300+), which looked like 61-69% on two weeks but went 50.3% over six
@@ -53,11 +59,14 @@ ROADFAV_FROM = "2026-11-25"  # ROADFAV's first live day (ET): no plays on earlie
 FAVTT_MAX_SPREAD = 10.0      # FAVTT: the spread is under this
 FAVTT_TOTALS = (140.0, 170.0)   # ... and the total in [140, 170)
 FAVTT_FROM = "2026-11-26"    # FAVTT's first live day (ET)
+SOFTFAV_SPREADS = (20.0, 25.0)  # SOFTFAV: the dog gets 20 to 24.5
+SOFTFAV_RANK = 70            # ... from a favourite ranked this or worse
+SOFTFAV_FROM = "2026-12-01"  # SOFTFAV's first live day (ET)
 
-BACKTEST = {"spread": [1997, 1626, 0], "total": [449, 330, 0],
+BACKTEST = {"spread": [2075, 1683, 0], "total": [449, 330, 0],
             "through": "2026-04-06", "seasons": "2020-21 to 2025-26",
             "by_reason": {"bigdog": [1656, 1351], "roadfav": [341, 275], "under": [449, 330],
-                          "favtt": [223, 118]}}
+                          "favtt": [223, 118], "softfav": [78, 57]}}
 
 
 def _ts(stamp) -> float | None:
@@ -127,9 +136,9 @@ def _poor_shot_defense(f: dict | None, med: dict) -> bool:
 
 def plays(spread_home, neutral: bool, home_form: dict | None, away_form: dict | None,
           ranks=(None, None), total=None, conf=None, month=None, med=None,
-          roadfav: bool = True, favtt: bool = True) -> dict:
+          roadfav: bool = True, favtt: bool = True, softfav: bool = True) -> dict:
     """The System's plays for one game: {"side": "home"/"away" or None,
-    "reasons": ["bigdog"], ["roadfav"] or [], "under": bool}. `conf` is
+    "reasons": ["bigdog"], ["softfav"], ["roadfav"] or [], "under": bool}. `conf` is
     whether it is a conference game (None when unknown); `month` the game's
     month; `roadfav` / `favtt` False turn those rules off (games before they
     went live). "fav_tt" is {"side", "line"} for FAVTT, else None."""
@@ -140,6 +149,11 @@ def plays(spread_home, neutral: bool, home_form: dict | None, away_form: dict | 
         if _bigdog(forms[dog], forms[fav]):
             out["side"], out["reasons"] = dog, ["bigdog"]
     rh, ra = ranks or (None, None)
+    if (softfav and not out["side"] and spread_home not in (None, 0) and rh is not None and ra is not None
+            and SOFTFAV_SPREADS[0] <= abs(spread_home) < SOFTFAV_SPREADS[1]):
+        dog, fr = ("home", ra) if spread_home > 0 else ("away", rh)
+        if fr >= SOFTFAV_RANK:
+            out["side"], out["reasons"] = dog, ["softfav"]
     in_conf = (conf is True) if conf is not None else (month in CONF_MONTHS)
     if (roadfav and not out["side"] and not neutral and spread_home is not None
             and 0 < spread_home < ROADFAV_MAX and rh is not None and ra is not None
@@ -165,7 +179,8 @@ def for_game(store: dict, home_id, away_id, commence, spread_home, neutral: bool
     return plays(spread_home, neutral, forms.get(str(home_id)), forms.get(str(away_id)),
                  ranks, total, conf, et.month if et else None, medians(forms),
                  roadfav=bool(et) and et.date().isoformat() >= ROADFAV_FROM,
-                 favtt=bool(et) and et.date().isoformat() >= FAVTT_FROM)
+                 favtt=bool(et) and et.date().isoformat() >= FAVTT_FROM,
+                 softfav=bool(et) and et.date().isoformat() >= SOFTFAV_FROM)
 
 
 def grade(play: dict, spread_home, home_score, away_score, total=None) -> dict:
@@ -270,6 +285,22 @@ def _self_test() -> None:
     assert for_game(store, "B", "P", "2026-11-24T23:00Z", -3.5, False, total=143.5, conf=False)["fav_tt"] is None, \
         "before FAVTT went live"
     assert for_game(store, "B", "P", "2026-11-27T00:00Z", -3.5, False, total=143.5, conf=False)["fav_tt"]
+    # SOFTFAV: the dog getting 20 to 24.5 when the favourite is ranked 70th
+    # or worse; BIGDOG keeps the game when both fire.
+    sf = plays(-22.5, False, f["M"], f["N"], ranks=(79, 207), med=med)
+    assert sf["side"] == "away" and sf["reasons"] == ["softfav"], sf
+    assert plays(22.5, True, f["M"], f["N"], ranks=(207, 101), med=med)["reasons"] == ["softfav"], "home dog, neutral"
+    assert plays(-22.5, False, f["M"], f["N"], ranks=(69, 207), med=med)["side"] is None, "favourite top 69"
+    assert plays(-25.0, False, f["M"], f["N"], ranks=(120, 300), med=med)["side"] is None, "25 is too many"
+    assert plays(-19.5, False, f["M"], f["N"], ranks=(120, 300), med=med)["side"] is None, "under 20"
+    assert plays(-20.0, False, f["M"], f["N"], ranks=(120, 300), med=med)["side"] == "away"
+    assert plays(-22.5, False, f["M"], f["N"], med=med)["side"] is None, "no ranks"
+    assert plays(-22.5, False, f["M"], f["N"], ranks=(79, 207), med=med, softfav=False)["side"] is None
+    assert plays(-22.5, False, f["B"], f["D"], ranks=(79, 207), med=med)["reasons"] == ["bigdog"], "BIGDOG first"
+    store["games"]["sf"] = {"event_id": "sf", "commence_time": "2026-11-30T23:00Z", "completed": False,
+                            "home": {"id": "M"}, "away": {"id": "N"}}
+    assert for_game(store, "M", "N", "2026-11-30T23:00Z", -22.5, False, (79, 207))["side"] is None, "before SOFTFAV"
+    assert for_game(store, "M", "N", "2026-12-02T00:00Z", -22.5, False, (79, 207))["reasons"] == ["softfav"]
     # for_game: forms as of the start; no leak from the game itself.
     store["games"]["late"] = g("late", 20, "B", "D", 90, 60, bx(5, 10, 33, 60, 9, 22), bx(4, 15, 20, 60, 5, 20))
     q = for_game(store, "B", "D", "2026-11-20T23:00Z", -12.0, False, total=150.0, conf=True)
