@@ -113,12 +113,12 @@
 "away_win_prob": 0.40452845538754434
 },
 "line_note": [
-"Spread: Miami Hurricanes -3.5 \u00b7 Total 57.5",
+"Spread: Miami Hurricanes -3.5 \u00b7 Total 56.5",
 "FPI line: Miami Hurricanes -3.4"
 ],
 "spread_home": -3.5,
 "fpi_margin": 3.382999999999999,
-"total": 57.5,
+"total": 56.5,
 "team_stats": {
 "away": {
 "id": "154",
@@ -312,44 +312,21 @@
 "league": "ncaaf",
 "commence_time": "2026-12-06T01:00Z",
 "date": "2026-12-05",
-"home": "UCLA Bruins",
-"away": "Indiana Hoosiers",
+"home": "Indiana Hoosiers",
+"away": "UCLA Bruins",
 "model": {
-"home_win_prob": 0.21434697135120911,
-"away_win_prob": 0.7856530286487908
+"home_win_prob": 0.7856530286487908,
+"away_win_prob": 0.21434697135120917
 },
 "line_note": [
 "Spread: Indiana Hoosiers -14 \u00b7 Total 38.5",
 "FPI line: Indiana Hoosiers -11.1"
 ],
-"spread_home": 14.0,
-"fpi_margin": -11.079999999999998,
+"spread_home": -14.0,
+"fpi_margin": 11.079999999999998,
 "total": 38.5,
 "team_stats": {
 "away": {
-"id": "84",
-"name": "Indiana Hoosiers",
-"color": "970310",
-"rank": 14,
-"record": "10-2",
-"games": 12,
-"fpi": 7,
-"power_rank": 7,
-"rank_label": "FPI",
-"stats": {
-"ats": [
-3,
-9,
-0
-],
-"pts": 32.0,
-"opp": 13.83,
-"giv": 0.58,
-"tak": 1.25,
-"ypp": 6.9
-}
-},
-"home": {
 "id": "26",
 "name": "UCLA Bruins",
 "color": "2774ae",
@@ -371,10 +348,33 @@
 "tak": 2.67,
 "ypp": 6.0
 }
+},
+"home": {
+"id": "84",
+"name": "Indiana Hoosiers",
+"color": "970310",
+"rank": 14,
+"record": "10-2",
+"games": 12,
+"fpi": 7,
+"power_rank": 7,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+3,
+9,
+0
+],
+"pts": 32.0,
+"opp": 13.83,
+"giv": 0.58,
+"tak": 1.25,
+"ypp": 6.9
+}
 }
 },
 "ats": {
-"side": "home",
+"side": "away",
 "team": "UCLA Bruins",
 "line": 14.0,
 "cover": 0.5969,
@@ -387,27 +387,27 @@
 "espn_id": "401869534",
 "teams": {
 "home": {
-"id": "26",
-"color": "2774ae",
-"abbr": "UCLA",
-"school": "UCLA",
-"short_": "UCLA"
-},
-"away": {
 "id": "84",
 "color": "970310",
 "abbr": "IU",
 "school": "Indiana",
 "short_": "Indiana"
+},
+"away": {
+"id": "26",
+"color": "2774ae",
+"abbr": "UCLA",
+"school": "UCLA",
+"short_": "UCLA"
 }
 },
 "sys_neutral": true,
 "sys_ranks": [
-33,
-7
+7,
+33
 ],
 "system": {
-"side": "home",
+"side": "away",
 "reasons": [
 "defense"
 ]
@@ -425,10 +425,10 @@
 "away_win_prob": 0.5106561905765754
 },
 "line_note": [
-"Spread: UTSA Roadrunners -7.5 \u00b7 Total 54.5",
+"Spread: UTSA Roadrunners -7 \u00b7 Total 54.5",
 "FPI line: North Texas Mean Green -0.4"
 ],
-"spread_home": -7.5,
+"spread_home": -7.0,
 "fpi_margin": -0.3740000000000001,
 "total": 54.5,
 "team_stats": {
@@ -482,10 +482,10 @@
 "ats": {
 "side": "away",
 "team": "North Texas Mean Green",
-"line": 7.5,
-"cover": 0.6005,
-"gap": 3.9,
-"raw": 7.7,
+"line": 7.0,
+"cover": 0.5945,
+"gap": 3.6,
+"raw": 7.2,
 "check": false,
 "tier": "lean",
 "stretch": 0.83
@@ -515,7 +515,7 @@
 "system": {
 "side": "away",
 "reasons": [
-"road"
+"small"
 ]
 }
 }
