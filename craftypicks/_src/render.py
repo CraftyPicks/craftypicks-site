@@ -1494,7 +1494,7 @@ def _gm_summary(items: list[tuple[int, str]]) -> str:
 _TIER_TAG = {"best": "pc_best", "lean": "pc_lean", "check": "pc_check"}
 
 
-SYS_REASON = {"bigdog": "sys_bigdog", "roadfav": "sys_roadfav", "softfav": "sys_softfav", "rateddog": "sys_rateddog",
+SYS_REASON = {"bigdog": "sys_bigdog", "roadfav": "sys_roadfav", "softfav": "sys_softfav", "rateddog": "sys_rateddog", "inside": "sys_inside",
               # Football's rules (ncaaf_rules) still use these.
               "small": "sys_small", "road": "sys_road", "defense": "sys_defense",
               "favbottom": "sys_favbottom"}
@@ -1608,7 +1608,7 @@ def _sys_box(r: dict) -> str:
         if w + l:
             pct = round(100 * w / (w + l))
             # SOFTFAV's backtest leaves out the 2020-21 COVID season.
-            when = (_("sys_rate_since2021") if kind in ("softfav", "rateddog")
+            when = (_("sys_rate_since2021") if kind in ("softfav", "rateddog", "inside")
                     else _rate_span(lg, through))
             if res:
                 note = _("sys_rate_done", p=pct, r=f"{w}-{l}", when=when)
@@ -1699,14 +1699,14 @@ def rules_section(days: dict[str, list[dict]], since: str, league: str = "ncaab"
     if foot:
         kinds = (("spread", "sys_spread_plays", bt["spread"]),)
     else:
-        kinds = tuple((k, SYS_REASON[k], list(bt["by_reason"][k]) + [0]) for k in ("bigdog", "softfav", "rateddog", "roadfav")) \
+        kinds = tuple((k, SYS_REASON[k], list(bt["by_reason"][k]) + [0]) for k in ("bigdog", "softfav", "rateddog", "inside", "roadfav")) \
             + (("total", "sys_total_plays", bt["total"]),
                ("favtt", "sys_favtt_plays", list(bt["by_reason"]["favtt"]) + [0]))
     rows = "".join(f'<tr><th scope="row">{_(lab)}</th>{cell(rec.get(k, [0, 0, 0]))}{cell(b)}</tr>'
                    for k, lab, b in kinds)
     rules = (("sysf_rule_small", "sysf_rule_defense", "sysf_rule_road", "sysf_rule_fav",
               "sysf_rule_gap", "sysf_rule_wait") if foot else
-             ("sys_rule_bigdog", "sys_rule_softfav", "sys_rule_rateddog", "sys_rule_roadfav", "sys_rule_under", "sys_rule_favtt"))
+             ("sys_rule_bigdog", "sys_rule_softfav", "sys_rule_rateddog", "sys_rule_inside", "sys_rule_roadfav", "sys_rule_under", "sys_rule_favtt"))
     return (f'<section class="sys-sec"><h2 class="sc-h">{_("sys_head")}</h2>'
             f'<ul class="sys-rules">{"".join(f"<li>{_(k)}</li>" for k in rules)}'
             f'</ul>'
@@ -4540,6 +4540,13 @@ def _test_pick_card() -> None:
     assert "<b>56%</b><small>250-195</small>" in sl3 and "Win rate for this play, since 2021" in sl3
     assert '<span class="gm-sys-site">Road dog</span>' in sl3
     assert "Better-ranked road underdog:" in box and "250-195" in box
+    # INSIDE: a favourite rule with its own reason, rate and row.
+    inrow = dict(sysrow, event_id="in", markets={"spreads": {"point": -3.5, "side_a": "home"}, "totals": {"point": 142.5}},
+                 system={"side": "home", "reasons": ["inside"], "under": False})
+    sl4 = college_list([inrow])
+    assert "<small>Strong-inside home favorite</small>" in sl4 and "<b>62%</b><small>81-50</small>" in sl4, sl4
+    assert '<span class="gm-sys-site">Home fav</span>' in sl4
+    assert "Strong-inside home favorite:" in box and "81-50" in box
     rr = rules_record({"2026-11-25": [dict(rfrow, final={"away": 70, "home": 60})]}, "2026-11-21")
     assert rr["roadfav"] == [1, 0, 0] and rr["spread"] == [1, 0, 0], rr
     assert "Tracking" not in box and "300+" not in box, "the old tracking rows are retired"

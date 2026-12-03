@@ -477,8 +477,8 @@ H2H_SEASONS = 4          # past seasons searched for head-to-head
 BOX_TRIES = 3
 # Bumped whenever parse_box starts capturing a new stat: every stored box
 # below this version is fetched once more. 2 added FG, assists and blocks;
-# 3 added three-pointers.
-BOX_VERSION = 3
+# 3 added three-pointers; 4 points in the paint (for INSIDE).
+BOX_VERSION = 4
 
 
 def season_for(day) -> int:

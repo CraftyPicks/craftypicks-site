@@ -157,7 +157,8 @@ def parse_event(ev) -> dict | None:
 
 
 def parse_box(summary) -> dict:
-    """Per team: rebounds, steals, turnovers and each player's points.
+    """Per team: rebounds, steals, turnovers, points in the paint and each
+    player's points.
 
     totalTurnovers, not turnovers: the latter leaves out team turnovers
     (shot-clock violations and the like), which still count as a giveaway.
@@ -180,6 +181,7 @@ def parse_box(summary) -> dict:
                     "fga": _int(fg[1]) if len(fg) == 2 else None,
                     "tpm": _int(tp[0]) if len(tp) == 2 else None,
                     "tpa": _int(tp[1]) if len(tp) == 2 else None,
+                    "paint": _int(st.get("pointsInPaint")),
                     "players": {}}
     for t in box.get("players") or []:
         tid = str((t.get("team") or {}).get("id", ""))
@@ -406,7 +408,8 @@ def _fx_summary():
                 {"name": "steals", "displayValue": str(stl)},
                 {"name": "blocks", "displayValue": "3"},
                 {"name": "turnovers", "displayValue": str(tov - 1)},
-                {"name": "totalTurnovers", "displayValue": str(tov)}]
+                {"name": "totalTurnovers", "displayValue": str(tov)},
+                {"name": "pointsInPaint", "displayValue": "30"}]
 
     return {
         "boxscore": {
@@ -504,6 +507,7 @@ def _self_test() -> None:
     assert b["2509"]["reb"] == 38 and b["2509"]["stl"] == 7
     assert (b["2509"]["tpm"], b["2509"]["tpa"]) == (9, 23), "three-pointers made-attempted"
     assert b["2509"]["tov"] == 9, "totalTurnovers, not turnovers"
+    assert b["2509"]["paint"] == 30, "points in the paint"
     assert b["2509"]["players"] == {"1": 22, "2": 15}, "DNP must be dropped"
     assert b["2335"]["players"] == {"9": 31}
     assert b["_1h"] == {"2509": 36, "2335": 30}

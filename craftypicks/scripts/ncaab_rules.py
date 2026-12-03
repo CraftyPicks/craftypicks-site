@@ -42,6 +42,13 @@ CollegeBasketballData history; every stat as of the game, closing lines):
           57%/49%/52%/61%/62% by season. Every split held 53-58% (spread,
           conference, month, stats) and the rate rose with the gap; found
           by slicing after looking. Added Dec 2, 2026.
+  INSIDE  The home favourite giving under 10 when it is top-25% in
+          rebounding and in paint defence (fewest paint points allowed)
+          against a top-25% FG% and 3PT% offence: 81-50 (61.8%) on 2021-22
+          to 2025-26, games the underdog rules leave alone; 56% on 2025-26
+          when chosen on the seasons before. A mix of two outside systems.
+          About 26 plays a season. Needs box scores with points in the
+          paint (BOX_VERSION 4). Added Dec 4, 2026.
 
 They replace the Nov 2026 rules (small dog, defense dog, road dog, favourite
 vs 300+), which looked like 61-69% on two weeks but went 50.3% over six
@@ -62,6 +69,8 @@ UNDER_MONTHS = (11, 12)   # UNDER's window when the conference flag is unknown
 ROADFAV_MAX = 10.0        # ROADFAV: the favourite gives less than this
 ROADFAV_GAP = 25          # ... with the teams fewer than this many ranks apart
 CONF_MONTHS = (1, 2, 3, 4)   # ROADFAV's window when the conference flag is unknown
+INSIDE_MAX = 10.0            # INSIDE: the home favourite gives less than this
+INSIDE_FROM = "2026-12-04"   # INSIDE's first live day (ET)
 ROADFAV_FROM = "2026-11-25"  # ROADFAV's first live day (ET): no plays on earlier games
 FAVTT_MAX_SPREAD = 10.0      # FAVTT: the spread is under this
 FAVTT_TOTALS = (140.0, 170.0)   # ... and the total in [140, 170)
@@ -74,11 +83,11 @@ RATEDDOG_GAP = 75            # ... at least this many spots above the home favou
 RATEDDOG_MAX = 10.0          # ... getting less than this
 RATEDDOG_FROM = "2026-12-02" # RATEDDOG's first live day (ET)
 
-BACKTEST = {"spread": [2325, 1878, 0], "total": [449, 330, 0],
+BACKTEST = {"spread": [2406, 1928, 0], "total": [449, 330, 0],
             "through": "2026-04-06", "seasons": "2020-21 to 2025-26",
             "by_reason": {"bigdog": [1656, 1351], "roadfav": [341, 275], "under": [449, 330],
                           "favtt": [223, 118], "softfav": [78, 57],
-                          "rateddog": [250, 195]}}
+                          "rateddog": [250, 195], "inside": [81, 50]}}
 
 
 def _ts(stamp) -> float | None:
@@ -103,7 +112,9 @@ def team_forms(store: dict, before) -> dict:
         for me, ot in (("home", "away"), ("away", "home")):
             tid, oid = str(g[me]["id"]), str(g[ot]["id"])
             a = acc.setdefault(tid, {"n": 0, "pa": 0.0, "box": 0, "stl": 0.0, "tovf": 0.0,
-                                     "shot": 0, "ofgm": 0, "ofga": 0, "otpm": 0, "otpa": 0})
+                                     "shot": 0, "ofgm": 0, "ofga": 0, "otpm": 0, "otpa": 0,
+                                     "rebn": 0, "reb": 0, "own": 0, "fgm": 0, "fga": 0, "tpm": 0,
+                                     "tpa": 0, "paint_n": 0, "opaint": 0})
             a["n"] += 1
             a["pa"] += g[f"{ot}_score"]
             mb, ob = box.get(tid) or {}, box.get(oid) or {}
@@ -115,6 +126,16 @@ def team_forms(store: dict, before) -> dict:
                 a["shot"] += 1
                 for k in ("fgm", "fga", "tpm", "tpa"):
                     a[f"o{k}"] += ob[k]
+            if mb.get("reb") is not None:
+                a["rebn"] += 1
+                a["reb"] += mb["reb"]
+            if all(mb.get(k) is not None for k in ("fgm", "fga", "tpm", "tpa")) and mb["fga"]:
+                a["own"] += 1
+                for k in ("fgm", "fga", "tpm", "tpa"):
+                    a[k] += mb[k]
+            if ob.get("paint") is not None:
+                a["paint_n"] += 1
+                a["opaint"] += ob["paint"]
     out = {}
     for tid, a in acc.items():
         out[tid] = {
@@ -123,7 +144,13 @@ def team_forms(store: dict, before) -> dict:
             "tovf": a["tovf"] / a["box"] if a["box"] else None,
             "shot": a["shot"],
             "oefg": (a["ofgm"] + 0.5 * a["otpm"]) / a["ofga"] if a["ofga"] else None,
-            "otpp": a["otpm"] / a["otpa"] if a["otpa"] else None}
+            "otpp": a["otpm"] / a["otpa"] if a["otpa"] else None,
+            # INSIDE: own rebounds, FG% and 3PT%; points in the paint allowed.
+            "reb": a["reb"] / a["rebn"] if a["rebn"] else None,
+            "fgp": a["fgm"] / a["fga"] if a["fga"] else None,
+            "tpp": a["tpm"] / a["tpa"] if a["tpa"] else None,
+            "paint_n": a["paint_n"],
+            "opaint": a["opaint"] / a["paint_n"] if a["paint_n"] else None}
     return out
 
 
@@ -131,6 +158,29 @@ def medians(forms: dict) -> dict:
     """The median team's oefg and otpp, over teams with MIN_BOX shot boxes."""
     pool = [f for f in forms.values() if f["shot"] >= MIN_BOX]
     return {k: statistics.median(f[k] for f in pool) if pool else None for k in ("oefg", "otpp")}
+
+
+def quartiles(forms: dict) -> dict:
+    """INSIDE's cut-offs over teams with MIN_BOX paint boxes: the 75th
+    percentile of rebounds, FG% and 3PT%, the 25th of paint points allowed."""
+    pool = [f for f in forms.values() if f.get("paint_n", 0) >= MIN_BOX
+            and None not in (f.get("reb"), f.get("fgp"), f.get("tpp"), f.get("opaint"))]
+    if len(pool) < 8:
+        return {}
+
+    def q(k, p):
+        v = sorted(f[k] for f in pool)
+        return v[int(p * (len(v) - 1))]
+    return {"reb": q("reb", .75), "opaint": q("opaint", .25), "fgp": q("fgp", .75), "tpp": q("tpp", .75)}
+
+
+def _inside(home: dict | None, away: dict | None, q: dict) -> bool:
+    if not q or not home or not away or min(home.get("paint_n", 0), away.get("paint_n", 0)) < MIN_BOX:
+        return False
+    if None in (home.get("reb"), home.get("opaint"), away.get("fgp"), away.get("tpp")):
+        return False
+    return (home["reb"] >= q["reb"] and home["opaint"] <= q["opaint"]
+            and away["fgp"] >= q["fgp"] and away["tpp"] >= q["tpp"])
 
 
 def _bigdog(dog: dict | None, fav: dict | None) -> bool:
@@ -149,7 +199,7 @@ def _poor_shot_defense(f: dict | None, med: dict) -> bool:
 def plays(spread_home, neutral: bool, home_form: dict | None, away_form: dict | None,
           ranks=(None, None), total=None, conf=None, month=None, med=None,
           roadfav: bool = True, favtt: bool = True, softfav: bool = True,
-          rateddog: bool = True) -> dict:
+          rateddog: bool = True, quart: dict | None = None, inside: bool = True) -> dict:
     """The System's plays for one game: {"side": "home"/"away" or None,
     "reasons": ["bigdog"], ["softfav"], ["rateddog"], ["roadfav"] or [],
     "under": bool}. `conf` is
@@ -172,6 +222,9 @@ def plays(spread_home, neutral: bool, home_form: dict | None, away_form: dict | 
             and -RATEDDOG_MAX < spread_home < 0 and rh is not None and ra is not None
             and RATEDDOG_RANKS[0] <= ra <= RATEDDOG_RANKS[1] and rh - ra >= RATEDDOG_GAP):
         out["side"], out["reasons"] = "away", ["rateddog"]
+    if (inside and not out["side"] and not neutral and spread_home is not None
+            and -INSIDE_MAX < spread_home < 0 and _inside(home_form, away_form, quart or {})):
+        out["side"], out["reasons"] = "home", ["inside"]
     in_conf = (conf is True) if conf is not None else (month in CONF_MONTHS)
     if (roadfav and not out["side"] and not neutral and spread_home is not None
             and 0 < spread_home < ROADFAV_MAX and rh is not None and ra is not None
@@ -196,6 +249,7 @@ def for_game(store: dict, home_id, away_id, commence, spread_home, neutral: bool
     et = datetime.fromtimestamp(t, timezone.utc) - timedelta(hours=5) if t is not None else None
     return plays(spread_home, neutral, forms.get(str(home_id)), forms.get(str(away_id)),
                  ranks, total, conf, et.month if et else None, medians(forms),
+                 quart=quartiles(forms), inside=bool(et) and et.date().isoformat() >= INSIDE_FROM,
                  roadfav=bool(et) and et.date().isoformat() >= ROADFAV_FROM,
                  favtt=bool(et) and et.date().isoformat() >= FAVTT_FROM,
                  softfav=bool(et) and et.date().isoformat() >= SOFTFAV_FROM,
@@ -336,6 +390,28 @@ def _self_test() -> None:
                             "home": {"id": "M"}, "away": {"id": "N"}}
     assert for_game(store, "M", "N", "2026-12-01T23:00Z", -2.5, False, (260, 150))["side"] is None, "before RATEDDOG"
     assert for_game(store, "M", "N", "2026-12-03T00:00Z", -2.5, False, (260, 150))["reasons"] == ["rateddog"]
+    # INSIDE: home favourite under 10, top-25% rebounding and paint defence,
+    # against a top-25% FG% and 3PT% offence. Quartiles over a pool of teams.
+    pool = {f"t{i}": {"box": 5, "paint_n": 5, "reb": 30 + i, "opaint": 40 - i, "fgp": .40 + i / 100,
+                      "tpp": .30 + i / 100} for i in range(9)}
+    qq = quartiles(pool)
+    assert qq["reb"] == 36 and qq["opaint"] == 34, qq
+    assert abs(qq["fgp"] - .46) < 1e-9 and abs(qq["tpp"] - .36) < 1e-9, qq
+    big = dict(f["M"], box=5, paint_n=5, reb=37, opaint=33, fgp=.40, tpp=.30)
+    shoot = dict(f["N"], box=5, paint_n=5, reb=30, opaint=40, fgp=.47, tpp=.37)
+    ins = plays(-3.5, False, big, shoot, quart=qq, med=med)
+    assert ins["side"] == "home" and ins["reasons"] == ["inside"], ins
+    assert plays(-3.5, True, big, shoot, quart=qq, med=med)["side"] is None, "neutral site"
+    assert plays(3.5, False, big, shoot, quart=qq, med=med)["side"] is None, "home dog"
+    assert plays(-10.0, False, big, shoot, quart=qq, med=med)["reasons"] != ["inside"], "spread 10"
+    assert plays(-3.5, False, dict(big, reb=35), shoot, quart=qq, med=med)["side"] is None, "rebounding"
+    assert plays(-3.5, False, dict(big, opaint=35), shoot, quart=qq, med=med)["side"] is None, "paint defence"
+    assert plays(-3.5, False, big, dict(shoot, tpp=.35), quart=qq, med=med)["side"] is None, "3PT%"
+    assert plays(-3.5, False, big, dict(shoot, fgp=.45), quart=qq, med=med)["side"] is None, "FG%"
+    assert plays(-3.5, False, dict(big, paint_n=2), shoot, quart=qq, med=med)["side"] is None, "too few paint boxes"
+    assert plays(-3.5, False, big, shoot, quart=qq, med=med, inside=False)["side"] is None
+    # A road-dog rule backing the visitor keeps the game.
+    assert plays(-2.5, False, big, shoot, ranks=(260, 150), quart=qq, med=med)["reasons"] == ["rateddog"]
     # for_game: forms as of the start; no leak from the game itself.
     store["games"]["late"] = g("late", 20, "B", "D", 90, 60, bx(5, 10, 33, 60, 9, 22), bx(4, 15, 20, 60, 5, 20))
     q = for_game(store, "B", "D", "2026-11-20T23:00Z", -12.0, False, total=150.0, conf=True)
