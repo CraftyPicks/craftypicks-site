@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-03",
-  "date_label": "Thursday, December 3, 2026",
+  "date": "2026-12-04",
+  "date_label": "Friday, December 4, 2026",
   "rows": [
     {
-      "tab": "system",
-      "event_id": "401919206",
-      "date": "2026-12-04",
-      "commence_time": "2026-12-04T00:30Z",
+      "tab": "1h",
+      "event_id": "401913532",
+      "date": "2026-12-05",
+      "commence_time": "2026-12-05T00:00Z",
       "home": {
-        "id": "2739",
-        "name": "Green Bay Phoenix",
-        "abbr": "GB",
-        "short": "Green Bay",
-        "school": "Green Bay",
-        "color": "006633",
-        "rank": null,
-        "record": "4-5"
+        "id": "356",
+        "name": "Illinois Fighting Illini",
+        "abbr": "ILL",
+        "short": "Illinois",
+        "school": "Illinois",
+        "color": "ff5f05",
+        "rank": 4,
+        "record": "7-1"
       },
       "away": {
-        "id": "2459",
-        "name": "Northern Illinois Huskies",
-        "abbr": "NIU",
-        "short": "N Illinois",
-        "school": "Northern Illinois",
-        "color": "c8102e",
-        "rank": null,
-        "record": "6-3"
+        "id": "41",
+        "name": "UConn Huskies",
+        "abbr": "CONN",
+        "short": "UConn",
+        "school": "UConn",
+        "color": "0c2340",
+        "rank": 16,
+        "record": "5-2"
       },
-      "side": "away",
-      "line": 1.5,
-      "est": false,
+      "side": "home",
+      "line": -3.0,
+      "est": true,
       "ml": null,
       "checks": [
         {
           "key": "reb",
           "mark": "y",
           "v": [
-            38.0,
-            33.11
+            49.75,
+            35.14
           ]
         },
         {
@@ -45,17 +45,8 @@
           "mark": "y",
           "v": [
             5,
-            2,
-            "away"
-          ]
-        },
-        {
-          "key": "bpi",
-          "mark": "na",
-          "v": [
-            195,
-            258,
-            1.5
+            1,
+            "home"
           ]
         },
         {
@@ -63,14 +54,101 @@
           "mark": "na",
           "v": [
             0,
-            0
+            1
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "y",
+          "v": [
+            3,
+            2
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "y",
+          "v": [
+            5,
+            5,
+            "home"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "n",
+          "v": [
+            1.9,
+            7.9
+          ]
+        }
+      ],
+      "passed": 4,
+      "applicable": 5,
+      "postseason": false,
+      "under_note": false,
+      "total": 162.5
+    },
+    {
+      "tab": "1h",
+      "event_id": "401924765",
+      "date": "2026-12-05",
+      "commence_time": "2026-12-05T00:00Z",
+      "home": {
+        "id": "2217",
+        "name": "Fairfield Stags",
+        "abbr": "FAIR",
+        "short": "Fairfield",
+        "school": "Fairfield",
+        "color": "000000",
+        "rank": null,
+        "record": "6-2"
+      },
+      "away": {
+        "id": "2363",
+        "name": "Manhattan Jaspers",
+        "abbr": "MAN",
+        "short": "Manhattan",
+        "school": "Manhattan",
+        "color": "4f8537",
+        "rank": null,
+        "record": "3-6"
+      },
+      "side": "home",
+      "line": -4.0,
+      "est": true,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "y",
+          "v": [
+            37.75,
+            33.56
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "n",
+          "v": [
+            2,
+            2,
+            "home"
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "y",
+          "v": [
+            3,
+            5
           ]
         },
         {
           "key": "depth",
           "mark": "n",
           "v": [
-            2,
+            1,
             0
           ]
         },
@@ -80,93 +158,6 @@
           "v": [
             4,
             5,
-            "away"
-          ]
-        },
-        {
-          "key": "def",
-          "mark": "y",
-          "v": [
-            0.7,
-            0.4
-          ]
-        }
-      ],
-      "passed": 4,
-      "applicable": 5,
-      "postseason": false,
-      "under_note": false,
-      "total": 141.5
-    },
-    {
-      "tab": "1h",
-      "event_id": "401917379",
-      "date": "2026-12-04",
-      "commence_time": "2026-12-04T03:00Z",
-      "home": {
-        "id": "2463",
-        "name": "Cal State Northridge Matadors",
-        "abbr": "CSUN",
-        "short": "CSU Northridge",
-        "school": "Cal State Northridge",
-        "color": "b50000",
-        "rank": null,
-        "record": "2-4"
-      },
-      "away": {
-        "id": "13",
-        "name": "Cal Poly Mustangs",
-        "abbr": "CP",
-        "short": "Cal Poly",
-        "school": "Cal Poly",
-        "color": "1E4D2B",
-        "rank": null,
-        "record": "3-3"
-      },
-      "side": "home",
-      "line": -2.5,
-      "est": true,
-      "ml": null,
-      "checks": [
-        {
-          "key": "reb",
-          "mark": "y",
-          "v": [
-            47.5,
-            38.83
-          ]
-        },
-        {
-          "key": "ats",
-          "mark": "na",
-          "v": [
-            0,
-            1,
-            "home"
-          ]
-        },
-        {
-          "key": "h2h",
-          "mark": "y",
-          "v": [
-            5,
-            5
-          ]
-        },
-        {
-          "key": "depth",
-          "mark": "y",
-          "v": [
-            3,
-            1
-          ]
-        },
-        {
-          "key": "form",
-          "mark": "na",
-          "v": [
-            0,
-            2,
             "home"
           ]
         },
@@ -174,28 +165,28 @@
           "key": "def",
           "mark": "y",
           "v": [
-            -1.8,
-            -6.7
+            3.4,
+            0.7
           ]
         }
       ],
       "passed": 4,
-      "applicable": 4,
+      "applicable": 6,
       "postseason": false,
       "under_note": false,
-      "total": 173.5
+      "total": 143.5
     }
   ],
   "summary": {
     "system": {
-      "w": 2,
+      "w": 3,
       "l": 3,
       "p": 0,
-      "pending": 1,
-      "units": -1.18,
+      "pending": 0,
+      "units": -0.27,
       "checks": {
         "reb": [
-          2,
+          3,
           3
         ],
         "h2h": [
@@ -207,32 +198,32 @@
           2
         ],
         "def": [
-          2,
+          3,
           3
         ],
         "ats": [
-          0,
+          1,
           3
         ],
         "form": [
-          0,
+          1,
           1
         ]
       }
     },
     "1h": {
-      "w": 20,
+      "w": 21,
       "l": 29,
       "p": 1,
-      "pending": 1,
-      "units": -10.82,
+      "pending": 2,
+      "units": -9.91,
       "checks": {
         "reb": [
-          16,
+          17,
           25
         ],
         "depth": [
-          9,
+          10,
           12
         ],
         "form": [
@@ -240,11 +231,11 @@
           28
         ],
         "def": [
-          19,
+          20,
           28
         ],
         "h2h": [
-          3,
+          4,
           4
         ],
         "ats": [
@@ -5459,7 +5450,13 @@
       "applicable": 5,
       "postseason": false,
       "under_note": false,
-      "total": 141.5
+      "total": 141.5,
+      "result": "W",
+      "closing": 1.5,
+      "final": [
+        74,
+        71
+      ]
     },
     {
       "tab": "1h",
@@ -5546,7 +5543,186 @@
       "applicable": 4,
       "postseason": false,
       "under_note": false,
-      "total": 173.5
+      "total": 173.5,
+      "result": "W",
+      "final": [
+        92,
+        96
+      ]
+    },
+    {
+      "tab": "1h",
+      "event_id": "401913532",
+      "date": "2026-12-05",
+      "commence_time": "2026-12-05T00:00Z",
+      "home": {
+        "id": "356",
+        "name": "Illinois Fighting Illini",
+        "abbr": "ILL",
+        "short": "Illinois",
+        "school": "Illinois",
+        "color": "ff5f05",
+        "rank": 4,
+        "record": "7-1"
+      },
+      "away": {
+        "id": "41",
+        "name": "UConn Huskies",
+        "abbr": "CONN",
+        "short": "UConn",
+        "school": "UConn",
+        "color": "0c2340",
+        "rank": 16,
+        "record": "5-2"
+      },
+      "side": "home",
+      "line": -3.0,
+      "est": true,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "y",
+          "v": [
+            49.75,
+            35.14
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "y",
+          "v": [
+            5,
+            1,
+            "home"
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "na",
+          "v": [
+            0,
+            1
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "y",
+          "v": [
+            3,
+            2
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "y",
+          "v": [
+            5,
+            5,
+            "home"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "n",
+          "v": [
+            1.9,
+            7.9
+          ]
+        }
+      ],
+      "passed": 4,
+      "applicable": 5,
+      "postseason": false,
+      "under_note": false,
+      "total": 162.5
+    },
+    {
+      "tab": "1h",
+      "event_id": "401924765",
+      "date": "2026-12-05",
+      "commence_time": "2026-12-05T00:00Z",
+      "home": {
+        "id": "2217",
+        "name": "Fairfield Stags",
+        "abbr": "FAIR",
+        "short": "Fairfield",
+        "school": "Fairfield",
+        "color": "000000",
+        "rank": null,
+        "record": "6-2"
+      },
+      "away": {
+        "id": "2363",
+        "name": "Manhattan Jaspers",
+        "abbr": "MAN",
+        "short": "Manhattan",
+        "school": "Manhattan",
+        "color": "4f8537",
+        "rank": null,
+        "record": "3-6"
+      },
+      "side": "home",
+      "line": -4.0,
+      "est": true,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "y",
+          "v": [
+            37.75,
+            33.56
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "n",
+          "v": [
+            2,
+            2,
+            "home"
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "y",
+          "v": [
+            3,
+            5
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "n",
+          "v": [
+            1,
+            0
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "y",
+          "v": [
+            4,
+            5,
+            "home"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "y",
+          "v": [
+            3.4,
+            0.7
+          ]
+        }
+      ],
+      "passed": 4,
+      "applicable": 6,
+      "postseason": false,
+      "under_note": false,
+      "total": 143.5
     }
   ]
 }
