@@ -10,7 +10,9 @@
 "away": "Jacksonville State Gamecocks",
 "model": {
 "home_win_prob": 0.8060686902845973,
-"away_win_prob": 0.19393130971540273
+"away_win_prob": 0.19393130971540273,
+"market_home_prob": 0.8081570996978852,
+"disagreement": -0.2
 },
 "line_note": [
 "Spread: Liberty Flames -11.5 \u00b7 Total 50.5",
@@ -25,22 +27,22 @@
 "name": "Jacksonville State Gamecocks",
 "color": "cc0000",
 "rank": null,
-"record": "9-3",
-"games": 12,
+"record": "10-3",
+"games": 13,
 "fpi": 93,
 "power_rank": 93,
 "rank_label": "FPI",
 "stats": {
 "ats": [
-6,
+7,
 5,
 1
 ],
-"pts": 28.25,
-"opp": 20.08,
-"giv": 1.42,
-"tak": 1.0,
-"ypp": 6.3
+"pts": 27.62,
+"opp": 19.85,
+"giv": 1.38,
+"tak": 0.92,
+"ypp": 6.2
 }
 },
 "home": {
@@ -48,21 +50,21 @@
 "name": "Liberty Flames",
 "color": "0a254e",
 "rank": null,
-"record": "11-1",
-"games": 12,
+"record": "11-2",
+"games": 13,
 "fpi": 48,
 "power_rank": 48,
 "rank_label": "FPI",
 "stats": {
 "ats": [
 9,
-3,
+4,
 0
 ],
-"pts": 35.42,
-"opp": 15.67,
-"giv": 0.83,
-"tak": 1.33,
+"pts": 34.0,
+"opp": 16.0,
+"giv": 0.77,
+"tak": 1.31,
 "ypp": 6.9
 }
 }
@@ -71,9 +73,9 @@
 "side": "away",
 "team": "Jacksonville State Gamecocks",
 "line": 11.5,
-"cover": 0.5291,
-"gap": 1.1,
-"raw": 2.3,
+"cover": 0.5342,
+"gap": 1.4,
+"raw": 2.7,
 "check": false,
 "tier": "pass",
 "stretch": 0.83
@@ -110,7 +112,9 @@
 "away": "Louisiana Tech Bulldogs",
 "model": {
 "home_win_prob": 0.642630896594557,
-"away_win_prob": 0.35736910340544303
+"away_win_prob": 0.35736910340544303,
+"market_home_prob": 0.6037569709421778,
+"disagreement": 3.9
 },
 "line_note": [
 "Spread: Georgia Southern Eagles -3.5 \u00b7 Total 50.5",
@@ -125,21 +129,21 @@
 "name": "Louisiana Tech Bulldogs",
 "color": "003087",
 "rank": null,
-"record": "9-3",
-"games": 12,
+"record": "9-4",
+"games": 13,
 "fpi": 71,
 "power_rank": 71,
 "rank_label": "FPI",
 "stats": {
 "ats": [
 10,
-2,
+3,
 0
 ],
-"pts": 34.67,
-"opp": 21.58,
-"giv": 1.33,
-"tak": 2.42,
+"pts": 33.31,
+"opp": 23.08,
+"giv": 1.38,
+"tak": 2.31,
 "ypp": 6.0
 }
 },
@@ -148,32 +152,32 @@
 "name": "Georgia Southern Eagles",
 "color": "041e42",
 "rank": null,
-"record": "8-4",
-"games": 12,
+"record": "9-4",
+"games": 13,
 "fpi": 56,
 "power_rank": 56,
 "rank_label": "FPI",
 "stats": {
 "ats": [
-11,
+12,
 1,
 0
 ],
-"pts": 29.92,
+"pts": 30.77,
 "opp": 17.0,
 "giv": 0.92,
-"tak": 1.75,
-"ypp": 6.2
+"tak": 1.77,
+"ypp": 6.4
 }
 }
 },
 "ats": {
-"side": "away",
-"team": "Louisiana Tech Bulldogs",
-"line": 3.5,
-"cover": 0.5027,
-"gap": 0.1,
-"raw": 0.2,
+"side": "home",
+"team": "Georgia Southern Eagles",
+"line": -3.5,
+"cover": 0.511,
+"gap": 0.4,
+"raw": 0.8,
 "check": false,
 "tier": "pass",
 "stretch": 0.83
