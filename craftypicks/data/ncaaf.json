@@ -12,7 +12,9 @@
       "away": "Toledo Rockets",
       "model": {
         "home_win_prob": 0.2986009556507345,
-        "away_win_prob": 0.7013990443492655
+        "away_win_prob": 0.7013990443492655,
+        "market_home_prob": 0.26645768025078376,
+        "disagreement": 3.2
       },
       "line_note": [
         "Spread: Toledo Rockets -7.5 · Total 48.5",
@@ -27,22 +29,22 @@
           "name": "Toledo Rockets",
           "color": "0b2240",
           "rank": null,
-          "record": "10-2",
-          "games": 12,
+          "record": "11-2",
+          "games": 13,
           "fpi": 80,
           "power_rank": 80,
           "rank_label": "FPI",
           "stats": {
             "ats": [
               6,
-              4,
+              5,
               2
             ],
-            "pts": 33.0,
-            "opp": 20.92,
+            "pts": 31.77,
+            "opp": 20.54,
             "giv": 1.0,
-            "tak": 1.25,
-            "ypp": 6.3
+            "tak": 1.23,
+            "ypp": 6.2
           }
         },
         "home": {
@@ -50,20 +52,20 @@
           "name": "Buffalo Bulls",
           "color": "005bbb",
           "rank": null,
-          "record": "9-3",
-          "games": 12,
+          "record": "9-4",
+          "games": 13,
           "fpi": 106,
           "power_rank": 106,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              8,
+              9,
               4,
               0
             ],
-            "pts": 25.0,
-            "opp": 22.58,
-            "giv": 1.17,
+            "pts": 24.31,
+            "opp": 22.15,
+            "giv": 1.15,
             "tak": 1.0,
             "ypp": 4.9
           }
@@ -73,9 +75,9 @@
         "side": "home",
         "team": "Buffalo Bulls",
         "line": 7.5,
-        "cover": 0.5264,
-        "gap": 1.0,
-        "raw": 2.0,
+        "cover": 0.529,
+        "gap": 1.1,
+        "raw": 2.2,
         "check": false,
         "tier": "pass",
         "stretch": 0.83
@@ -90,7 +92,9 @@
       "away": "Wake Forest Demon Deacons",
       "model": {
         "home_win_prob": 0.5954992203229215,
-        "away_win_prob": 0.40450077967707854
+        "away_win_prob": 0.40450077967707854,
+        "market_home_prob": 0.593369754159424,
+        "disagreement": 0.2
       },
       "line_note": [
         "Spread: Miami Hurricanes -3 · Total 59.5",
@@ -104,46 +108,46 @@
           "id": "154",
           "name": "Wake Forest Demon Deacons",
           "color": "ceb888",
-          "rank": 8,
-          "record": "11-1",
-          "games": 12,
+          "rank": 7,
+          "record": "12-1",
+          "games": 13,
           "fpi": 8,
           "power_rank": 8,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              9,
+              10,
               3,
               0
             ],
-            "pts": 43.33,
-            "opp": 15.5,
-            "giv": 0.5,
-            "tak": 1.25,
-            "ypp": 7.4
+            "pts": 42.62,
+            "opp": 16.69,
+            "giv": 0.54,
+            "tak": 1.15,
+            "ypp": 7.3
           }
         },
         "home": {
           "id": "2390",
           "name": "Miami Hurricanes",
           "color": "f47423",
-          "rank": 7,
-          "record": "11-1",
-          "games": 12,
+          "rank": 6,
+          "record": "11-2",
+          "games": 13,
           "fpi": 5,
           "power_rank": 5,
           "rank_label": "FPI",
           "stats": {
             "ats": [
               7,
-              5,
+              6,
               0
             ],
-            "pts": 42.83,
-            "opp": 19.08,
-            "giv": 0.67,
+            "pts": 41.92,
+            "opp": 20.23,
+            "giv": 0.62,
             "tak": 1.08,
-            "ypp": 7.2
+            "ypp": 7.1
           }
         }
       },
@@ -171,10 +175,10 @@
         "away_win_prob": 0.3631961520413196
       },
       "line_note": [
-        "Spread: Georgia Bulldogs -8.5 · Total 43.5",
+        "Spread: Georgia Bulldogs -7.5 · Total 43.5",
         "FPI line: Georgia Bulldogs -4.9"
       ],
-      "spread_home": -8.5,
+      "spread_home": -7.5,
       "fpi_margin": 4.898999999999997,
       "total": 43.5,
       "team_stats": {
@@ -228,10 +232,10 @@
       "ats": {
         "side": "away",
         "team": "Texas Longhorns",
-        "line": 8.5,
-        "cover": 0.5339,
-        "gap": 1.3,
-        "raw": 2.6,
+        "line": 7.5,
+        "cover": 0.5211,
+        "gap": 0.8,
+        "raw": 1.6,
         "check": false,
         "tier": "pass",
         "stretch": 0.83
@@ -249,12 +253,12 @@
         "away_win_prob": 0.21482646169822073
       },
       "line_note": [
-        "Spread: Indiana Hoosiers -14 · Total 38.5",
+        "Spread: Indiana Hoosiers -14 · Total 39.5",
         "FPI line: Indiana Hoosiers -11.1"
       ],
       "spread_home": -14.0,
       "fpi_margin": 11.056999999999999,
-      "total": 38.5,
+      "total": 39.5,
       "team_stats": {
         "away": {
           "id": "26",
@@ -395,12 +399,12 @@
     }
   ],
   "summary": {
-    "graded": 207,
-    "pending": 5,
-    "brier": 0.1887,
+    "graded": 209,
+    "pending": 3,
+    "brier": 0.189,
     "market_brier": null,
     "fpi_ats": [
-      48,
+      50,
       45,
       3
     ],
@@ -421,7 +425,7 @@
         0
       ],
       "pass": [
-        14,
+        16,
         10,
         0
       ]
@@ -3409,7 +3413,9 @@
       "spread_home": 7.0,
       "fpi_margin": -7.364,
       "ats_side": "home",
-      "ats_tier": "pass"
+      "ats_tier": "pass",
+      "home_won": false,
+      "fpi_ats": "W"
     },
     {
       "event_id": "401858318",
@@ -3421,7 +3427,9 @@
       "spread_home": -3.0,
       "fpi_margin": 3.382999999999999,
       "ats_side": "away",
-      "ats_tier": "pass"
+      "ats_tier": "pass",
+      "home_won": false,
+      "fpi_ats": "W"
     },
     {
       "event_id": "401869545",
