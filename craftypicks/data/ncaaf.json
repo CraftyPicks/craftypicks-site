@@ -1,412 +1,94 @@
 {
   "season": 2026,
-  "date": "2026-12-05",
-  "date_label": "Saturday, December 5, 2026",
+  "date": "2026-12-06",
+  "date_label": "Sunday, December 6, 2026",
   "games": [
     {
-      "event_id": "401869536",
+      "event_id": "401862844",
       "league": "ncaaf",
-      "commence_time": "2026-12-05T17:00Z",
-      "date": "2026-12-05",
-      "home": "Buffalo Bulls",
-      "away": "Toledo Rockets",
+      "commence_time": "2026-12-12T20:00Z",
+      "date": "2026-12-12",
+      "home": "Army Black Knights",
+      "away": "Navy Midshipmen",
       "model": {
-        "home_win_prob": 0.2986009556507345,
-        "away_win_prob": 0.7013990443492655,
-        "market_home_prob": 0.26645768025078376,
-        "disagreement": 3.2
+        "home_win_prob": 0.5359699139330836,
+        "away_win_prob": 0.4640300860669164
       },
       "line_note": [
-        "Spread: Toledo Rockets -7.5 · Total 48.5",
-        "FPI line: Toledo Rockets -7.4"
+        "Spread: Army Black Knights -1.5 · Total 38.5",
+        "FPI line: Army Black Knights -1.3"
       ],
-      "spread_home": 7.5,
-      "fpi_margin": -7.398,
-      "total": 48.5,
+      "spread_home": -1.5,
+      "fpi_margin": 1.2640000000000002,
+      "total": 38.5,
       "team_stats": {
         "away": {
-          "id": "2649",
-          "name": "Toledo Rockets",
-          "color": "0b2240",
+          "id": "2426",
+          "name": "Navy Midshipmen",
+          "color": "00225b",
           "rank": null,
-          "record": "11-2",
-          "games": 13,
-          "fpi": 80,
-          "power_rank": 80,
+          "record": "5-6",
+          "games": 11,
+          "fpi": 85,
+          "power_rank": 85,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              6,
-              5,
-              2
+              4,
+              7,
+              0
             ],
-            "pts": 31.77,
-            "opp": 20.54,
-            "giv": 1.0,
-            "tak": 1.23,
+            "pts": 29.91,
+            "opp": 30.36,
+            "giv": 1.27,
+            "tak": 0.82,
             "ypp": 6.2
           }
         },
         "home": {
-          "id": "2084",
-          "name": "Buffalo Bulls",
-          "color": "005bbb",
+          "id": "349",
+          "name": "Army Black Knights",
+          "color": "000000",
           "rank": null,
-          "record": "9-4",
-          "games": 13,
-          "fpi": 106,
-          "power_rank": 106,
+          "record": "6-5",
+          "games": 11,
+          "fpi": 79,
+          "power_rank": 79,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              9,
               4,
-              0
+              6,
+              1
             ],
-            "pts": 24.31,
-            "opp": 22.15,
-            "giv": 1.15,
-            "tak": 1.0,
-            "ypp": 4.9
+            "pts": 30.09,
+            "opp": 23.18,
+            "giv": 0.55,
+            "tak": 0.82,
+            "ypp": 5.9
           }
         }
       },
       "ats": {
         "side": "home",
-        "team": "Buffalo Bulls",
-        "line": 7.5,
-        "cover": 0.529,
-        "gap": 1.1,
-        "raw": 2.2,
+        "team": "Army Black Knights",
+        "line": -1.5,
+        "cover": 0.5112,
+        "gap": 0.4,
+        "raw": 0.8,
         "check": false,
         "tier": "pass",
-        "stretch": 0.83
-      }
-    },
-    {
-      "event_id": "401858318",
-      "league": "ncaaf",
-      "commence_time": "2026-12-05T17:00Z",
-      "date": "2026-12-05",
-      "home": "Miami Hurricanes",
-      "away": "Wake Forest Demon Deacons",
-      "model": {
-        "home_win_prob": 0.5954992203229215,
-        "away_win_prob": 0.40450077967707854,
-        "market_home_prob": 0.593369754159424,
-        "disagreement": 0.2
-      },
-      "line_note": [
-        "Spread: Miami Hurricanes -3 · Total 59.5",
-        "FPI line: Miami Hurricanes -3.4"
-      ],
-      "spread_home": -3.0,
-      "fpi_margin": 3.3840000000000003,
-      "total": 59.5,
-      "team_stats": {
-        "away": {
-          "id": "154",
-          "name": "Wake Forest Demon Deacons",
-          "color": "ceb888",
-          "rank": 7,
-          "record": "12-1",
-          "games": 13,
-          "fpi": 8,
-          "power_rank": 8,
-          "rank_label": "FPI",
-          "stats": {
-            "ats": [
-              10,
-              3,
-              0
-            ],
-            "pts": 42.62,
-            "opp": 16.69,
-            "giv": 0.54,
-            "tak": 1.15,
-            "ypp": 7.3
-          }
-        },
-        "home": {
-          "id": "2390",
-          "name": "Miami Hurricanes",
-          "color": "f47423",
-          "rank": 6,
-          "record": "11-2",
-          "games": 13,
-          "fpi": 5,
-          "power_rank": 5,
-          "rank_label": "FPI",
-          "stats": {
-            "ats": [
-              7,
-              6,
-              0
-            ],
-            "pts": 41.92,
-            "opp": 20.23,
-            "giv": 0.62,
-            "tak": 1.08,
-            "ypp": 7.1
-          }
-        }
-      },
-      "ats": {
-        "side": "away",
-        "team": "Wake Forest Demon Deacons",
-        "line": 3.0,
-        "cover": 0.5358,
-        "gap": 1.3,
-        "raw": 2.6,
-        "check": false,
-        "tier": "pass",
-        "stretch": 0.83
-      }
-    },
-    {
-      "event_id": "401869545",
-      "league": "ncaaf",
-      "commence_time": "2026-12-05T21:00Z",
-      "date": "2026-12-05",
-      "home": "Georgia Bulldogs",
-      "away": "Texas Longhorns",
-      "model": {
-        "home_win_prob": 0.6368038479586804,
-        "away_win_prob": 0.3631961520413196,
-        "market_home_prob": 0.7179705215419501,
-        "disagreement": -8.1
-      },
-      "line_note": [
-        "Spread: Georgia Bulldogs -7.5 · Total 43.5",
-        "FPI line: Georgia Bulldogs -4.9"
-      ],
-      "spread_home": -7.5,
-      "fpi_margin": 4.898999999999997,
-      "total": 43.5,
-      "team_stats": {
-        "away": {
-          "id": "251",
-          "name": "Texas Longhorns",
-          "color": "af5c37",
-          "rank": 3,
-          "record": "10-3",
-          "games": 13,
-          "fpi": 3,
-          "power_rank": 3,
-          "rank_label": "FPI",
-          "stats": {
-            "ats": [
-              6,
-              7,
-              0
-            ],
-            "pts": 29.23,
-            "opp": 17.0,
-            "giv": 1.54,
-            "tak": 1.38,
-            "ypp": 5.3
-          }
-        },
-        "home": {
-          "id": "61",
-          "name": "Georgia Bulldogs",
-          "color": "ba0c2f",
-          "rank": 1,
-          "record": "12-1",
-          "games": 13,
-          "fpi": 1,
-          "power_rank": 1,
-          "rank_label": "FPI",
-          "stats": {
-            "ats": [
-              11,
-              2,
-              0
-            ],
-            "pts": 42.23,
-            "opp": 13.08,
-            "giv": 0.85,
-            "tak": 1.69,
-            "ypp": 7.2
-          }
-        }
-      },
-      "ats": {
-        "side": "away",
-        "team": "Texas Longhorns",
-        "line": 7.5,
-        "cover": 0.5158,
-        "gap": 0.6,
-        "raw": 1.2,
-        "check": false,
-        "tier": "pass",
-        "stretch": 0.83
-      }
-    },
-    {
-      "event_id": "401869534",
-      "league": "ncaaf",
-      "commence_time": "2026-12-06T01:00Z",
-      "date": "2026-12-05",
-      "home": "Indiana Hoosiers",
-      "away": "UCLA Bruins",
-      "model": {
-        "home_win_prob": 0.7851735383017793,
-        "away_win_prob": 0.21482646169822073
-      },
-      "line_note": [
-        "Spread: Indiana Hoosiers -14 · Total 40.5",
-        "FPI line: Indiana Hoosiers -11.1"
-      ],
-      "spread_home": -14.0,
-      "fpi_margin": 11.056999999999999,
-      "total": 40.5,
-      "team_stats": {
-        "away": {
-          "id": "26",
-          "name": "UCLA Bruins",
-          "color": "2774ae",
-          "rank": 9,
-          "record": "10-2",
-          "games": 12,
-          "fpi": 33,
-          "power_rank": 33,
-          "rank_label": "FPI",
-          "stats": {
-            "ats": [
-              9,
-              3,
-              0
-            ],
-            "pts": 29.17,
-            "opp": 17.0,
-            "giv": 1.83,
-            "tak": 2.67,
-            "ypp": 6.0
-          }
-        },
-        "home": {
-          "id": "84",
-          "name": "Indiana Hoosiers",
-          "color": "970310",
-          "rank": 14,
-          "record": "10-2",
-          "games": 12,
-          "fpi": 7,
-          "power_rank": 7,
-          "rank_label": "FPI",
-          "stats": {
-            "ats": [
-              3,
-              9,
-              0
-            ],
-            "pts": 32.0,
-            "opp": 13.83,
-            "giv": 0.58,
-            "tak": 1.25,
-            "ypp": 6.9
-          }
-        }
-      },
-      "ats": {
-        "side": "away",
-        "team": "UCLA Bruins",
-        "line": 14.0,
-        "cover": 0.5969,
-        "gap": 4.0,
-        "raw": 7.9,
-        "check": false,
-        "tier": "lean",
-        "stretch": 0.83
-      }
-    },
-    {
-      "event_id": "401869532",
-      "league": "ncaaf",
-      "commence_time": "2026-12-06T01:00Z",
-      "date": "2026-12-05",
-      "home": "UTSA Roadrunners",
-      "away": "North Texas Mean Green",
-      "model": {
-        "home_win_prob": 0.48914441078713067,
-        "away_win_prob": 0.5108555892128693
-      },
-      "line_note": [
-        "Spread: UTSA Roadrunners -4.5 · Total 57.5",
-        "FPI line: North Texas Mean Green -0.4"
-      ],
-      "spread_home": -4.5,
-      "fpi_margin": -0.3810000000000002,
-      "total": 57.5,
-      "team_stats": {
-        "away": {
-          "id": "249",
-          "name": "North Texas Mean Green",
-          "color": "068f33",
-          "rank": null,
-          "record": "8-4",
-          "games": 12,
-          "fpi": 61,
-          "power_rank": 61,
-          "rank_label": "FPI",
-          "stats": {
-            "ats": [
-              7,
-              5,
-              0
-            ],
-            "pts": 38.75,
-            "opp": 29.08,
-            "giv": 1.08,
-            "tak": 1.58,
-            "ypp": 6.9
-          }
-        },
-        "home": {
-          "id": "2636",
-          "name": "UTSA Roadrunners",
-          "color": "0c2340",
-          "rank": null,
-          "record": "10-2",
-          "games": 12,
-          "fpi": 76,
-          "power_rank": 76,
-          "rank_label": "FPI",
-          "stats": {
-            "ats": [
-              7,
-              5,
-              0
-            ],
-            "pts": 31.58,
-            "opp": 26.92,
-            "giv": 1.08,
-            "tak": 1.42,
-            "ypp": 6.0
-          }
-        }
-      },
-      "ats": {
-        "side": "away",
-        "team": "North Texas Mean Green",
-        "line": 4.5,
-        "cover": 0.5636,
-        "gap": 2.4,
-        "raw": 4.7,
-        "check": false,
-        "tier": "lean",
         "stretch": 0.83
       }
     }
   ],
   "summary": {
-    "graded": 210,
-    "pending": 2,
-    "brier": 0.1887,
+    "graded": 212,
+    "pending": 1,
+    "brier": 0.1911,
     "market_brier": null,
     "fpi_ats": [
-      50,
+      52,
       46,
       3
     ],
@@ -417,7 +99,7 @@
         0
       ],
       "lean": [
-        1,
+        3,
         1,
         1
       ],
@@ -3457,7 +3139,9 @@
       "spread_home": 13.5,
       "fpi_margin": -11.079999999999998,
       "ats_side": "home",
-      "ats_tier": "lean"
+      "ats_tier": "lean",
+      "home_won": true,
+      "fpi_ats": "W"
     },
     {
       "event_id": "401869532",
@@ -3469,7 +3153,9 @@
       "spread_home": -7.5,
       "fpi_margin": -0.3740000000000001,
       "ats_side": "away",
-      "ats_tier": "lean"
+      "ats_tier": "lean",
+      "home_won": true,
+      "fpi_ats": "W"
     },
     {
       "event_id": "401874049",
@@ -3484,6 +3170,18 @@
       "ats_tier": "pass",
       "home_won": true,
       "fpi_ats": "W"
+    },
+    {
+      "event_id": "401862844",
+      "date": "2026-12-12",
+      "home": "Army Black Knights",
+      "away": "Navy Midshipmen",
+      "p_home": 0.5359699139330836,
+      "mkt_home": null,
+      "spread_home": -1.5,
+      "fpi_margin": 1.2640000000000002,
+      "ats_side": "home",
+      "ats_tier": "pass"
     }
   ]
 }
