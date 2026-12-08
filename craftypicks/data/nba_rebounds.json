@@ -1,1782 +1,885 @@
 {
-  "date": "2026-12-07",
-  "date_label": "Monday, December 7, 2026",
+  "date": "2026-12-08",
+  "date_label": "Tuesday, December 8, 2026",
   "rows": [
     {
-      "player_id": "3032977",
-      "name": "Giannis Antetokounmpo",
-      "team": "MIA",
-      "opponent": "IND",
-      "is_home": false,
+      "player_id": "4701230",
+      "name": "Jalen Johnson",
+      "team": "ATL",
+      "opponent": "BOS",
+      "is_home": true,
       "position": "F",
-      "game_id": "401937103",
-      "commence_time": "2026-12-08T00:00Z",
-      "date": "2026-12-07",
+      "game_id": "401937079",
+      "commence_time": "2026-12-09T00:00Z",
+      "date": "2026-12-08",
       "stat": "rebounds",
-      "per_game": 11.8,
-      "projection": 12.4,
-      "opp_allowed": 45.6,
+      "per_game": 9.7,
+      "projection": 9.5,
+      "opp_allowed": 42.9,
       "league_allowed": 43.6,
       "pos_slot": "F",
-      "pos_allowed": 18.0,
+      "pos_allowed": 22.7,
       "pos_league": 18.5,
-      "pos_rank": 17,
+      "pos_rank": 1,
       "pos_of": 30,
-      "weight": 0.667,
+      "weight": 0.655,
       "recent": [
         {
-          "date": "2026-11-10",
-          "opponent": "UTAH",
+          "date": "2026-11-13",
+          "opponent": "CHI",
           "value": 11.0
-        },
-        {
-          "date": "2026-11-13",
-          "opponent": "CLE",
-          "value": 9.0
-        },
-        {
-          "date": "2026-11-14",
-          "opponent": "DET",
-          "value": 14.0
-        },
-        {
-          "date": "2026-11-16",
-          "opponent": "HOU",
-          "value": 13.0
-        },
-        {
-          "date": "2026-11-18",
-          "opponent": "MIL",
-          "value": 14.0
-        },
-        {
-          "date": "2026-11-25",
-          "opponent": "PHI",
-          "value": 14.0
-        },
-        {
-          "date": "2026-11-27",
-          "opponent": "NY",
-          "value": 23.0
-        },
-        {
-          "date": "2026-11-29",
-          "opponent": "CLE",
-          "value": 9.0
-        },
-        {
-          "date": "2026-12-01",
-          "opponent": "ATL",
-          "value": 9.0
-        },
-        {
-          "date": "2026-12-03",
-          "opponent": "WSH",
-          "value": 13.0
-        }
-      ],
-      "vs_opp": {
-        "games": 3,
-        "per_game": 15.0,
-        "best": 18.0,
-        "worst": 13.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "4017837",
-      "name": "Ivica Zubac",
-      "team": "IND",
-      "opponent": "MIA",
-      "is_home": true,
-      "position": "C",
-      "game_id": "401937103",
-      "commence_time": "2026-12-08T00:00Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 10.0,
-      "projection": 10.2,
-      "opp_allowed": 44.3,
-      "league_allowed": 43.6,
-      "pos_slot": "C",
-      "pos_allowed": 9.8,
-      "pos_league": 11.1,
-      "pos_rank": 26,
-      "pos_of": 30,
-      "weight": 0.63,
-      "recent": [
-        {
-          "date": "2026-11-13",
-          "opponent": "NY",
-          "value": 13.0
         },
         {
           "date": "2026-11-15",
-          "opponent": "PHI",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-18",
-          "opponent": "HOU",
-          "value": 3.0
-        },
-        {
-          "date": "2026-11-20",
-          "opponent": "CLE",
-          "value": 10.0
-        },
-        {
-          "date": "2026-11-22",
-          "opponent": "NY",
-          "value": 14.0
-        },
-        {
-          "date": "2026-11-23",
-          "opponent": "OKC",
-          "value": 15.0
-        },
-        {
-          "date": "2026-11-27",
-          "opponent": "PHI",
-          "value": 16.0
-        },
-        {
-          "date": "2026-11-28",
-          "opponent": "CHI",
-          "value": 16.0
-        },
-        {
-          "date": "2026-12-01",
-          "opponent": "CLE",
+          "opponent": "MIL",
           "value": 11.0
         },
         {
+          "date": "2026-11-18",
+          "opponent": "OKC",
+          "value": 12.0
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "CHA",
+          "value": 6.0
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "DET",
+          "value": 11.0
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "BOS",
+          "value": 12.0
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "NY",
+          "value": 12.0
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "MIA",
+          "value": 9.0
+        },
+        {
           "date": "2026-12-02",
-          "opponent": "ATL",
-          "value": 4.0
+          "opponent": "IND",
+          "value": 8.0
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "PHI",
+          "value": 9.0
         }
       ],
       "vs_opp": {
-        "games": 2,
-        "per_game": 15.5,
-        "best": 18.0,
-        "worst": 13.0
+        "games": 5,
+        "per_game": 10.4,
+        "best": 14.0,
+        "worst": 6.0
       },
       "actual": null
     },
     {
-      "player_id": "4066261",
-      "name": "Bam Adebayo",
-      "team": "MIA",
-      "opponent": "IND",
+      "player_id": "4065648",
+      "name": "Jayson Tatum",
+      "team": "BOS",
+      "opponent": "ATL",
       "is_home": false,
-      "position": "C",
-      "game_id": "401937103",
-      "commence_time": "2026-12-08T00:00Z",
-      "date": "2026-12-07",
+      "position": "F",
+      "game_id": "401937079",
+      "commence_time": "2026-12-09T00:00Z",
+      "date": "2026-12-08",
       "stat": "rebounds",
-      "per_game": 9.1,
-      "projection": 9.5,
-      "opp_allowed": 45.6,
+      "per_game": 8.0,
+      "projection": 8.2,
+      "opp_allowed": 44.6,
       "league_allowed": 43.6,
-      "pos_slot": "C",
-      "pos_allowed": 13.5,
-      "pos_league": 11.1,
-      "pos_rank": 4,
+      "pos_slot": "F",
+      "pos_allowed": 18.5,
+      "pos_league": 18.5,
+      "pos_rank": 12,
       "pos_of": 30,
       "weight": 0.677,
       "recent": [
         {
-          "date": "2026-11-13",
-          "opponent": "CLE",
-          "value": 14.0
-        },
-        {
-          "date": "2026-11-14",
-          "opponent": "DET",
-          "value": 5.0
+          "date": "2026-11-15",
+          "opponent": "DAL",
+          "value": 6.0
         },
         {
           "date": "2026-11-16",
-          "opponent": "HOU",
-          "value": 1.0
+          "opponent": "ORL",
+          "value": 12.0
         },
         {
           "date": "2026-11-18",
-          "opponent": "MIL",
-          "value": 4.0
+          "opponent": "DEN",
+          "value": 8.0
         },
         {
           "date": "2026-11-22",
-          "opponent": "OKC",
-          "value": 15.0
-        },
-        {
-          "date": "2026-11-25",
-          "opponent": "PHI",
-          "value": 11.0
-        },
-        {
-          "date": "2026-11-27",
-          "opponent": "NY",
-          "value": 7.0
-        },
-        {
-          "date": "2026-11-29",
-          "opponent": "CLE",
-          "value": 9.0
-        },
-        {
-          "date": "2026-12-01",
-          "opponent": "ATL",
+          "opponent": "GS",
           "value": 10.0
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-11-24",
           "opponent": "WSH",
-          "value": 13.0
+          "value": 6.0
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "ATL",
+          "value": 9.0
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "SA",
+          "value": 7.0
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "DAL",
+          "value": 7.0
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "CHA",
+          "value": 11.0
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "DET",
+          "value": 6.0
         }
       ],
       "vs_opp": {
-        "games": 3,
-        "per_game": 10.0,
+        "games": 2,
+        "per_game": 10.5,
         "best": 12.0,
         "worst": 9.0
       },
       "actual": null
     },
     {
-      "player_id": "3149673",
-      "name": "Pascal Siakam",
-      "team": "IND",
-      "opponent": "MIA",
-      "is_home": true,
-      "position": "F",
-      "game_id": "401937103",
-      "commence_time": "2026-12-08T00:00Z",
-      "date": "2026-12-07",
+      "player_id": "4397424",
+      "name": "Neemias Queta",
+      "team": "BOS",
+      "opponent": "ATL",
+      "is_home": false,
+      "position": "C",
+      "game_id": "401937079",
+      "commence_time": "2026-12-09T00:00Z",
+      "date": "2026-12-08",
       "stat": "rebounds",
-      "per_game": 6.1,
-      "projection": 6.2,
-      "opp_allowed": 44.3,
+      "per_game": 7.6,
+      "projection": 7.8,
+      "opp_allowed": 44.6,
       "league_allowed": 43.6,
-      "pos_slot": "F",
-      "pos_allowed": 17.7,
-      "pos_league": 18.5,
-      "pos_rank": 20,
+      "pos_slot": "C",
+      "pos_allowed": 13.3,
+      "pos_league": 11.1,
+      "pos_rank": 5,
       "pos_of": 30,
-      "weight": 0.677,
+      "weight": 0.688,
       "recent": [
         {
-          "date": "2026-11-13",
-          "opponent": "NY",
-          "value": 3.0
-        },
-        {
           "date": "2026-11-15",
-          "opponent": "PHI",
-          "value": 2.0
+          "opponent": "DAL",
+          "value": 6.0
         },
         {
           "date": "2026-11-18",
-          "opponent": "HOU",
-          "value": 4.0
+          "opponent": "DEN",
+          "value": 10.0
         },
         {
-          "date": "2026-11-20",
-          "opponent": "CLE",
+          "date": "2026-11-21",
+          "opponent": "SAC",
           "value": 7.0
         },
         {
           "date": "2026-11-22",
-          "opponent": "NY",
-          "value": 6.0
+          "opponent": "GS",
+          "value": 10.0
         },
         {
-          "date": "2026-11-23",
-          "opponent": "OKC",
-          "value": 8.0
-        },
-        {
-          "date": "2026-11-27",
-          "opponent": "PHI",
-          "value": 2.0
-        },
-        {
-          "date": "2026-11-28",
-          "opponent": "CHI",
+          "date": "2026-11-24",
+          "opponent": "WSH",
           "value": 5.0
         },
         {
-          "date": "2026-12-01",
-          "opponent": "CLE",
-          "value": 2.0
+          "date": "2026-11-27",
+          "opponent": "ATL",
+          "value": 22.0
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "SA",
+          "value": 6.0
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "DAL",
+          "value": 4.0
         },
         {
           "date": "2026-12-02",
-          "opponent": "ATL",
+          "opponent": "CHA",
+          "value": 5.0
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "DET",
+          "value": 6.0
+        }
+      ],
+      "vs_opp": {
+        "games": 3,
+        "per_game": 13.3,
+        "best": 22.0,
+        "worst": 7.0
+      },
+      "actual": null
+    },
+    {
+      "player_id": "4431680",
+      "name": "Onyeka Okongwu",
+      "team": "ATL",
+      "opponent": "BOS",
+      "is_home": true,
+      "position": "F",
+      "game_id": "401937079",
+      "commence_time": "2026-12-09T00:00Z",
+      "date": "2026-12-08",
+      "stat": "rebounds",
+      "per_game": 7.8,
+      "projection": 7.6,
+      "opp_allowed": 42.9,
+      "league_allowed": 43.6,
+      "pos_slot": "F",
+      "pos_allowed": 22.7,
+      "pos_league": 18.5,
+      "pos_rank": 1,
+      "pos_of": 30,
+      "weight": 0.688,
+      "recent": [
+        {
+          "date": "2026-11-13",
+          "opponent": "CHI",
+          "value": 6.0
+        },
+        {
+          "date": "2026-11-15",
+          "opponent": "MIL",
+          "value": 11.0
+        },
+        {
+          "date": "2026-11-18",
+          "opponent": "OKC",
+          "value": 9.0
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "CHA",
+          "value": 7.0
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "DET",
+          "value": 9.0
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "BOS",
+          "value": 9.0
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "NY",
           "value": 8.0
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "MIA",
+          "value": 10.0
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "IND",
+          "value": 3.0
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "PHI",
+          "value": 4.0
+        }
+      ],
+      "vs_opp": {
+        "games": 5,
+        "per_game": 8.2,
+        "best": 10.0,
+        "worst": 6.0
+      },
+      "actual": null
+    },
+    {
+      "player_id": "4869342",
+      "name": "Dyson Daniels",
+      "team": "ATL",
+      "opponent": "BOS",
+      "is_home": true,
+      "position": "G",
+      "game_id": "401937079",
+      "commence_time": "2026-12-09T00:00Z",
+      "date": "2026-12-08",
+      "stat": "rebounds",
+      "per_game": 7.7,
+      "projection": 7.5,
+      "opp_allowed": 42.9,
+      "league_allowed": 43.6,
+      "pos_slot": "G",
+      "pos_allowed": 13.8,
+      "pos_league": 15.2,
+      "pos_rank": 26,
+      "pos_of": 30,
+      "weight": 0.688,
+      "recent": [
+        {
+          "date": "2026-11-13",
+          "opponent": "CHI",
+          "value": 9.0
+        },
+        {
+          "date": "2026-11-15",
+          "opponent": "MIL",
+          "value": 10.0
+        },
+        {
+          "date": "2026-11-18",
+          "opponent": "OKC",
+          "value": 10.0
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "CHA",
+          "value": 8.0
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "DET",
+          "value": 14.0
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "BOS",
+          "value": 6.0
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "NY",
+          "value": 9.0
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "MIA",
+          "value": 9.0
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "IND",
+          "value": 7.0
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "PHI",
+          "value": 10.0
         }
       ],
       "vs_opp": {
         "games": 4,
-        "per_game": 7.5,
-        "best": 11.0,
+        "per_game": 5.8,
+        "best": 6.0,
         "worst": 5.0
       },
       "actual": null
     },
     {
-      "player_id": "3064482",
-      "name": "Bobby Portis",
-      "team": "MIA",
-      "opponent": "IND",
+      "player_id": "4351852",
+      "name": "Mitchell Robinson",
+      "team": "BOS",
+      "opponent": "ATL",
       "is_home": false,
-      "position": "F",
-      "game_id": "401937103",
-      "commence_time": "2026-12-08T00:00Z",
-      "date": "2026-12-07",
+      "position": "C",
+      "game_id": "401937079",
+      "commence_time": "2026-12-09T00:00Z",
+      "date": "2026-12-08",
       "stat": "rebounds",
-      "per_game": 5.9,
-      "projection": 6.1,
-      "opp_allowed": 45.6,
+      "per_game": 6.7,
+      "projection": 6.9,
+      "opp_allowed": 44.6,
       "league_allowed": 43.6,
-      "pos_slot": "F",
-      "pos_allowed": 18.0,
-      "pos_league": 18.5,
-      "pos_rank": 17,
-      "pos_of": 30,
-      "weight": 0.677,
-      "recent": [
-        {
-          "date": "2026-11-13",
-          "opponent": "CLE",
-          "value": 3.0
-        },
-        {
-          "date": "2026-11-14",
-          "opponent": "DET",
-          "value": 4.0
-        },
-        {
-          "date": "2026-11-16",
-          "opponent": "HOU",
-          "value": 6.0
-        },
-        {
-          "date": "2026-11-18",
-          "opponent": "MIL",
-          "value": 3.0
-        },
-        {
-          "date": "2026-11-22",
-          "opponent": "OKC",
-          "value": 8.0
-        },
-        {
-          "date": "2026-11-25",
-          "opponent": "PHI",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-27",
-          "opponent": "NY",
-          "value": 2.0
-        },
-        {
-          "date": "2026-11-29",
-          "opponent": "CLE",
-          "value": 9.0
-        },
-        {
-          "date": "2026-12-01",
-          "opponent": "ATL",
-          "value": 6.0
-        },
-        {
-          "date": "2026-12-03",
-          "opponent": "WSH",
-          "value": 8.0
-        }
-      ],
-      "vs_opp": {
-        "games": 5,
-        "per_game": 6.0,
-        "best": 10.0,
-        "worst": 2.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "5106060",
-      "name": "Jarace Walker",
-      "team": "IND",
-      "opponent": "MIA",
-      "is_home": true,
-      "position": "F",
-      "game_id": "401937103",
-      "commence_time": "2026-12-08T00:00Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 4.7,
-      "projection": 4.8,
-      "opp_allowed": 44.3,
-      "league_allowed": 43.6,
-      "pos_slot": "F",
-      "pos_allowed": 17.7,
-      "pos_league": 18.5,
-      "pos_rank": 20,
-      "pos_of": 30,
-      "weight": 0.655,
-      "recent": [
-        {
-          "date": "2026-11-07",
-          "opponent": "DEN",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-09",
-          "opponent": "DAL",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-11",
-          "opponent": "WSH",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-15",
-          "opponent": "PHI",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-18",
-          "opponent": "HOU",
-          "value": 3.0
-        },
-        {
-          "date": "2026-11-20",
-          "opponent": "CLE",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-22",
-          "opponent": "NY",
-          "value": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "opponent": "OKC",
-          "value": 8.0
-        },
-        {
-          "date": "2026-11-27",
-          "opponent": "PHI",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-28",
-          "opponent": "CHI",
-          "value": 0.0
-        }
-      ],
-      "vs_opp": {
-        "games": 3,
-        "per_game": 6.0,
-        "best": 9.0,
-        "worst": 3.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "4433249",
-      "name": "Moussa Diabate",
-      "team": "CHA",
-      "opponent": "TOR",
-      "is_home": false,
-      "position": "F",
-      "game_id": "401937104",
-      "commence_time": "2026-12-08T00:30Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 9.8,
-      "projection": 9.3,
-      "opp_allowed": 41.2,
-      "league_allowed": 43.6,
-      "pos_slot": "F",
-      "pos_allowed": 16.2,
-      "pos_league": 18.5,
-      "pos_rank": 28,
+      "pos_slot": "C",
+      "pos_allowed": 13.3,
+      "pos_league": 11.1,
+      "pos_rank": 5,
       "pos_of": 30,
       "weight": 0.63,
       "recent": [
         {
-          "date": "2026-11-02",
-          "opponent": "DET",
-          "value": 9.0
+          "date": "2026-11-06",
+          "opponent": "CHA",
+          "value": 7.0
         },
         {
-          "date": "2026-11-04",
-          "opponent": "BKN",
+          "date": "2026-11-08",
+          "opponent": "MIL",
+          "value": 7.0
+        },
+        {
+          "date": "2026-11-10",
+          "opponent": "PHI",
           "value": 6.0
         },
         {
-          "date": "2026-11-12",
-          "opponent": "PHX",
-          "value": 13.0
+          "date": "2026-11-11",
+          "opponent": "TOR",
+          "value": 2.0
         },
         {
           "date": "2026-11-15",
-          "opponent": "LAC",
+          "opponent": "DAL",
+          "value": 7.0
+        },
+        {
+          "date": "2026-11-16",
+          "opponent": "ORL",
+          "value": 5.0
+        },
+        {
+          "date": "2026-11-18",
+          "opponent": "DEN",
+          "value": 4.0
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "DAL",
+          "value": 8.0
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "CHA",
+          "value": 5.0
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "DET",
+          "value": 5.0
+        }
+      ],
+      "vs_opp": {
+        "games": 2,
+        "per_game": 10.5,
+        "best": 12.0,
+        "worst": 9.0
+      },
+      "actual": null
+    },
+    {
+      "player_id": "5104157",
+      "name": "Victor Wembanyama",
+      "team": "SA",
+      "opponent": "MEM",
+      "is_home": false,
+      "position": "F",
+      "game_id": "401937080",
+      "commence_time": "2026-12-09T02:30Z",
+      "date": "2026-12-08",
+      "stat": "rebounds",
+      "per_game": 11.9,
+      "projection": 11.4,
+      "opp_allowed": 41.5,
+      "league_allowed": 43.6,
+      "pos_slot": "F",
+      "pos_allowed": 17.9,
+      "pos_league": 18.5,
+      "pos_rank": 18,
+      "pos_of": 30,
+      "weight": 0.688,
+      "recent": [
+        {
+          "date": "2026-11-13",
+          "opponent": "GS",
           "value": 12.0
         },
         {
+          "date": "2026-11-15",
+          "opponent": "UTAH",
+          "value": 10.0
+        },
+        {
           "date": "2026-11-17",
+          "opponent": "DET",
+          "value": 18.0
+        },
+        {
+          "date": "2026-11-19",
+          "opponent": "LAC",
+          "value": 11.0
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "NO",
+          "value": 18.0
+        },
+        {
+          "date": "2026-11-25",
+          "opponent": "POR",
+          "value": 16.0
+        },
+        {
+          "date": "2026-11-27",
           "opponent": "LAL",
           "value": 16.0
         },
         {
-          "date": "2026-11-20",
-          "opponent": "ATL",
-          "value": 15.0
-        },
-        {
-          "date": "2026-11-23",
-          "opponent": "MEM",
+          "date": "2026-11-29",
+          "opponent": "BOS",
           "value": 10.0
         },
         {
-          "date": "2026-11-25",
-          "opponent": "CHI",
-          "value": 14.0
-        },
-        {
-          "date": "2026-11-30",
-          "opponent": "WSH",
-          "value": 7.0
-        },
-        {
           "date": "2026-12-02",
-          "opponent": "BOS",
-          "value": 9.0
-        }
-      ],
-      "vs_opp": {
-        "games": 4,
-        "per_game": 7.8,
-        "best": 11.0,
-        "worst": 4.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "4396971",
-      "name": "Naz Reid",
-      "team": "CHA",
-      "opponent": "TOR",
-      "is_home": false,
-      "position": "C",
-      "game_id": "401937104",
-      "commence_time": "2026-12-08T00:30Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 7.3,
-      "projection": 6.9,
-      "opp_allowed": 41.2,
-      "league_allowed": 43.6,
-      "pos_slot": "C",
-      "pos_allowed": 11.4,
-      "pos_league": 11.1,
-      "pos_rank": 11,
-      "pos_of": 30,
-      "weight": 0.667,
-      "recent": [
-        {
-          "date": "2026-11-09",
-          "opponent": "CLE",
-          "value": 13.0
-        },
-        {
-          "date": "2026-11-12",
-          "opponent": "PHX",
-          "value": 8.0
-        },
-        {
-          "date": "2026-11-15",
-          "opponent": "LAC",
-          "value": 4.0
-        },
-        {
-          "date": "2026-11-17",
-          "opponent": "LAL",
+          "opponent": "TOR",
           "value": 11.0
         },
         {
-          "date": "2026-11-20",
-          "opponent": "ATL",
-          "value": 10.0
-        },
-        {
-          "date": "2026-11-23",
-          "opponent": "MEM",
+          "date": "2026-12-04",
+          "opponent": "DAL",
           "value": 6.0
-        },
-        {
-          "date": "2026-11-25",
-          "opponent": "CHI",
-          "value": 8.0
-        },
-        {
-          "date": "2026-11-28",
-          "opponent": "BKN",
-          "value": 4.0
-        },
-        {
-          "date": "2026-11-30",
-          "opponent": "WSH",
-          "value": 10.0
-        },
-        {
-          "date": "2026-12-02",
-          "opponent": "BOS",
-          "value": 3.0
         }
       ],
       "vs_opp": {
         "games": 2,
-        "per_game": 7.0,
-        "best": 8.0,
-        "worst": 6.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "3134908",
-      "name": "Jakob Poeltl",
-      "team": "TOR",
-      "opponent": "CHA",
-      "is_home": true,
-      "position": "C",
-      "game_id": "401937104",
-      "commence_time": "2026-12-08T00:30Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 7.2,
-      "projection": 6.5,
-      "opp_allowed": 39.5,
-      "league_allowed": 43.6,
-      "pos_slot": "C",
-      "pos_allowed": 8.3,
-      "pos_league": 11.1,
-      "pos_rank": 29,
-      "pos_of": 30,
-      "weight": 0.655,
-      "recent": [
-        {
-          "date": "2026-11-12",
-          "opponent": "PHI",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-15",
-          "opponent": "NY",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-17",
-          "opponent": "NY",
-          "value": 6.0
-        },
-        {
-          "date": "2026-11-18",
-          "opponent": "WSH",
-          "value": 9.0
-        },
-        {
-          "date": "2026-11-20",
-          "opponent": "DET",
-          "value": 9.0
-        },
-        {
-          "date": "2026-11-23",
-          "opponent": "MIL",
-          "value": 10.0
-        },
-        {
-          "date": "2026-11-27",
-          "opponent": "BKN",
-          "value": 9.0
-        },
-        {
-          "date": "2026-11-29",
-          "opponent": "DEN",
-          "value": 7.0
-        },
-        {
-          "date": "2026-12-01",
-          "opponent": "HOU",
-          "value": 8.0
-        },
-        {
-          "date": "2026-12-02",
-          "opponent": "SA",
-          "value": 10.0
-        }
-      ],
-      "vs_opp": {
-        "games": 3,
-        "per_game": 9.0,
-        "best": 11.0,
-        "worst": 7.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "4433134",
-      "name": "Scottie Barnes",
-      "team": "TOR",
-      "opponent": "CHA",
-      "is_home": true,
-      "position": "F",
-      "game_id": "401937104",
-      "commence_time": "2026-12-08T00:30Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 7.0,
-      "projection": 6.3,
-      "opp_allowed": 39.5,
-      "league_allowed": 43.6,
-      "pos_slot": "F",
-      "pos_allowed": 16.4,
-      "pos_league": 18.5,
-      "pos_rank": 26,
-      "pos_of": 30,
-      "weight": 0.6,
-      "recent": [
-        {
-          "date": "2026-11-01",
-          "opponent": "LAL",
-          "value": 6.0
-        },
-        {
-          "date": "2026-11-02",
-          "opponent": "LAC",
-          "value": 15.0
-        },
-        {
-          "date": "2026-11-04",
-          "opponent": "DEN",
-          "value": 6.0
-        },
-        {
-          "date": "2026-11-15",
-          "opponent": "NY",
-          "value": 9.0
-        },
-        {
-          "date": "2026-11-17",
-          "opponent": "NY",
-          "value": 4.0
-        },
-        {
-          "date": "2026-11-20",
-          "opponent": "DET",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-23",
-          "opponent": "MIL",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-27",
-          "opponent": "BKN",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-29",
-          "opponent": "DEN",
-          "value": 10.0
-        },
-        {
-          "date": "2026-12-01",
-          "opponent": "HOU",
-          "value": 4.0
-        }
-      ],
-      "vs_opp": {
-        "games": 4,
-        "per_game": 6.2,
-        "best": 12.0,
-        "worst": 3.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "6450",
-      "name": "Kawhi Leonard",
-      "team": "TOR",
-      "opponent": "CHA",
-      "is_home": true,
-      "position": "F",
-      "game_id": "401937104",
-      "commence_time": "2026-12-08T00:30Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 6.4,
-      "projection": 5.8,
-      "opp_allowed": 39.5,
-      "league_allowed": 43.6,
-      "pos_slot": "F",
-      "pos_allowed": 16.4,
-      "pos_league": 18.5,
-      "pos_rank": 26,
-      "pos_of": 30,
-      "weight": 0.0,
-      "recent": [
-        {
-          "date": "2026-10-21",
-          "opponent": "CHI",
-          "value": 6.0
-        },
-        {
-          "date": "2026-10-23",
-          "opponent": "WSH",
-          "value": 9.0
-        }
-      ],
-      "vs_opp": {
-        "games": 1,
-        "per_game": 5.0,
-        "best": 5.0,
+        "per_game": 10.0,
+        "best": 15.0,
         "worst": 5.0
       },
       "actual": null
     },
     {
-      "player_id": "5061575",
-      "name": "Kon Knueppel",
-      "team": "CHA",
-      "opponent": "TOR",
-      "is_home": false,
-      "position": "G",
-      "game_id": "401937104",
-      "commence_time": "2026-12-08T00:30Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 5.3,
-      "projection": 5.0,
-      "opp_allowed": 41.2,
-      "league_allowed": 43.6,
-      "pos_slot": "G",
-      "pos_allowed": 14.6,
-      "pos_league": 15.2,
-      "pos_rank": 17,
-      "pos_of": 30,
-      "weight": 0.0,
-      "recent": [
-        {
-          "date": "2026-11-04",
-          "opponent": "BKN",
-          "value": 0.0
-        }
-      ],
-      "vs_opp": {
-        "games": 4,
-        "per_game": 6.0,
-        "best": 8.0,
-        "worst": 3.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "5175737",
-      "name": "Yaxel Lendeborg",
-      "team": "GS",
-      "opponent": "NO",
-      "is_home": false,
+      "player_id": "5041935",
+      "name": "Cameron Boozer",
+      "team": "MEM",
+      "opponent": "SA",
+      "is_home": true,
       "position": "F",
-      "game_id": "401937106",
-      "commence_time": "2026-12-08T01:00Z",
-      "date": "2026-12-07",
+      "game_id": "401937080",
+      "commence_time": "2026-12-09T02:30Z",
+      "date": "2026-12-08",
       "stat": "rebounds",
-      "per_game": 7.4,
-      "projection": 7.6,
-      "opp_allowed": 44.9,
+      "per_game": 9.2,
+      "projection": 9.2,
+      "opp_allowed": 43.6,
       "league_allowed": 43.6,
       "pos_slot": "F",
-      "pos_allowed": 22.2,
+      "pos_allowed": 18.1,
       "pos_league": 18.5,
-      "pos_rank": 2,
+      "pos_rank": 16,
       "pos_of": 30,
       "weight": 1.0,
       "recent": [
         {
-          "date": "2026-11-11",
-          "opponent": "HOU",
-          "value": 10.0
+          "date": "2026-11-02",
+          "opponent": "NO",
+          "value": 9.0
         },
         {
-          "date": "2026-11-13",
-          "opponent": "SA",
+          "date": "2026-11-04",
+          "opponent": "IND",
+          "value": 6.0
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "OKC",
+          "value": 12.0
+        },
+        {
+          "date": "2026-11-09",
+          "opponent": "TOR",
           "value": 7.0
         },
         {
-          "date": "2026-11-16",
+          "date": "2026-11-11",
+          "opponent": "DEN",
+          "value": 11.0
+        },
+        {
+          "date": "2026-11-13",
           "opponent": "NO",
+          "value": 10.0
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "BKN",
           "value": 8.0
         },
         {
+          "date": "2026-11-16",
+          "opponent": "WSH",
+          "value": 7.0
+        },
+        {
           "date": "2026-11-18",
-          "opponent": "DAL",
-          "value": 5.0
+          "opponent": "CLE",
+          "value": 8.0
         },
         {
           "date": "2026-11-19",
-          "opponent": "MEM",
-          "value": 8.0
-        },
-        {
-          "date": "2026-11-22",
-          "opponent": "BOS",
-          "value": 8.0
-        },
-        {
-          "date": "2026-11-25",
-          "opponent": "SAC",
-          "value": 8.0
-        },
-        {
-          "date": "2026-11-27",
-          "opponent": "POR",
-          "value": 7.0
-        },
-        {
-          "date": "2026-11-29",
-          "opponent": "LAC",
-          "value": 8.0
-        },
-        {
-          "date": "2026-12-01",
-          "opponent": "UTAH",
-          "value": 8.0
-        }
-      ],
-      "vs_opp": {
-        "games": 2,
-        "per_game": 7.5,
-        "best": 8.0,
-        "worst": 7.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "4432194",
-      "name": "Day'Ron Sharpe",
-      "team": "BKN",
-      "opponent": "CHI",
-      "is_home": false,
-      "position": "C",
-      "game_id": "401937105",
-      "commence_time": "2026-12-08T01:00Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 7.1,
-      "projection": 7.5,
-      "opp_allowed": 45.7,
-      "league_allowed": 43.6,
-      "pos_slot": "C",
-      "pos_allowed": 12.8,
-      "pos_league": 11.1,
-      "pos_rank": 7,
-      "pos_of": 30,
-      "weight": 0.677,
-      "recent": [
-        {
-          "date": "2026-11-14",
-          "opponent": "MEM",
-          "value": 11.0
-        },
-        {
-          "date": "2026-11-16",
-          "opponent": "PHI",
-          "value": 9.0
-        },
-        {
-          "date": "2026-11-18",
-          "opponent": "CHI",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-20",
-          "opponent": "ORL",
-          "value": 11.0
-        },
-        {
-          "date": "2026-11-23",
-          "opponent": "MIN",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-25",
-          "opponent": "MIL",
-          "value": 14.0
-        },
-        {
-          "date": "2026-11-27",
-          "opponent": "TOR",
-          "value": 4.0
-        },
-        {
-          "date": "2026-11-28",
-          "opponent": "CHA",
-          "value": 12.0
-        },
-        {
-          "date": "2026-11-30",
-          "opponent": "OKC",
-          "value": 6.0
-        },
-        {
-          "date": "2026-12-02",
-          "opponent": "OKC",
-          "value": 3.0
-        }
-      ],
-      "vs_opp": {
-        "games": 5,
-        "per_game": 6.0,
-        "best": 7.0,
-        "worst": 5.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "5061589",
-      "name": "Yves Missi",
-      "team": "NO",
-      "opponent": "GS",
-      "is_home": true,
-      "position": "C",
-      "game_id": "401937106",
-      "commence_time": "2026-12-08T01:00Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 7.4,
-      "projection": 7.4,
-      "opp_allowed": 43.6,
-      "league_allowed": 43.6,
-      "pos_slot": "C",
-      "pos_allowed": 10.0,
-      "pos_league": 11.1,
-      "pos_rank": 23,
-      "pos_of": 30,
-      "weight": 0.524,
-      "recent": [
-        {
-          "date": "2026-10-23",
-          "opponent": "UTAH",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-14",
-          "opponent": "DEN",
-          "value": 8.0
-        },
-        {
-          "date": "2026-11-16",
           "opponent": "GS",
-          "value": 14.0
-        },
-        {
-          "date": "2026-11-18",
-          "opponent": "DET",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-20",
-          "opponent": "OKC",
-          "value": 8.0
-        },
-        {
-          "date": "2026-11-21",
-          "opponent": "SA",
-          "value": 14.0
-        },
-        {
-          "date": "2026-11-23",
-          "opponent": "PHX",
-          "value": 8.0
-        },
-        {
-          "date": "2026-11-27",
-          "opponent": "LAC",
-          "value": 12.0
-        },
-        {
-          "date": "2026-11-29",
-          "opponent": "POR",
-          "value": 5.0
-        },
-        {
-          "date": "2026-12-02",
-          "opponent": "LAL",
-          "value": 9.0
-        }
-      ],
-      "vs_opp": {
-        "games": 3,
-        "per_game": 10.3,
-        "best": 14.0,
-        "worst": 7.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "4278104",
-      "name": "Michael Porter Jr.",
-      "team": "BKN",
-      "opponent": "CHI",
-      "is_home": false,
-      "position": "F",
-      "game_id": "401937105",
-      "commence_time": "2026-12-08T01:00Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 6.9,
-      "projection": 7.2,
-      "opp_allowed": 45.7,
-      "league_allowed": 43.6,
-      "pos_slot": "F",
-      "pos_allowed": 16.8,
-      "pos_league": 18.5,
-      "pos_rank": 25,
-      "pos_of": 30,
-      "weight": 0.667,
-      "recent": [
-        {
-          "date": "2026-11-11",
-          "opponent": "NO",
           "value": 6.0
-        },
-        {
-          "date": "2026-11-16",
-          "opponent": "PHI",
-          "value": 6.0
-        },
-        {
-          "date": "2026-11-18",
-          "opponent": "CHI",
-          "value": 3.0
-        },
-        {
-          "date": "2026-11-20",
-          "opponent": "ORL",
-          "value": 4.0
-        },
-        {
-          "date": "2026-11-23",
-          "opponent": "MIN",
-          "value": 6.0
-        },
-        {
-          "date": "2026-11-25",
-          "opponent": "MIL",
-          "value": 11.0
-        },
-        {
-          "date": "2026-11-27",
-          "opponent": "TOR",
-          "value": 2.0
-        },
-        {
-          "date": "2026-11-28",
-          "opponent": "CHA",
-          "value": 7.0
-        },
-        {
-          "date": "2026-11-30",
-          "opponent": "OKC",
-          "value": 8.0
-        },
-        {
-          "date": "2026-12-02",
-          "opponent": "OKC",
-          "value": 6.0
-        }
-      ],
-      "vs_opp": {
-        "games": 3,
-        "per_game": 6.7,
-        "best": 10.0,
-        "worst": 3.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "4869780",
-      "name": "Derik Queen",
-      "team": "NO",
-      "opponent": "GS",
-      "is_home": true,
-      "position": "C",
-      "game_id": "401937106",
-      "commence_time": "2026-12-08T01:00Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 7.2,
-      "projection": 7.2,
-      "opp_allowed": 43.6,
-      "league_allowed": 43.6,
-      "pos_slot": "C",
-      "pos_allowed": 10.0,
-      "pos_league": 11.1,
-      "pos_rank": 23,
-      "pos_of": 30,
-      "weight": 0.697,
-      "recent": [
-        {
-          "date": "2026-11-14",
-          "opponent": "DEN",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-16",
-          "opponent": "GS",
-          "value": 10.0
-        },
-        {
-          "date": "2026-11-18",
-          "opponent": "DET",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-20",
-          "opponent": "OKC",
-          "value": 7.0
-        },
-        {
-          "date": "2026-11-21",
-          "opponent": "SA",
-          "value": 15.0
-        },
-        {
-          "date": "2026-11-23",
-          "opponent": "PHX",
-          "value": 9.0
-        },
-        {
-          "date": "2026-11-27",
-          "opponent": "LAC",
-          "value": 8.0
-        },
-        {
-          "date": "2026-11-29",
-          "opponent": "POR",
-          "value": 12.0
-        },
-        {
-          "date": "2026-11-30",
-          "opponent": "SAC",
-          "value": 4.0
-        },
-        {
-          "date": "2026-12-02",
-          "opponent": "LAL",
-          "value": 10.0
-        }
-      ],
-      "vs_opp": {
-        "games": 5,
-        "per_game": 6.2,
-        "best": 10.0,
-        "worst": 3.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "4397189",
-      "name": "Jalen Smith",
-      "team": "CHI",
-      "opponent": "BKN",
-      "is_home": true,
-      "position": "F",
-      "game_id": "401937105",
-      "commence_time": "2026-12-08T01:00Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 7.2,
-      "projection": 7.0,
-      "opp_allowed": 42.0,
-      "league_allowed": 43.6,
-      "pos_slot": "F",
-      "pos_allowed": 16.2,
-      "pos_league": 18.5,
-      "pos_rank": 28,
-      "pos_of": 30,
-      "weight": 0.643,
-      "recent": [
-        {
-          "date": "2026-11-08",
-          "opponent": "PHI",
-          "value": 8.0
-        },
-        {
-          "date": "2026-11-11",
-          "opponent": "SA",
-          "value": 4.0
-        },
-        {
-          "date": "2026-11-13",
-          "opponent": "ATL",
-          "value": 12.0
-        },
-        {
-          "date": "2026-11-16",
-          "opponent": "CLE",
-          "value": 11.0
-        },
-        {
-          "date": "2026-11-18",
-          "opponent": "BKN",
-          "value": 6.0
-        },
-        {
-          "date": "2026-11-22",
-          "opponent": "DEN",
-          "value": 4.0
-        },
-        {
-          "date": "2026-11-23",
-          "opponent": "CLE",
-          "value": 6.0
-        },
-        {
-          "date": "2026-11-28",
-          "opponent": "IND",
-          "value": 12.0
-        },
-        {
-          "date": "2026-12-01",
-          "opponent": "NY",
-          "value": 1.0
-        },
-        {
-          "date": "2026-12-03",
-          "opponent": "CLE",
-          "value": 10.0
-        }
-      ],
-      "vs_opp": {
-        "games": 3,
-        "per_game": 9.7,
-        "best": 13.0,
-        "worst": 6.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "4683742",
-      "name": "Julian Reese",
-      "team": "NO",
-      "opponent": "GS",
-      "is_home": true,
-      "position": "F",
-      "game_id": "401937106",
-      "commence_time": "2026-12-08T01:00Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 7.0,
-      "projection": 7.0,
-      "opp_allowed": 43.6,
-      "league_allowed": 43.6,
-      "pos_slot": "F",
-      "pos_allowed": 19.7,
-      "pos_league": 18.5,
-      "pos_rank": 7,
-      "pos_of": 30,
-      "weight": 0.375,
-      "recent": [
-        {
-          "date": "2026-10-31",
-          "opponent": "ATL",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-08",
-          "opponent": "LAC",
-          "value": 0.0
-        },
-        {
-          "date": "2026-11-09",
-          "opponent": "GS",
-          "value": 0.0
-        },
-        {
-          "date": "2026-11-11",
-          "opponent": "BKN",
-          "value": 2.0
-        },
-        {
-          "date": "2026-11-13",
-          "opponent": "MEM",
-          "value": 2.0
-        },
-        {
-          "date": "2026-11-16",
-          "opponent": "GS",
-          "value": 1.0
-        }
-      ],
-      "vs_opp": {
-        "games": 3,
-        "per_game": 2.3,
-        "best": 6.0,
-        "worst": 0.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "4871145",
-      "name": "Josh Giddey",
-      "team": "CHI",
-      "opponent": "BKN",
-      "is_home": true,
-      "position": "G",
-      "game_id": "401937105",
-      "commence_time": "2026-12-08T01:00Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 7.0,
-      "projection": 6.7,
-      "opp_allowed": 42.0,
-      "league_allowed": 43.6,
-      "pos_slot": "G",
-      "pos_allowed": 16.1,
-      "pos_league": 15.2,
-      "pos_rank": 10,
-      "pos_of": 30,
-      "weight": 0.667,
-      "recent": [
-        {
-          "date": "2026-11-13",
-          "opponent": "ATL",
-          "value": 10.0
-        },
-        {
-          "date": "2026-11-14",
-          "opponent": "MIN",
-          "value": 8.0
-        },
-        {
-          "date": "2026-11-16",
-          "opponent": "CLE",
-          "value": 4.0
-        },
-        {
-          "date": "2026-11-18",
-          "opponent": "BKN",
-          "value": 14.0
-        },
-        {
-          "date": "2026-11-20",
-          "opponent": "WSH",
-          "value": 6.0
-        },
-        {
-          "date": "2026-11-22",
-          "opponent": "DEN",
-          "value": 14.0
-        },
-        {
-          "date": "2026-11-23",
-          "opponent": "CLE",
-          "value": 2.0
-        },
-        {
-          "date": "2026-11-25",
-          "opponent": "CHA",
-          "value": 11.0
-        },
-        {
-          "date": "2026-12-01",
-          "opponent": "NY",
-          "value": 4.0
-        },
-        {
-          "date": "2026-12-03",
-          "opponent": "CLE",
-          "value": 7.0
-        }
-      ],
-      "vs_opp": {
-        "games": 2,
-        "per_game": 12.5,
-        "best": 14.0,
-        "worst": 11.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "3064514",
-      "name": "Julius Randle",
-      "team": "BKN",
-      "opponent": "CHI",
-      "is_home": false,
-      "position": "F",
-      "game_id": "401937105",
-      "commence_time": "2026-12-08T01:00Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 6.2,
-      "projection": 6.5,
-      "opp_allowed": 45.7,
-      "league_allowed": 43.6,
-      "pos_slot": "F",
-      "pos_allowed": 16.8,
-      "pos_league": 18.5,
-      "pos_rank": 25,
-      "pos_of": 30,
-      "weight": 0.677,
-      "recent": [
-        {
-          "date": "2026-11-14",
-          "opponent": "MEM",
-          "value": 4.0
-        },
-        {
-          "date": "2026-11-16",
-          "opponent": "PHI",
-          "value": 6.0
-        },
-        {
-          "date": "2026-11-18",
-          "opponent": "CHI",
-          "value": 0.0
-        },
-        {
-          "date": "2026-11-20",
-          "opponent": "ORL",
-          "value": 9.0
-        },
-        {
-          "date": "2026-11-23",
-          "opponent": "MIN",
-          "value": 4.0
-        },
-        {
-          "date": "2026-11-25",
-          "opponent": "MIL",
-          "value": 9.0
-        },
-        {
-          "date": "2026-11-27",
-          "opponent": "TOR",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-28",
-          "opponent": "CHA",
-          "value": 6.0
-        },
-        {
-          "date": "2026-11-30",
-          "opponent": "OKC",
-          "value": 5.0
-        },
-        {
-          "date": "2026-12-02",
-          "opponent": "OKC",
-          "value": 5.0
-        }
-      ],
-      "vs_opp": {
-        "games": 3,
-        "per_game": 4.0,
-        "best": 7.0,
-        "worst": 0.0
-      },
-      "actual": null
-    },
-    {
-      "player_id": "5095151",
-      "name": "Caleb Wilson",
-      "team": "CHI",
-      "opponent": "BKN",
-      "is_home": true,
-      "position": "F",
-      "game_id": "401937105",
-      "commence_time": "2026-12-08T01:00Z",
-      "date": "2026-12-07",
-      "stat": "rebounds",
-      "per_game": 6.2,
-      "projection": 6.0,
-      "opp_allowed": 42.0,
-      "league_allowed": 43.6,
-      "pos_slot": "F",
-      "pos_allowed": 16.2,
-      "pos_league": 18.5,
-      "pos_rank": 28,
-      "pos_of": 30,
-      "weight": 1.0,
-      "recent": [
-        {
-          "date": "2026-10-21",
-          "opponent": "TOR",
-          "value": 4.0
-        },
-        {
-          "date": "2026-10-23",
-          "opponent": "MIL",
-          "value": 6.0
-        },
-        {
-          "date": "2026-10-24",
-          "opponent": "WSH",
-          "value": 14.0
-        },
-        {
-          "date": "2026-10-26",
-          "opponent": "BOS",
-          "value": 5.0
-        },
-        {
-          "date": "2026-10-28",
-          "opponent": "NY",
-          "value": 6.0
-        },
-        {
-          "date": "2026-10-30",
-          "opponent": "BOS",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-02",
-          "opponent": "PHI",
-          "value": 7.0
-        },
-        {
-          "date": "2026-11-04",
-          "opponent": "NY",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-08",
-          "opponent": "PHI",
-          "value": 5.0
-        },
-        {
-          "date": "2026-11-11",
-          "opponent": "SA",
-          "value": 5.0
         }
       ],
       "vs_opp": null,
       "actual": null
     },
     {
-      "player_id": "4397886",
-      "name": "Charles Bassey",
-      "team": "GS",
-      "opponent": "NO",
-      "is_home": false,
+      "player_id": "4600663",
+      "name": "Zach Edey",
+      "team": "MEM",
+      "opponent": "SA",
+      "is_home": true,
       "position": "C",
-      "game_id": "401937106",
-      "commence_time": "2026-12-08T01:00Z",
-      "date": "2026-12-07",
+      "game_id": "401937080",
+      "commence_time": "2026-12-09T02:30Z",
+      "date": "2026-12-08",
       "stat": "rebounds",
-      "per_game": 5.7,
-      "projection": 5.9,
-      "opp_allowed": 44.9,
+      "per_game": 8.4,
+      "projection": 8.4,
+      "opp_allowed": 43.6,
       "league_allowed": 43.6,
       "pos_slot": "C",
-      "pos_allowed": 9.9,
+      "pos_allowed": 10.6,
       "pos_league": 11.1,
-      "pos_rank": 24,
+      "pos_rank": 17,
       "pos_of": 30,
-      "weight": 0.655,
+      "weight": 0.643,
       "recent": [
         {
-          "date": "2026-11-11",
-          "opponent": "HOU",
-          "value": 6.0
+          "date": "2026-11-09",
+          "opponent": "TOR",
+          "value": 9.0
         },
         {
-          "date": "2026-11-13",
-          "opponent": "SA",
+          "date": "2026-11-11",
+          "opponent": "DEN",
           "value": 5.0
         },
         {
           "date": "2026-11-16",
-          "opponent": "NO",
-          "value": 0.0
+          "opponent": "WSH",
+          "value": 10.0
         },
         {
           "date": "2026-11-18",
-          "opponent": "DAL",
-          "value": 8.0
+          "opponent": "CLE",
+          "value": 2.0
         },
         {
-          "date": "2026-11-19",
-          "opponent": "MEM",
-          "value": 13.0
+          "date": "2026-11-21",
+          "opponent": "MIN",
+          "value": 2.0
         },
         {
-          "date": "2026-11-22",
-          "opponent": "BOS",
-          "value": 9.0
+          "date": "2026-11-23",
+          "opponent": "CHA",
+          "value": 11.0
         },
         {
           "date": "2026-11-25",
-          "opponent": "SAC",
-          "value": 7.0
+          "opponent": "LAC",
+          "value": 4.0
         },
         {
           "date": "2026-11-27",
-          "opponent": "POR",
+          "opponent": "MIN",
+          "value": 6.0
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "DET",
           "value": 5.0
         },
         {
-          "date": "2026-11-29",
-          "opponent": "LAC",
-          "value": 12.0
-        },
-        {
-          "date": "2026-12-01",
-          "opponent": "UTAH",
-          "value": 6.0
+          "date": "2026-12-05",
+          "opponent": "POR",
+          "value": 7.0
         }
       ],
       "vs_opp": {
         "games": 2,
-        "per_game": 5.0,
-        "best": 10.0,
-        "worst": 0.0
+        "per_game": 13.0,
+        "best": 15.0,
+        "worst": 11.0
       },
       "actual": null
     },
     {
-      "player_id": "6430",
-      "name": "Jimmy Butler III",
-      "team": "GS",
-      "opponent": "NO",
-      "is_home": false,
+      "player_id": "4903027",
+      "name": "Cedric Coward",
+      "team": "MEM",
+      "opponent": "SA",
+      "is_home": true,
       "position": "F",
-      "game_id": "401937106",
-      "commence_time": "2026-12-08T01:00Z",
-      "date": "2026-12-07",
+      "game_id": "401937080",
+      "commence_time": "2026-12-09T02:30Z",
+      "date": "2026-12-08",
       "stat": "rebounds",
-      "per_game": 5.6,
-      "projection": 5.7,
-      "opp_allowed": 44.9,
+      "per_game": 7.4,
+      "projection": 7.4,
+      "opp_allowed": 43.6,
       "league_allowed": 43.6,
       "pos_slot": "F",
-      "pos_allowed": 22.2,
+      "pos_allowed": 18.1,
       "pos_league": 18.5,
-      "pos_rank": 2,
+      "pos_rank": 16,
       "pos_of": 30,
-      "weight": 0.0,
-      "recent": [],
+      "weight": 0.697,
+      "recent": [
+        {
+          "date": "2026-11-18",
+          "opponent": "CLE",
+          "value": 3.0
+        },
+        {
+          "date": "2026-11-19",
+          "opponent": "GS",
+          "value": 4.0
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "MIN",
+          "value": 7.0
+        },
+        {
+          "date": "2026-11-23",
+          "opponent": "CHA",
+          "value": 9.0
+        },
+        {
+          "date": "2026-11-25",
+          "opponent": "LAC",
+          "value": 10.0
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "MIN",
+          "value": 3.0
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "LAL",
+          "value": 13.0
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "PHI",
+          "value": 3.0
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "DET",
+          "value": 10.0
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "POR",
+          "value": 8.0
+        }
+      ],
+      "vs_opp": {
+        "games": 3,
+        "per_game": 5.0,
+        "best": 11.0,
+        "worst": 1.0
+      },
+      "actual": null
+    },
+    {
+      "player_id": "4845367",
+      "name": "Stephon Castle",
+      "team": "SA",
+      "opponent": "MEM",
+      "is_home": false,
+      "position": "G",
+      "game_id": "401937080",
+      "commence_time": "2026-12-09T02:30Z",
+      "date": "2026-12-08",
+      "stat": "rebounds",
+      "per_game": 5.5,
+      "projection": 5.3,
+      "opp_allowed": 41.5,
+      "league_allowed": 43.6,
+      "pos_slot": "G",
+      "pos_allowed": 14.1,
+      "pos_league": 15.2,
+      "pos_rank": 23,
+      "pos_of": 30,
+      "weight": 0.697,
+      "recent": [
+        {
+          "date": "2026-11-15",
+          "opponent": "UTAH",
+          "value": 4.0
+        },
+        {
+          "date": "2026-11-17",
+          "opponent": "DET",
+          "value": 2.0
+        },
+        {
+          "date": "2026-11-19",
+          "opponent": "LAC",
+          "value": 6.0
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "NO",
+          "value": 3.0
+        },
+        {
+          "date": "2026-11-23",
+          "opponent": "SAC",
+          "value": 8.0
+        },
+        {
+          "date": "2026-11-25",
+          "opponent": "POR",
+          "value": 6.0
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "LAL",
+          "value": 4.0
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "BOS",
+          "value": 4.0
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "MIL",
+          "value": 11.0
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "DAL",
+          "value": 9.0
+        }
+      ],
       "vs_opp": {
         "games": 2,
         "per_game": 5.5,
@@ -1784,10 +887,91 @@
         "worst": 3.0
       },
       "actual": null
+    },
+    {
+      "player_id": "4395723",
+      "name": "Keldon Johnson",
+      "team": "SA",
+      "opponent": "MEM",
+      "is_home": false,
+      "position": "F",
+      "game_id": "401937080",
+      "commence_time": "2026-12-09T02:30Z",
+      "date": "2026-12-08",
+      "stat": "rebounds",
+      "per_game": 5.3,
+      "projection": 5.1,
+      "opp_allowed": 41.5,
+      "league_allowed": 43.6,
+      "pos_slot": "F",
+      "pos_allowed": 17.9,
+      "pos_league": 18.5,
+      "pos_rank": 18,
+      "pos_of": 30,
+      "weight": 0.706,
+      "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "DET",
+          "value": 2.0
+        },
+        {
+          "date": "2026-11-19",
+          "opponent": "LAC",
+          "value": 5.0
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "NO",
+          "value": 4.0
+        },
+        {
+          "date": "2026-11-23",
+          "opponent": "SAC",
+          "value": 4.0
+        },
+        {
+          "date": "2026-11-25",
+          "opponent": "POR",
+          "value": 12.0
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "LAL",
+          "value": 4.0
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "BOS",
+          "value": 2.0
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "MIL",
+          "value": 4.0
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "TOR",
+          "value": 3.0
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "DAL",
+          "value": 5.0
+        }
+      ],
+      "vs_opp": {
+        "games": 4,
+        "per_game": 6.2,
+        "best": 7.0,
+        "worst": 5.0
+      },
+      "actual": null
     }
   ],
   "summary": {
-    "rated": 2050,
+    "rated": 2062,
     "graded": 1562,
     "mae": 2.69,
     "baseline": 2.69,
