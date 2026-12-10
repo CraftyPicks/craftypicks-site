@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "date": "2026-12-09",
-  "date_label": "Wednesday, December 9, 2026",
+  "date": "2026-12-10",
+  "date_label": "Thursday, December 10, 2026",
   "games": [
     {
       "event_id": "401862844",
@@ -236,11 +236,89 @@
         "tier": "lean",
         "stretch": 0.83
       }
+    },
+    {
+      "event_id": "401932016",
+      "league": "ncaaf",
+      "commence_time": "2026-12-17T00:30Z",
+      "date": "2026-12-16",
+      "home": "Fresno State Bulldogs",
+      "away": "South Alabama Jaguars",
+      "model": {
+        "home_win_prob": 0.7100150104922287,
+        "away_win_prob": 0.2899849895077713
+      },
+      "line_note": [
+        "Spread: Fresno State Bulldogs -5.5 · Total 55.5",
+        "FPI line: Fresno State Bulldogs -7.7"
+      ],
+      "spread_home": -5.5,
+      "fpi_margin": 7.748000000000001,
+      "total": 55.5,
+      "team_stats": {
+        "away": {
+          "id": "6",
+          "name": "South Alabama Jaguars",
+          "color": "00205b",
+          "rank": null,
+          "record": "7-5",
+          "games": 12,
+          "fpi": 103,
+          "power_rank": 103,
+          "rank_label": "FPI",
+          "stats": {
+            "ats": [
+              8,
+              4,
+              0
+            ],
+            "pts": 31.58,
+            "opp": 29.33,
+            "giv": 0.75,
+            "tak": 1.25,
+            "ypp": 5.9
+          }
+        },
+        "home": {
+          "id": "278",
+          "name": "Fresno State Bulldogs",
+          "color": "b1102b",
+          "rank": null,
+          "record": "6-6",
+          "games": 12,
+          "fpi": 78,
+          "power_rank": 78,
+          "rank_label": "FPI",
+          "stats": {
+            "ats": [
+              7,
+              5,
+              0
+            ],
+            "pts": 27.92,
+            "opp": 25.17,
+            "giv": 0.83,
+            "tak": 1.33,
+            "ypp": 5.7
+          }
+        }
+      },
+      "ats": {
+        "side": "away",
+        "team": "South Alabama Jaguars",
+        "line": 5.5,
+        "cover": 0.5282,
+        "gap": 1.1,
+        "raw": 2.1,
+        "check": false,
+        "tier": "pass",
+        "stretch": 0.83
+      }
     }
   ],
   "summary": {
     "graded": 212,
-    "pending": 3,
+    "pending": 4,
     "brier": 0.1911,
     "market_brier": null,
     "fpi_ats": [
@@ -3362,6 +3440,18 @@
       "fpi_margin": 11.559000000000001,
       "ats_side": "away",
       "ats_tier": "lean"
+    },
+    {
+      "event_id": "401932016",
+      "date": "2026-12-16",
+      "home": "Fresno State Bulldogs",
+      "away": "South Alabama Jaguars",
+      "p_home": 0.7100150104922287,
+      "mkt_home": null,
+      "spread_home": -5.5,
+      "fpi_margin": 7.748000000000001,
+      "ats_side": "away",
+      "ats_tier": "pass"
     }
   ]
 }
