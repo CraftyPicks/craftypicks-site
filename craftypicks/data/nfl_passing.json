@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "date_label": "Thursday, December 10, 2026",
+  "date": "2026-12-11",
+  "date_label": "Friday, December 11, 2026",
   "rows": [
     {
       "player_id": "00-0029604",
@@ -8,23 +8,17 @@
       "team": "MIN",
       "opponent": "NE",
       "position": "QB",
-      "per_game": 237.6,
-      "baseline": 237.6,
-      "projection": 242.9,
-      "weight": 0.765,
-      "opp_allowed": 236.8,
+      "per_game": 239.1,
+      "baseline": 239.1,
+      "projection": 246.3,
+      "weight": 0.778,
+      "opp_allowed": 238.6,
       "league_allowed": 231.6,
-      "def_factor": 1.022,
+      "def_factor": 1.03,
       "week": 14,
       "game_id": "2026_14_MIN_NE",
       "commence_time": "2026-12-10T20:15:00-05:00",
       "recent": [
-        {
-          "season": 2026,
-          "week": 4,
-          "opponent": "KC",
-          "value": 365.0
-        },
         {
           "season": 2026,
           "week": 5,
@@ -78,6 +72,12 @@
           "week": 13,
           "opponent": "CAR",
           "value": 382.0
+        },
+        {
+          "season": 2026,
+          "week": 14,
+          "opponent": "NE",
+          "value": 266.0
         }
       ],
       "actual": null
@@ -88,13 +88,13 @@
       "team": "NE",
       "opponent": "MIN",
       "position": "QB",
-      "per_game": 117.0,
-      "baseline": 117.0,
-      "projection": 98.5,
+      "per_game": 124.7,
+      "baseline": 124.7,
+      "projection": 103.9,
       "weight": 1.0,
-      "opp_allowed": 194.9,
+      "opp_allowed": 193.0,
       "league_allowed": 231.6,
-      "def_factor": 0.842,
+      "def_factor": 0.833,
       "week": 14,
       "game_id": "2026_14_MIN_NE",
       "commence_time": "2026-12-10T20:15:00-05:00",
@@ -128,6 +128,12 @@
           "week": 13,
           "opponent": "BUF",
           "value": 265.0
+        },
+        {
+          "season": 2026,
+          "week": 14,
+          "opponent": "MIN",
+          "value": 163.0
         }
       ],
       "actual": null
@@ -1024,7 +1030,7 @@
       "weight": 0.75,
       "opp_allowed": 210.0,
       "league_allowed": 231.6,
-      "def_factor": 0.906,
+      "def_factor": 0.907,
       "week": 14,
       "game_id": "2026_14_DEN_NYJ",
       "commence_time": "2026-12-13T13:00:00-05:00",
@@ -2236,11 +2242,11 @@
     }
   ],
   "summary": {
-    "graded": 376,
-    "mae": 68.89,
-    "bias": 11.89,
-    "baseline_n": 376,
-    "baseline_mae": 67.29,
-    "mae_on_baseline_rows": 68.89
+    "graded": 378,
+    "mae": 68.76,
+    "bias": 12.06,
+    "baseline_n": 378,
+    "baseline_mae": 67.13,
+    "mae_on_baseline_rows": 68.76
   }
 }
