@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "date": "2026-12-11",
-  "date_label": "Friday, December 11, 2026",
+  "date": "2026-12-12",
+  "date_label": "Saturday, December 12, 2026",
   "games": [
     {
       "event_id": "401862844",
@@ -93,10 +93,10 @@
         "away_win_prob": 0.23585046432872359
       },
       "line_note": [
-        "Spread: Tulsa Golden Hurricane -7 · Total 53.5",
+        "Spread: Tulsa Golden Hurricane -6.5 · Total 53.5",
         "FPI line: Tulsa Golden Hurricane -10.1"
       ],
-      "spread_home": -7.0,
+      "spread_home": -6.5,
       "fpi_margin": 10.076,
       "total": 53.5,
       "team_stats": {
@@ -148,12 +148,12 @@
         }
       },
       "ats": {
-        "side": "away",
-        "team": "Kennesaw State Owls",
-        "line": 7.0,
-        "cover": 0.5053,
-        "gap": 0.2,
-        "raw": 0.4,
+        "side": "home",
+        "team": "Tulsa Golden Hurricane",
+        "line": -6.5,
+        "cover": 0.5013,
+        "gap": 0.1,
+        "raw": 0.1,
         "check": false,
         "tier": "pass",
         "stretch": 0.83
@@ -249,10 +249,10 @@
         "away_win_prob": 0.2899849895077713
       },
       "line_note": [
-        "Spread: Fresno State Bulldogs -5.5 · Total 55.5",
+        "Spread: Fresno State Bulldogs -4 · Total 55.5",
         "FPI line: Fresno State Bulldogs -7.7"
       ],
-      "spread_home": -5.5,
+      "spread_home": -4.0,
       "fpi_margin": 7.748000000000001,
       "total": 55.5,
       "team_stats": {
@@ -306,8 +306,242 @@
       "ats": {
         "side": "away",
         "team": "South Alabama Jaguars",
-        "line": 5.5,
-        "cover": 0.5282,
+        "line": 4.0,
+        "cover": 0.5082,
+        "gap": 0.3,
+        "raw": 0.6,
+        "check": false,
+        "tier": "pass",
+        "stretch": 0.83
+      }
+    },
+    {
+      "event_id": "401874405",
+      "league": "ncaaf",
+      "commence_time": "2026-12-18T16:00Z",
+      "date": "2026-12-18",
+      "home": "Florida Atlantic Owls",
+      "away": "UConn Huskies",
+      "model": {
+        "home_win_prob": 0.5471076589632835,
+        "away_win_prob": 0.4528923410367165
+      },
+      "line_note": [
+        "Spread: UConn Huskies -3 · Total 65.5",
+        "FPI line: Florida Atlantic Owls -1.7"
+      ],
+      "spread_home": 3.0,
+      "fpi_margin": 1.657,
+      "total": 65.5,
+      "team_stats": {
+        "away": {
+          "id": "41",
+          "name": "UConn Huskies",
+          "color": "0c2340",
+          "rank": null,
+          "record": "7-5",
+          "games": 12,
+          "fpi": 83,
+          "power_rank": 83,
+          "rank_label": "FPI",
+          "stats": {
+            "ats": [
+              7,
+              5,
+              0
+            ],
+            "pts": 32.33,
+            "opp": 24.42,
+            "giv": 1.0,
+            "tak": 0.83,
+            "ypp": 6.8
+          }
+        },
+        "home": {
+          "id": "2226",
+          "name": "Florida Atlantic Owls",
+          "color": "003366",
+          "rank": null,
+          "record": "8-4",
+          "games": 12,
+          "fpi": 87,
+          "power_rank": 87,
+          "rank_label": "FPI",
+          "stats": {
+            "ats": [
+              8,
+              4,
+              0
+            ],
+            "pts": 38.33,
+            "opp": 31.92,
+            "giv": 1.0,
+            "tak": 1.42,
+            "ypp": 5.8
+          }
+        }
+      },
+      "ats": {
+        "side": "home",
+        "team": "Florida Atlantic Owls",
+        "line": 3.0,
+        "cover": 0.5632,
+        "gap": 2.3,
+        "raw": 4.6,
+        "check": false,
+        "tier": "lean",
+        "stretch": 0.83
+      }
+    },
+    {
+      "event_id": "401874406",
+      "league": "ncaaf",
+      "commence_time": "2026-12-18T19:30Z",
+      "date": "2026-12-18",
+      "home": "Alabama Crimson Tide",
+      "away": "Cincinnati Bearcats",
+      "model": {
+        "home_win_prob": 0.9353486219715296,
+        "away_win_prob": 0.06465137802847043
+      },
+      "line_note": [
+        "Spread: Alabama Crimson Tide -13.5 · Total 54.5",
+        "FPI line: Alabama Crimson Tide -21.2"
+      ],
+      "spread_home": -13.5,
+      "fpi_margin": 21.236,
+      "total": 54.5,
+      "team_stats": {
+        "away": {
+          "id": "2132",
+          "name": "Cincinnati Bearcats",
+          "color": "000000",
+          "rank": null,
+          "record": "6-6",
+          "games": 12,
+          "fpi": 60,
+          "power_rank": 60,
+          "rank_label": "FPI",
+          "stats": {
+            "ats": [
+              6,
+              6,
+              0
+            ],
+            "pts": 29.58,
+            "opp": 31.33,
+            "giv": 0.92,
+            "tak": 1.5,
+            "ypp": 6.5
+          }
+        },
+        "home": {
+          "id": "333",
+          "name": "Alabama Crimson Tide",
+          "color": "9e1b32",
+          "rank": 6,
+          "record": "9-3",
+          "games": 12,
+          "fpi": 6,
+          "power_rank": 6,
+          "rank_label": "FPI",
+          "stats": {
+            "ats": [
+              6,
+              6,
+              0
+            ],
+            "pts": 35.67,
+            "opp": 18.25,
+            "giv": 1.42,
+            "tak": 1.92,
+            "ypp": 6.3
+          }
+        }
+      },
+      "ats": {
+        "side": "home",
+        "team": "Alabama Crimson Tide",
+        "line": -13.5,
+        "cover": 0.5012,
+        "gap": 0.1,
+        "raw": 0.1,
+        "check": false,
+        "tier": "pass",
+        "stretch": 0.83
+      }
+    },
+    {
+      "event_id": "401874295",
+      "league": "ncaaf",
+      "commence_time": "2026-12-19T01:00Z",
+      "date": "2026-12-18",
+      "home": "BYU Cougars",
+      "away": "Indiana Hoosiers",
+      "model": {
+        "home_win_prob": 0.4474921458744037,
+        "away_win_prob": 0.5525078541255963
+      },
+      "line_note": [
+        "Spread: BYU Cougars -1.5 · Total 43.5",
+        "FPI line: Indiana Hoosiers -1.8"
+      ],
+      "spread_home": -1.5,
+      "fpi_margin": -1.847999999999999,
+      "total": 43.5,
+      "team_stats": {
+        "away": {
+          "id": "84",
+          "name": "Indiana Hoosiers",
+          "color": "970310",
+          "rank": 11,
+          "record": "11-2",
+          "games": 13,
+          "fpi": 8,
+          "power_rank": 8,
+          "rank_label": "FPI",
+          "stats": {
+            "ats": [
+              3,
+              10,
+              0
+            ],
+            "pts": 31.92,
+            "opp": 14.38,
+            "giv": 0.62,
+            "tak": 1.31,
+            "ypp": 6.8
+          }
+        },
+        "home": {
+          "id": "252",
+          "name": "BYU Cougars",
+          "color": "0047ba",
+          "rank": 10,
+          "record": "10-2",
+          "games": 12,
+          "fpi": 16,
+          "power_rank": 16,
+          "rank_label": "FPI",
+          "stats": {
+            "ats": [
+              8,
+              4,
+              0
+            ],
+            "pts": 31.67,
+            "opp": 18.67,
+            "giv": 1.25,
+            "tak": 1.25,
+            "ypp": 6.2
+          }
+        }
+      },
+      "ats": {
+        "side": "away",
+        "team": "Indiana Hoosiers",
+        "line": 1.5,
+        "cover": 0.5294,
         "gap": 1.1,
         "raw": 2.1,
         "check": false,
@@ -318,7 +552,7 @@
   ],
   "summary": {
     "graded": 212,
-    "pending": 4,
+    "pending": 7,
     "brier": 0.1911,
     "market_brier": null,
     "fpi_ats": [
@@ -3450,6 +3684,42 @@
       "mkt_home": null,
       "spread_home": -5.5,
       "fpi_margin": 7.748000000000001,
+      "ats_side": "away",
+      "ats_tier": "pass"
+    },
+    {
+      "event_id": "401874405",
+      "date": "2026-12-18",
+      "home": "Florida Atlantic Owls",
+      "away": "UConn Huskies",
+      "p_home": 0.5471076589632835,
+      "mkt_home": null,
+      "spread_home": 3.0,
+      "fpi_margin": 1.657,
+      "ats_side": "home",
+      "ats_tier": "lean"
+    },
+    {
+      "event_id": "401874406",
+      "date": "2026-12-18",
+      "home": "Alabama Crimson Tide",
+      "away": "Cincinnati Bearcats",
+      "p_home": 0.9353486219715296,
+      "mkt_home": null,
+      "spread_home": -13.5,
+      "fpi_margin": 21.236,
+      "ats_side": "home",
+      "ats_tier": "pass"
+    },
+    {
+      "event_id": "401874295",
+      "date": "2026-12-18",
+      "home": "BYU Cougars",
+      "away": "Indiana Hoosiers",
+      "p_home": 0.4474921458744037,
+      "mkt_home": null,
+      "spread_home": -1.5,
+      "fpi_margin": -1.847999999999999,
       "ats_side": "away",
       "ats_tier": "pass"
     }

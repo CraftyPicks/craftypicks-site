@@ -1,13 +1,476 @@
 {
-  "date": "2026-12-11",
-  "date_label": "Friday, December 11, 2026",
-  "rows": [],
+  "date": "2026-12-12",
+  "date_label": "Saturday, December 12, 2026",
+  "rows": [
+    {
+      "tab": "1h",
+      "event_id": "401921888",
+      "date": "2026-12-12",
+      "commence_time": "2026-12-12T19:00Z",
+      "home": {
+        "id": "356",
+        "name": "Illinois Fighting Illini",
+        "abbr": "ILL",
+        "short": "Illinois",
+        "school": "Illinois",
+        "color": "ff5f05",
+        "rank": 2,
+        "record": "9-1"
+      },
+      "away": {
+        "id": "213",
+        "name": "Penn State Nittany Lions",
+        "abbr": "PSU",
+        "short": "Penn State",
+        "school": "Penn State",
+        "color": "061440",
+        "rank": null,
+        "record": "7-3"
+      },
+      "side": "home",
+      "line": -15.5,
+      "est": true,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "y",
+          "v": [
+            47.3,
+            40.7
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "y",
+          "v": [
+            5,
+            1,
+            "home"
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "n",
+          "v": [
+            2,
+            5
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "y",
+          "v": [
+            3,
+            1
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "y",
+          "v": [
+            5,
+            5,
+            "home"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "y",
+          "v": [
+            2.6,
+            -2.6
+          ]
+        }
+      ],
+      "passed": 5,
+      "applicable": 6,
+      "postseason": false,
+      "under_note": false,
+      "total": 175.5
+    },
+    {
+      "tab": "system",
+      "event_id": "401920241",
+      "date": "2026-12-12",
+      "commence_time": "2026-12-12T18:00Z",
+      "home": {
+        "id": "160",
+        "name": "New Hampshire Wildcats",
+        "abbr": "UNH",
+        "short": "New Hampshire",
+        "school": "New Hampshire",
+        "color": "004990",
+        "rank": null,
+        "record": "6-6"
+      },
+      "away": {
+        "id": "159",
+        "name": "Dartmouth Big Green",
+        "abbr": "DART",
+        "short": "Dartmouth",
+        "school": "Dartmouth",
+        "color": "005730",
+        "rank": null,
+        "record": "5-5"
+      },
+      "side": "away",
+      "line": -1.5,
+      "est": false,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "y",
+          "v": [
+            39.7,
+            35.25
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "y",
+          "v": [
+            3,
+            2,
+            "away"
+          ]
+        },
+        {
+          "key": "bpi",
+          "mark": "na",
+          "v": [
+            266,
+            294,
+            -1.5
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "y",
+          "v": [
+            3,
+            3
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "n",
+          "v": [
+            0,
+            0
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "n",
+          "v": [
+            2,
+            5,
+            "away"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "y",
+          "v": [
+            1.1,
+            0.4
+          ]
+        }
+      ],
+      "passed": 4,
+      "applicable": 6,
+      "postseason": false,
+      "under_note": false,
+      "total": 140.5
+    },
+    {
+      "tab": "system",
+      "event_id": "401911050",
+      "date": "2026-12-12",
+      "commence_time": "2026-12-12T19:00Z",
+      "home": {
+        "id": "2711",
+        "name": "Western Michigan Broncos",
+        "abbr": "WMU",
+        "short": "W Michigan",
+        "school": "Western Michigan",
+        "color": "532e1f",
+        "rank": null,
+        "record": "7-3"
+      },
+      "away": {
+        "id": "2649",
+        "name": "Toledo Rockets",
+        "abbr": "TOL",
+        "short": "Toledo",
+        "school": "Toledo",
+        "color": "0b2240",
+        "rank": null,
+        "record": "5-5"
+      },
+      "side": "away",
+      "line": 2.5,
+      "est": false,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "n",
+          "v": [
+            35.9,
+            38.8
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "y",
+          "v": [
+            4,
+            2,
+            "away"
+          ]
+        },
+        {
+          "key": "bpi",
+          "mark": "na",
+          "v": [
+            157,
+            135,
+            2.5
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "y",
+          "v": [
+            5,
+            5
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "n",
+          "v": [
+            1,
+            0
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "y",
+          "v": [
+            3,
+            5,
+            "away"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "y",
+          "v": [
+            3.2,
+            -2.8
+          ]
+        }
+      ],
+      "passed": 4,
+      "applicable": 6,
+      "postseason": false,
+      "under_note": false,
+      "total": 149.5
+    },
+    {
+      "tab": "system",
+      "event_id": "401909746",
+      "date": "2026-12-12",
+      "commence_time": "2026-12-12T19:30Z",
+      "home": {
+        "id": "12",
+        "name": "Arizona Wildcats",
+        "abbr": "ARIZ",
+        "short": "Arizona",
+        "school": "Arizona",
+        "color": "cc0033",
+        "rank": 13,
+        "record": "8-2"
+      },
+      "away": {
+        "id": "2635",
+        "name": "Tennessee Tech Golden Eagles",
+        "abbr": "TNTC",
+        "short": "Tennessee Tech",
+        "school": "Tennessee Tech",
+        "color": "5A4099",
+        "rank": null,
+        "record": "10-2"
+      },
+      "side": "away",
+      "line": 24.5,
+      "est": false,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "y",
+          "v": [
+            43.83,
+            40.0
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "y",
+          "v": [
+            5,
+            0,
+            "away"
+          ]
+        },
+        {
+          "key": "bpi",
+          "mark": "n",
+          "v": [
+            129,
+            10,
+            24.5
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "na",
+          "v": [
+            0,
+            0
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "n",
+          "v": [
+            1,
+            3
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "y",
+          "v": [
+            3,
+            5,
+            "away"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "y",
+          "v": [
+            8.2,
+            0.5
+          ]
+        }
+      ],
+      "passed": 4,
+      "applicable": 6,
+      "postseason": false,
+      "under_note": false,
+      "total": 174.5
+    },
+    {
+      "tab": "1h",
+      "event_id": "401917568",
+      "date": "2026-12-12",
+      "commence_time": "2026-12-12T23:30Z",
+      "home": {
+        "id": "167",
+        "name": "New Mexico Lobos",
+        "abbr": "UNM",
+        "short": "New Mexico",
+        "school": "New Mexico",
+        "color": "ba0c2f",
+        "rank": null,
+        "record": "6-2"
+      },
+      "away": {
+        "id": "2608",
+        "name": "Saint Mary's Gaels",
+        "abbr": "SMC",
+        "short": "Saint Mary's",
+        "school": "Saint Mary's",
+        "color": "d80024",
+        "rank": null,
+        "record": "9-3"
+      },
+      "side": "home",
+      "line": -3.0,
+      "est": true,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "y",
+          "v": [
+            37.88,
+            33.83
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "y",
+          "v": [
+            4,
+            2,
+            "home"
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "na",
+          "v": [
+            0,
+            2
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "n",
+          "v": [
+            2,
+            1
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "y",
+          "v": [
+            5,
+            5,
+            "home"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "y",
+          "v": [
+            3.5,
+            1.1
+          ]
+        }
+      ],
+      "passed": 4,
+      "applicable": 5,
+      "postseason": false,
+      "under_note": false,
+      "total": 156.5
+    }
+  ],
   "summary": {
     "system": {
       "w": 6,
       "l": 4,
       "p": 0,
-      "pending": 0,
+      "pending": 3,
       "units": 1.45,
       "checks": {
         "reb": [
@@ -40,7 +503,7 @@
       "w": 34,
       "l": 42,
       "p": 1,
-      "pending": 0,
+      "pending": 2,
       "units": -11.09,
       "checks": {
         "reb": [
@@ -8174,6 +8637,468 @@
         69,
         84
       ]
+    },
+    {
+      "tab": "1h",
+      "event_id": "401921888",
+      "date": "2026-12-12",
+      "commence_time": "2026-12-12T19:00Z",
+      "home": {
+        "id": "356",
+        "name": "Illinois Fighting Illini",
+        "abbr": "ILL",
+        "short": "Illinois",
+        "school": "Illinois",
+        "color": "ff5f05",
+        "rank": 2,
+        "record": "9-1"
+      },
+      "away": {
+        "id": "213",
+        "name": "Penn State Nittany Lions",
+        "abbr": "PSU",
+        "short": "Penn State",
+        "school": "Penn State",
+        "color": "061440",
+        "rank": null,
+        "record": "7-3"
+      },
+      "side": "home",
+      "line": -15.5,
+      "est": true,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "y",
+          "v": [
+            47.3,
+            40.7
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "y",
+          "v": [
+            5,
+            1,
+            "home"
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "n",
+          "v": [
+            2,
+            5
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "y",
+          "v": [
+            3,
+            1
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "y",
+          "v": [
+            5,
+            5,
+            "home"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "y",
+          "v": [
+            2.6,
+            -2.6
+          ]
+        }
+      ],
+      "passed": 5,
+      "applicable": 6,
+      "postseason": false,
+      "under_note": false,
+      "total": 175.5
+    },
+    {
+      "tab": "system",
+      "event_id": "401920241",
+      "date": "2026-12-12",
+      "commence_time": "2026-12-12T18:00Z",
+      "home": {
+        "id": "160",
+        "name": "New Hampshire Wildcats",
+        "abbr": "UNH",
+        "short": "New Hampshire",
+        "school": "New Hampshire",
+        "color": "004990",
+        "rank": null,
+        "record": "6-6"
+      },
+      "away": {
+        "id": "159",
+        "name": "Dartmouth Big Green",
+        "abbr": "DART",
+        "short": "Dartmouth",
+        "school": "Dartmouth",
+        "color": "005730",
+        "rank": null,
+        "record": "5-5"
+      },
+      "side": "away",
+      "line": -1.5,
+      "est": false,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "y",
+          "v": [
+            39.7,
+            35.25
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "y",
+          "v": [
+            3,
+            2,
+            "away"
+          ]
+        },
+        {
+          "key": "bpi",
+          "mark": "na",
+          "v": [
+            266,
+            294,
+            -1.5
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "y",
+          "v": [
+            3,
+            3
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "n",
+          "v": [
+            0,
+            0
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "n",
+          "v": [
+            2,
+            5,
+            "away"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "y",
+          "v": [
+            1.1,
+            0.4
+          ]
+        }
+      ],
+      "passed": 4,
+      "applicable": 6,
+      "postseason": false,
+      "under_note": false,
+      "total": 140.5
+    },
+    {
+      "tab": "system",
+      "event_id": "401911050",
+      "date": "2026-12-12",
+      "commence_time": "2026-12-12T19:00Z",
+      "home": {
+        "id": "2711",
+        "name": "Western Michigan Broncos",
+        "abbr": "WMU",
+        "short": "W Michigan",
+        "school": "Western Michigan",
+        "color": "532e1f",
+        "rank": null,
+        "record": "7-3"
+      },
+      "away": {
+        "id": "2649",
+        "name": "Toledo Rockets",
+        "abbr": "TOL",
+        "short": "Toledo",
+        "school": "Toledo",
+        "color": "0b2240",
+        "rank": null,
+        "record": "5-5"
+      },
+      "side": "away",
+      "line": 2.5,
+      "est": false,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "n",
+          "v": [
+            35.9,
+            38.8
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "y",
+          "v": [
+            4,
+            2,
+            "away"
+          ]
+        },
+        {
+          "key": "bpi",
+          "mark": "na",
+          "v": [
+            157,
+            135,
+            2.5
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "y",
+          "v": [
+            5,
+            5
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "n",
+          "v": [
+            1,
+            0
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "y",
+          "v": [
+            3,
+            5,
+            "away"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "y",
+          "v": [
+            3.2,
+            -2.8
+          ]
+        }
+      ],
+      "passed": 4,
+      "applicable": 6,
+      "postseason": false,
+      "under_note": false,
+      "total": 149.5
+    },
+    {
+      "tab": "system",
+      "event_id": "401909746",
+      "date": "2026-12-12",
+      "commence_time": "2026-12-12T19:30Z",
+      "home": {
+        "id": "12",
+        "name": "Arizona Wildcats",
+        "abbr": "ARIZ",
+        "short": "Arizona",
+        "school": "Arizona",
+        "color": "cc0033",
+        "rank": 13,
+        "record": "8-2"
+      },
+      "away": {
+        "id": "2635",
+        "name": "Tennessee Tech Golden Eagles",
+        "abbr": "TNTC",
+        "short": "Tennessee Tech",
+        "school": "Tennessee Tech",
+        "color": "5A4099",
+        "rank": null,
+        "record": "10-2"
+      },
+      "side": "away",
+      "line": 24.5,
+      "est": false,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "y",
+          "v": [
+            43.83,
+            40.0
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "y",
+          "v": [
+            5,
+            0,
+            "away"
+          ]
+        },
+        {
+          "key": "bpi",
+          "mark": "n",
+          "v": [
+            129,
+            10,
+            24.5
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "na",
+          "v": [
+            0,
+            0
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "n",
+          "v": [
+            1,
+            3
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "y",
+          "v": [
+            3,
+            5,
+            "away"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "y",
+          "v": [
+            8.2,
+            0.5
+          ]
+        }
+      ],
+      "passed": 4,
+      "applicable": 6,
+      "postseason": false,
+      "under_note": false,
+      "total": 174.5
+    },
+    {
+      "tab": "1h",
+      "event_id": "401917568",
+      "date": "2026-12-12",
+      "commence_time": "2026-12-12T23:30Z",
+      "home": {
+        "id": "167",
+        "name": "New Mexico Lobos",
+        "abbr": "UNM",
+        "short": "New Mexico",
+        "school": "New Mexico",
+        "color": "ba0c2f",
+        "rank": null,
+        "record": "6-2"
+      },
+      "away": {
+        "id": "2608",
+        "name": "Saint Mary's Gaels",
+        "abbr": "SMC",
+        "short": "Saint Mary's",
+        "school": "Saint Mary's",
+        "color": "d80024",
+        "rank": null,
+        "record": "9-3"
+      },
+      "side": "home",
+      "line": -3.0,
+      "est": true,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "y",
+          "v": [
+            37.88,
+            33.83
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "y",
+          "v": [
+            4,
+            2,
+            "home"
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "na",
+          "v": [
+            0,
+            2
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "n",
+          "v": [
+            2,
+            1
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "y",
+          "v": [
+            5,
+            5,
+            "home"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "y",
+          "v": [
+            3.5,
+            1.1
+          ]
+        }
+      ],
+      "passed": 4,
+      "applicable": 5,
+      "postseason": false,
+      "under_note": false,
+      "total": 156.5
     }
   ]
 }
