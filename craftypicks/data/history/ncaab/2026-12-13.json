@@ -1,0 +1,3600 @@
+{
+"date": "2026-12-13",
+"games": [
+{
+"event_id": "71786088551ce7025bf20b4c6316254e",
+"league": "ncaab",
+"commence_time": "2026-12-13T17:00:00Z",
+"home": "Florida Gulf Coast Eagles",
+"away": "Alcorn St Braves",
+"model": {
+"home_win_prob": 0.9424,
+"away_win_prob": 0.0576,
+"market_home_prob": 0.9780148989213648,
+"disagreement": -3.6,
+"suspect": false,
+"source": "bpi",
+"proj": [
+82.1,
+64.7
+],
+"margin": 17.3,
+"edge": 3.5,
+"ev_home": -3.1,
+"ev_away": 8.3
+},
+"espn_id": "401922214",
+"ats": {
+"side": "home",
+"team": "Florida Gulf Coast Eagles",
+"line": -20.5,
+"cover": 0.517,
+"gap": 0.6,
+"raw": 1.2,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "526",
+"color": "00885a",
+"abbr": "FGCU",
+"school": "Florida Gulf Coast",
+"short_": "FGCU"
+},
+"away": {
+"id": "2016",
+"color": "4b0058",
+"abbr": "ALCN",
+"school": "Alcorn State",
+"short_": "Alcorn St"
+}
+},
+"team_stats": {
+"away": {
+"id": "2016",
+"name": "Alcorn State Braves",
+"color": "4b0058",
+"rank": null,
+"record": "0-10",
+"bpi": 363,
+"games": 10,
+"stats": {
+"ats": [
+2,
+8,
+0
+],
+"h1": [
+28.0,
+47.7
+],
+"pts": 60.3,
+"opp": 95.2,
+"fg": 33.7,
+"reb": 32.4,
+"ast": 9.9,
+"blk": 2.6,
+"tpm": 5.5,
+"tpm_rank": 356,
+"stl": 7.5
+}
+},
+"home": {
+"id": "526",
+"name": "Florida Gulf Coast Eagles",
+"color": "00885a",
+"rank": null,
+"record": "4-7",
+"bpi": 200,
+"games": 11,
+"stats": {
+"ats": [
+6,
+3,
+0
+],
+"h1": [
+37.0,
+37.55
+],
+"pts": 79.73,
+"opp": 75.09,
+"fg": 46.3,
+"reb": 35.27,
+"ast": 14.27,
+"blk": 3.36,
+"tpm": 10.64,
+"tpm_rank": 21,
+"stl": 5.82
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+200,
+363
+],
+"system": {
+"side": "away",
+"reasons": [
+"bigdog"
+],
+"under": true,
+"fav_tt": null
+},
+"markets": {
+"spreads": {
+"point": -20.5,
+"side_a": "home"
+},
+"totals": {
+"point": 152.5
+}
+}
+},
+{
+"event_id": "ddc3ef044186595d77a5f09f7080fc9e",
+"league": "ncaab",
+"commence_time": "2026-12-13T17:00:00Z",
+"home": "Virginia Cavaliers",
+"away": "Western Carolina Catamounts",
+"model": {
+"home_win_prob": 0.9679,
+"away_win_prob": 0.0321,
+"market_home_prob": null,
+"disagreement": null,
+"suspect": false,
+"source": "bpi",
+"proj": [
+85.4,
+65.1
+],
+"margin": 20.4,
+"edge": 3.5,
+"ev_home": null,
+"ev_away": null
+},
+"espn_id": "401920432",
+"ats": {
+"side": "away",
+"team": "Western Carolina Catamounts",
+"line": 27.5,
+"cover": 0.6711,
+"gap": 6.7,
+"raw": 13.4,
+"check": true,
+"tier": "check",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "258",
+"color": "232d4b",
+"abbr": "UVA",
+"school": "Virginia",
+"short_": "Virginia"
+},
+"away": {
+"id": "2717",
+"color": "492F91",
+"abbr": "WCU",
+"school": "Western Carolina",
+"short_": "W Carolina"
+}
+},
+"team_stats": {
+"away": {
+"id": "2717",
+"name": "Western Carolina Catamounts",
+"color": "492F91",
+"rank": null,
+"record": "6-5",
+"bpi": 154,
+"games": 11,
+"stats": {
+"ats": [
+4,
+3,
+0
+],
+"h1": [
+42.55,
+33.36
+],
+"pts": 85.09,
+"opp": 67.73,
+"fg": 44.5,
+"reb": 40.09,
+"ast": 16.36,
+"blk": 2.82,
+"tpm": 11.91,
+"tpm_rank": 5,
+"stl": 8.09
+}
+},
+"home": {
+"id": "258",
+"name": "Virginia Cavaliers",
+"color": "232d4b",
+"rank": 11,
+"record": "10-1",
+"bpi": 21,
+"games": 11,
+"stats": {
+"ats": [
+4,
+7,
+0
+],
+"h1": [
+41.82,
+28.82
+],
+"pts": 84.82,
+"opp": 65.18,
+"fg": 47.4,
+"reb": 43.09,
+"ast": 18.91,
+"blk": 6.55,
+"tpm": 10.55,
+"tpm_rank": 29,
+"stl": 9.64
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+21,
+154
+],
+"markets": {
+"spreads": {
+"point": -27.5,
+"side_a": "home"
+},
+"totals": {
+"point": 148.5
+}
+}
+},
+{
+"event_id": "c1da7ec6e6b7ab9d1cbd3102c0aff280",
+"league": "ncaab",
+"commence_time": "2026-12-13T18:00:00Z",
+"home": "Appalachian St Mountaineers",
+"away": "East Carolina Pirates",
+"model": {
+"home_win_prob": 0.7817,
+"away_win_prob": 0.2183,
+"market_home_prob": 0.6791166939861583,
+"disagreement": 10.3,
+"suspect": false,
+"source": "bpi",
+"proj": [
+75.3,
+66.7
+],
+"margin": 8.6,
+"edge": 3.5,
+"ev_home": 14.5,
+"ev_away": -33.4
+},
+"espn_id": "401918983",
+"ats": {
+"side": "home",
+"team": "Appalachian St Mountaineers",
+"line": -5.5,
+"cover": 0.5421,
+"gap": 1.2,
+"raw": 2.5,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2026",
+"color": "000000",
+"abbr": "APP",
+"school": "App State",
+"short_": "App State"
+},
+"away": {
+"id": "151",
+"color": "582c83",
+"abbr": "ECU",
+"school": "East Carolina",
+"short_": "East Carolina"
+}
+},
+"team_stats": {
+"away": {
+"id": "151",
+"name": "East Carolina Pirates",
+"color": "582c83",
+"rank": null,
+"record": "5-6",
+"bpi": 214,
+"games": 11,
+"stats": {
+"ats": [
+3,
+7,
+0
+],
+"h1": [
+36.45,
+34.09
+],
+"pts": 75.91,
+"opp": 71.18,
+"fg": 43.8,
+"reb": 34.09,
+"ast": 15.27,
+"blk": 2.91,
+"tpm": 9.36,
+"tpm_rank": 86,
+"stl": 7.55
+}
+},
+"home": {
+"id": "2026",
+"name": "App State Mountaineers",
+"color": "000000",
+"rank": null,
+"record": "7-4",
+"bpi": 135,
+"games": 11,
+"stats": {
+"ats": [
+6,
+3,
+0
+],
+"h1": [
+37.0,
+27.73
+],
+"pts": 73.64,
+"opp": 63.91,
+"fg": 44.7,
+"reb": 38.18,
+"ast": 13.18,
+"blk": 3.73,
+"tpm": 9.45,
+"tpm_rank": 75,
+"stl": 6.36
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+135,
+214
+],
+"markets": {
+"spreads": {
+"point": -5.5,
+"side_a": "home"
+},
+"totals": {
+"point": 138.5
+}
+}
+},
+{
+"event_id": "cd17ac08509c22ab63529732cd716677",
+"league": "ncaab",
+"commence_time": "2026-12-13T18:00:00Z",
+"home": "Virginia Tech Hokies",
+"away": "Radford Highlanders",
+"model": {
+"home_win_prob": 0.9071,
+"away_win_prob": 0.0929,
+"market_home_prob": 0.9778709553809743,
+"disagreement": -7.1,
+"suspect": false,
+"source": "bpi",
+"proj": [
+82.8,
+68.2
+],
+"margin": 14.6,
+"edge": 3.5,
+"ev_home": -6.7,
+"ev_away": 74.7
+},
+"espn_id": "401920386",
+"ats": {
+"side": "away",
+"team": "Radford Highlanders",
+"line": 19.5,
+"cover": 0.6213,
+"gap": 4.3,
+"raw": 8.6,
+"check": false,
+"tier": "best",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "259",
+"color": "6a2c3e",
+"abbr": "VT",
+"school": "Virginia Tech",
+"short_": "Virginia Tech"
+},
+"away": {
+"id": "2515",
+"color": "BC1515",
+"abbr": "RAD",
+"school": "Radford",
+"short_": "Radford"
+}
+},
+"team_stats": {
+"away": {
+"id": "2515",
+"name": "Radford Highlanders",
+"color": "BC1515",
+"rank": null,
+"record": "5-6",
+"bpi": 165,
+"games": 11,
+"stats": {
+"ats": [
+7,
+2,
+0
+],
+"h1": [
+41.45,
+35.18
+],
+"pts": 78.45,
+"opp": 69.73,
+"fg": 47.5,
+"reb": 37.0,
+"ast": 14.73,
+"blk": 3.45,
+"tpm": 8.64,
+"tpm_rank": 144,
+"stl": 7.27
+}
+},
+"home": {
+"id": "259",
+"name": "Virginia Tech Hokies",
+"color": "6a2c3e",
+"rank": null,
+"record": "8-3",
+"bpi": 59,
+"games": 11,
+"stats": {
+"ats": [
+6,
+5,
+0
+],
+"h1": [
+40.36,
+30.27
+],
+"pts": 80.82,
+"opp": 69.36,
+"fg": 45.7,
+"reb": 34.91,
+"ast": 15.55,
+"blk": 2.91,
+"tpm": 9.45,
+"tpm_rank": 78,
+"stl": 7.73
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+59,
+165
+],
+"system": {
+"side": null,
+"reasons": [],
+"under": true,
+"fav_tt": null
+},
+"markets": {
+"spreads": {
+"point": -19.5,
+"side_a": "home"
+},
+"totals": {
+"point": 144.5
+}
+}
+},
+{
+"event_id": "8d6d7dd08decb2aa6a9c523ff507c94a",
+"league": "ncaab",
+"commence_time": "2026-12-13T18:00:00Z",
+"home": "West Florida Argonauts",
+"away": "Navy Midshipmen",
+"model": {
+"home_win_prob": 0.66,
+"away_win_prob": 0.34,
+"market_home_prob": 0.6660792745009346,
+"disagreement": -0.6,
+"suspect": false,
+"source": "bpi",
+"proj": [
+73.7,
+69.1
+],
+"margin": 4.5,
+"edge": 3.5,
+"ev_home": -1.0,
+"ev_away": -4.8
+},
+"espn_id": "401921246",
+"ats": {
+"side": "home",
+"team": "West Florida Argonauts",
+"line": -4.5,
+"cover": 0.5528,
+"gap": 1.6,
+"raw": 3.1,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2697",
+"color": "087dc2",
+"abbr": "UWF",
+"school": "West Florida",
+"short_": "West Florida"
+},
+"away": {
+"id": "2426",
+"color": "00225b",
+"abbr": "NAVY",
+"school": "Navy",
+"short_": "Navy"
+}
+},
+"team_stats": {
+"away": {
+"id": "2426",
+"name": "Navy Midshipmen",
+"color": "00225b",
+"rank": null,
+"record": "6-6",
+"bpi": 313,
+"games": 12,
+"stats": {
+"ats": [
+3,
+7,
+0
+],
+"h1": [
+30.08,
+31.75
+],
+"pts": 66.92,
+"opp": 67.83,
+"fg": 39.3,
+"reb": 36.5,
+"ast": 11.42,
+"blk": 3.42,
+"tpm": 7.33,
+"tpm_rank": 252,
+"stl": 7.5
+}
+},
+"home": {
+"id": "2697",
+"name": "West Florida Argonauts",
+"color": "087dc2",
+"rank": null,
+"record": "4-7",
+"bpi": 301,
+"games": 11,
+"stats": {
+"ats": [
+5,
+3,
+0
+],
+"h1": [
+39.91,
+35.27
+],
+"pts": 83.0,
+"opp": 70.82,
+"fg": 43.9,
+"reb": 34.45,
+"ast": 15.0,
+"blk": 2.18,
+"tpm": 10.64,
+"tpm_rank": 20,
+"stl": 11.27
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+301,
+313
+],
+"markets": {
+"spreads": {
+"point": -4.5,
+"side_a": "home"
+},
+"totals": {
+"point": 134.5
+}
+}
+},
+{
+"event_id": "da7ae31152cbc6d9a88325ad0448a070",
+"league": "ncaab",
+"commence_time": "2026-12-13T19:00:00Z",
+"home": "Georgia Bulldogs",
+"away": "Alabama A&M Bulldogs",
+"model": {
+"home_win_prob": 0.9803,
+"away_win_prob": 0.0197,
+"market_home_prob": null,
+"disagreement": null,
+"suspect": false,
+"source": "bpi",
+"proj": [
+85.8,
+63.1
+],
+"margin": 22.7,
+"edge": 3.5,
+"ev_home": null,
+"ev_away": null
+},
+"espn_id": "401906787",
+"ats": {
+"side": "away",
+"team": "Alabama A&M Bulldogs",
+"line": 29.5,
+"cover": 0.6609,
+"gap": 6.4,
+"raw": 12.8,
+"check": true,
+"tier": "check",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "61",
+"color": "ba0c2f",
+"abbr": "UGA",
+"school": "Georgia",
+"short_": "Georgia"
+},
+"away": {
+"id": "2010",
+"color": "790000",
+"abbr": "AAMU",
+"school": "Alabama A&M",
+"short_": "Alabama A&M"
+}
+},
+"team_stats": {
+"away": {
+"id": "2010",
+"name": "Alabama A&M Bulldogs",
+"color": "790000",
+"rank": null,
+"record": "5-4",
+"bpi": 303,
+"games": 9,
+"stats": {
+"ats": [
+3,
+4,
+0
+],
+"h1": [
+37.33,
+31.11
+],
+"pts": 77.67,
+"opp": 72.67,
+"fg": 46.9,
+"reb": 37.0,
+"ast": 14.11,
+"blk": 3.56,
+"tpm": 7.44,
+"tpm_rank": 240,
+"stl": 7.56
+}
+},
+"home": {
+"id": "61",
+"name": "Georgia Bulldogs",
+"color": "ba0c2f",
+"rank": null,
+"record": "7-3",
+"bpi": 50,
+"games": 10,
+"stats": {
+"ats": [
+4,
+6,
+0
+],
+"h1": [
+39.0,
+35.5
+],
+"pts": 81.0,
+"opp": 73.1,
+"fg": 43.2,
+"reb": 39.5,
+"ast": 13.1,
+"blk": 3.6,
+"tpm": 9.4,
+"tpm_rank": 82,
+"stl": 8.1
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+50,
+303
+],
+"system": {
+"side": "away",
+"reasons": [
+"bigdog"
+],
+"under": false,
+"fav_tt": null
+},
+"markets": {
+"spreads": {
+"point": -29.5,
+"side_a": "home"
+},
+"totals": {
+"point": 151.5
+}
+}
+},
+{
+"event_id": "c9ecf427e55fea31c4aebf4fbe6d9c81",
+"league": "ncaab",
+"commence_time": "2026-12-13T19:00:00Z",
+"home": "Maryland Eastern Shore Hawks",
+"away": "American University Eagles",
+"model": {
+"home_win_prob": 0.168,
+"away_win_prob": 0.832,
+"market_home_prob": 0.08359533069227844,
+"disagreement": 8.4,
+"suspect": false,
+"source": "bpi",
+"proj": [
+66.1,
+76.7
+],
+"margin": -10.6,
+"edge": 3.5,
+"ev_home": 44.5,
+"ev_away": -9.9
+},
+"espn_id": "401912218",
+"ats": {
+"side": "home",
+"team": "Maryland Eastern Shore Hawks",
+"line": 13.5,
+"cover": 0.5851,
+"gap": 2.8,
+"raw": 5.6,
+"check": false,
+"tier": "lean",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2379",
+"color": "5c2301",
+"abbr": "UMES",
+"school": "Maryland Eastern Shore",
+"short_": "MD Eastern"
+},
+"away": {
+"id": "44",
+"color": "c41130",
+"abbr": "AMER",
+"school": "American University",
+"short_": "American"
+}
+},
+"team_stats": {
+"away": {
+"id": "44",
+"name": "American University Eagles",
+"color": "c41130",
+"rank": null,
+"record": "6-6",
+"bpi": 194,
+"games": 12,
+"stats": {
+"ats": [
+6,
+5,
+0
+],
+"h1": [
+33.58,
+34.75
+],
+"pts": 69.83,
+"opp": 72.0,
+"fg": 43.5,
+"reb": 31.83,
+"ast": 10.17,
+"blk": 2.83,
+"tpm": 8.08,
+"tpm_rank": 189,
+"stl": 6.5
+}
+},
+"home": {
+"id": "2379",
+"name": "Maryland Eastern Shore Hawks",
+"color": "5c2301",
+"rank": null,
+"record": "2-11",
+"bpi": 362,
+"games": 13,
+"stats": {
+"ats": [
+6,
+5,
+0
+],
+"h1": [
+27.31,
+35.08
+],
+"pts": 57.85,
+"opp": 74.08,
+"fg": 38.6,
+"reb": 31.77,
+"ast": 10.85,
+"blk": 2.69,
+"tpm": 5.69,
+"tpm_rank": 348,
+"stl": 6.38
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+362,
+194
+],
+"system": {
+"side": null,
+"reasons": [],
+"under": true,
+"fav_tt": null
+},
+"markets": {
+"spreads": {
+"point": 13.5,
+"side_a": "home"
+},
+"totals": {
+"point": 130.5
+}
+}
+},
+{
+"event_id": "1e8c008a6115d10dbfca82e3a4733e62",
+"league": "ncaab",
+"commence_time": "2026-12-13T19:00:00Z",
+"home": "Robert Morris Colonials",
+"away": "Monmouth Hawks",
+"model": {
+"home_win_prob": 0.5257,
+"away_win_prob": 0.4743,
+"market_home_prob": 0.4882031679346072,
+"disagreement": 3.7,
+"suspect": false,
+"source": "bpi",
+"proj": [
+68.9,
+68.1
+],
+"margin": 0.7,
+"edge": 3.5,
+"ev_home": 3.1,
+"ev_away": -11.3
+},
+"espn_id": "401926832",
+"ats": {
+"side": "home",
+"team": "Robert Morris Colonials",
+"line": 1.5,
+"cover": 0.5777,
+"gap": 2.2,
+"raw": 4.4,
+"check": false,
+"tier": "lean",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2523",
+"color": "00214D",
+"abbr": "RMU",
+"school": "Robert Morris",
+"short_": "Robert Morris"
+},
+"away": {
+"id": "2405",
+"color": "051844",
+"abbr": "MONM",
+"school": "Monmouth",
+"short_": "Monmouth"
+}
+},
+"team_stats": {
+"away": {
+"id": "2405",
+"name": "Monmouth Hawks",
+"color": "051844",
+"rank": null,
+"record": "1-9",
+"bpi": 217,
+"games": 10,
+"stats": {
+"ats": [
+4,
+6,
+0
+],
+"h1": [
+27.7,
+37.0
+],
+"pts": 64.8,
+"opp": 77.4,
+"fg": 38.9,
+"reb": 34.9,
+"ast": 10.3,
+"blk": 3.1,
+"tpm": 5.0,
+"tpm_rank": 361,
+"stl": 6.2
+}
+},
+"home": {
+"id": "2523",
+"name": "Robert Morris Colonials",
+"color": "00214D",
+"rank": null,
+"record": "2-9",
+"bpi": 277,
+"games": 11,
+"stats": {
+"ats": [
+2,
+8,
+0
+],
+"h1": [
+29.36,
+33.18
+],
+"pts": 63.91,
+"opp": 73.73,
+"fg": 41.0,
+"reb": 34.27,
+"ast": 14.45,
+"blk": 3.64,
+"tpm": 6.91,
+"tpm_rank": 284,
+"stl": 6.64
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+277,
+217
+],
+"markets": {
+"spreads": {
+"point": 1.5,
+"side_a": "home"
+},
+"totals": {
+"point": 136.5
+}
+}
+},
+{
+"event_id": "260ba126937dd0eb9a71fc2292b4abd8",
+"league": "ncaab",
+"commence_time": "2026-12-13T19:00:00Z",
+"home": "Texas Tech Red Raiders",
+"away": "USC Trojans",
+"model": {
+"home_win_prob": 0.6321,
+"away_win_prob": 0.3679,
+"market_home_prob": 0.6934206592175113,
+"disagreement": -6.1,
+"suspect": false,
+"source": "bpi",
+"proj": [
+71.9,
+68.1
+],
+"margin": 3.7,
+"edge": 0.0,
+"ev_home": -10.5,
+"ev_away": 12.2
+},
+"espn_id": "401921136",
+"ats": {
+"side": "away",
+"team": "USC Trojans",
+"line": 6.0,
+"cover": 0.5535,
+"gap": 1.6,
+"raw": 3.2,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2641",
+"color": "da291c",
+"abbr": "TTU",
+"school": "Texas Tech",
+"short_": "Texas Tech"
+},
+"away": {
+"id": "30",
+"color": "9d2235",
+"abbr": "USC",
+"school": "USC",
+"short_": "USC"
+}
+},
+"team_stats": {
+"away": {
+"id": "30",
+"name": "USC Trojans",
+"color": "9d2235",
+"rank": 22,
+"record": "10-1",
+"bpi": 29,
+"games": 11,
+"stats": {
+"ats": [
+6,
+5,
+0
+],
+"h1": [
+41.36,
+30.09
+],
+"pts": 84.91,
+"opp": 65.45,
+"fg": 47.2,
+"reb": 39.09,
+"ast": 16.82,
+"blk": 7.27,
+"tpm": 8.0,
+"tpm_rank": 199,
+"stl": 7.82
+}
+},
+"home": {
+"id": "2641",
+"name": "Texas Tech Red Raiders",
+"color": "da291c",
+"rank": 8,
+"record": "8-1",
+"bpi": 12,
+"games": 9,
+"stats": {
+"ats": [
+4,
+5,
+0
+],
+"h1": [
+37.44,
+22.67
+],
+"pts": 77.0,
+"opp": 55.56,
+"fg": 43.7,
+"reb": 38.44,
+"ast": 13.22,
+"blk": 2.67,
+"tpm": 9.22,
+"tpm_rank": 93,
+"stl": 10.56
+}
+}
+},
+"sys_neutral": true,
+"sys_ranks": [
+12,
+29
+],
+"markets": {
+"spreads": {
+"point": -6.0,
+"side_a": "home"
+},
+"totals": {
+"point": 144.5
+}
+}
+},
+{
+"event_id": "86d214305dd2ba949fea2c91f52e8455",
+"league": "ncaab",
+"commence_time": "2026-12-13T20:00:00Z",
+"home": "Grambling St Tigers",
+"away": "New Orleans Privateers",
+"model": null,
+"markets": {
+"spreads": {
+"point": -4.5,
+"side_a": "home"
+},
+"totals": {
+"point": 147.5
+}
+}
+},
+{
+"event_id": "09437bdc010c1a9fc30b43c4529ecfa3",
+"league": "ncaab",
+"commence_time": "2026-12-13T20:00:00Z",
+"home": "Utah Utes",
+"away": "Abilene Christian Wildcats",
+"model": {
+"home_win_prob": 0.8532,
+"away_win_prob": 0.1468,
+"market_home_prob": 0.8791348323351214,
+"disagreement": -2.6,
+"suspect": false,
+"source": "bpi",
+"proj": [
+79.6,
+68.0
+],
+"margin": 11.6,
+"edge": 3.5,
+"ev_home": -2.8,
+"ev_away": 1.0
+},
+"espn_id": "401917972",
+"ats": {
+"side": "away",
+"team": "Abilene Christian Wildcats",
+"line": 12.0,
+"cover": 0.579,
+"gap": 2.5,
+"raw": 5.1,
+"check": false,
+"tier": "lean",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "254",
+"color": "be0000",
+"abbr": "UTAH",
+"school": "Utah",
+"short_": "Utah"
+},
+"away": {
+"id": "2000",
+"color": "592d82",
+"abbr": "ACU",
+"school": "Abilene Christian",
+"short_": "Abilene Chrstn"
+}
+},
+"team_stats": {
+"away": {
+"id": "2000",
+"name": "Abilene Christian Wildcats",
+"color": "592d82",
+"rank": null,
+"record": "7-4",
+"bpi": 275,
+"games": 11,
+"stats": {
+"ats": [
+4,
+3,
+0
+],
+"h1": [
+38.55,
+32.73
+],
+"pts": 80.73,
+"opp": 71.64,
+"fg": 46.4,
+"reb": 35.18,
+"ast": 14.0,
+"blk": 4.09,
+"tpm": 9.09,
+"tpm_rank": 106,
+"stl": 8.18
+}
+},
+"home": {
+"id": "254",
+"name": "Utah Utes",
+"color": "be0000",
+"rank": null,
+"record": "4-5",
+"bpi": 126,
+"games": 9,
+"stats": {
+"ats": [
+3,
+6,
+0
+],
+"h1": [
+29.11,
+33.33
+],
+"pts": 68.89,
+"opp": 68.89,
+"fg": 44.8,
+"reb": 34.56,
+"ast": 14.33,
+"blk": 2.89,
+"tpm": 7.67,
+"tpm_rank": 224,
+"stl": 6.89
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+126,
+275
+],
+"system": {
+"side": "away",
+"reasons": [
+"bigdog"
+],
+"under": true,
+"fav_tt": null
+},
+"markets": {
+"spreads": {
+"point": -12.0,
+"side_a": "home"
+},
+"totals": {
+"point": 140.5
+}
+}
+},
+{
+"event_id": "ca17eab887577e9a72fef49efa359014",
+"league": "ncaab",
+"commence_time": "2026-12-13T20:00:00Z",
+"home": "West Virginia Mountaineers",
+"away": "Coppin St Eagles",
+"model": {
+"home_win_prob": 0.99,
+"away_win_prob": 0.01,
+"market_home_prob": null,
+"disagreement": null,
+"suspect": false,
+"source": "bpi",
+"proj": [
+85.3,
+53.9
+],
+"margin": 31.3,
+"edge": 3.5,
+"ev_home": null,
+"ev_away": null
+},
+"espn_id": "401921769",
+"ats": {
+"side": "away",
+"team": "Coppin St Eagles",
+"line": 40.5,
+"cover": 0.6698,
+"gap": 7.5,
+"raw": 15.0,
+"check": true,
+"tier": "check",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "277",
+"color": "eaaa00",
+"abbr": "WVU",
+"school": "West Virginia",
+"short_": "West Virginia"
+},
+"away": {
+"id": "2154",
+"color": "2e3192",
+"abbr": "COPP",
+"school": "Coppin State",
+"short_": "Coppin St"
+}
+},
+"team_stats": {
+"away": {
+"id": "2154",
+"name": "Coppin State Eagles",
+"color": "2e3192",
+"rank": null,
+"record": "3-9",
+"bpi": 341,
+"games": 12,
+"stats": {
+"ats": [
+7,
+3,
+0
+],
+"h1": [
+32.75,
+35.08
+],
+"pts": 66.33,
+"opp": 70.75,
+"fg": 43.6,
+"reb": 32.33,
+"ast": 10.75,
+"blk": 3.75,
+"tpm": 5.0,
+"tpm_rank": 362,
+"stl": 6.75
+}
+},
+"home": {
+"id": "277",
+"name": "West Virginia Mountaineers",
+"color": "eaaa00",
+"rank": null,
+"record": "8-2",
+"bpi": 20,
+"games": 10,
+"stats": {
+"ats": [
+7,
+3,
+0
+],
+"h1": [
+39.0,
+29.9
+],
+"pts": 80.3,
+"opp": 62.4,
+"fg": 46.5,
+"reb": 36.1,
+"ast": 13.6,
+"blk": 2.7,
+"tpm": 8.8,
+"tpm_rank": 130,
+"stl": 9.0
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+20,
+341
+],
+"markets": {
+"spreads": {
+"point": -40.5,
+"side_a": "home"
+},
+"totals": {
+"point": 135.5
+}
+}
+},
+{
+"event_id": "7c444ddb55ce2a52c0e99c09da3fc6e5",
+"league": "ncaab",
+"commence_time": "2026-12-13T20:30:00Z",
+"home": "Houston Cougars",
+"away": "LSU Tigers",
+"model": {
+"home_win_prob": 0.8691,
+"away_win_prob": 0.1309,
+"market_home_prob": 0.8723671457088287,
+"disagreement": -0.3,
+"suspect": false,
+"source": "bpi",
+"proj": [
+80.1,
+67.7
+],
+"margin": 12.3,
+"edge": 0.0,
+"ev_home": -0.7,
+"ev_away": -14.8
+},
+"espn_id": "401921705",
+"ats": {
+"side": "away",
+"team": "LSU Tigers",
+"line": 11.5,
+"cover": 0.5531,
+"gap": 1.7,
+"raw": 3.4,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "248",
+"color": "c8102e",
+"abbr": "HOU",
+"school": "Houston",
+"short_": "Houston"
+},
+"away": {
+"id": "99",
+"color": "461d76",
+"abbr": "LSU",
+"school": "LSU",
+"short_": "LSU"
+}
+},
+"team_stats": {
+"away": {
+"id": "99",
+"name": "LSU Tigers",
+"color": "461d76",
+"rank": 14,
+"record": "10-0",
+"bpi": 51,
+"games": 10,
+"stats": {
+"ats": [
+7,
+3,
+0
+],
+"h1": [
+43.1,
+31.3
+],
+"pts": 90.7,
+"opp": 70.1,
+"fg": 51.0,
+"reb": 38.0,
+"ast": 18.3,
+"blk": 6.3,
+"tpm": 8.3,
+"tpm_rank": 171,
+"stl": 8.5
+}
+},
+"home": {
+"id": "248",
+"name": "Houston Cougars",
+"color": "c8102e",
+"rank": 1,
+"record": "11-0",
+"bpi": 2,
+"games": 11,
+"stats": {
+"ats": [
+6,
+5,
+0
+],
+"h1": [
+40.91,
+28.09
+],
+"pts": 85.55,
+"opp": 61.27,
+"fg": 50.7,
+"reb": 39.27,
+"ast": 17.73,
+"blk": 4.45,
+"tpm": 6.55,
+"tpm_rank": 306,
+"stl": 9.45
+}
+}
+},
+"sys_neutral": true,
+"sys_ranks": [
+2,
+51
+],
+"markets": {
+"spreads": {
+"point": -11.5,
+"side_a": "home"
+},
+"totals": {
+"point": 145.0
+}
+}
+},
+{
+"event_id": "79c8ce953235b2ba32ba0901d2cf0c05",
+"league": "ncaab",
+"commence_time": "2026-12-13T21:00:00Z",
+"home": "Auburn Tigers",
+"away": "Alabama St Hornets",
+"model": {
+"home_win_prob": 0.99,
+"away_win_prob": 0.01,
+"market_home_prob": null,
+"disagreement": null,
+"suspect": false,
+"source": "bpi",
+"proj": [
+92.9,
+56.1
+],
+"margin": 36.7,
+"edge": 3.5,
+"ev_home": null,
+"ev_away": null
+},
+"espn_id": "401920801",
+"ats": {
+"side": "away",
+"team": "Alabama St Hornets",
+"line": 37.5,
+"cover": 0.5657,
+"gap": 2.8,
+"raw": 5.5,
+"check": false,
+"tier": "lean",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2",
+"color": "002b5c",
+"abbr": "AUB",
+"school": "Auburn",
+"short_": "Auburn"
+},
+"away": {
+"id": "2011",
+"color": "e9a900",
+"abbr": "ALST",
+"school": "Alabama State",
+"short_": "Alabama St"
+}
+},
+"team_stats": {
+"away": {
+"id": "2011",
+"name": "Alabama State Hornets",
+"color": "e9a900",
+"rank": null,
+"record": "3-7",
+"bpi": 361,
+"games": 10,
+"stats": {
+"ats": [
+3,
+4,
+0
+],
+"h1": [
+29.5,
+36.7
+],
+"pts": 64.2,
+"opp": 79.4,
+"fg": 39.7,
+"reb": 31.0,
+"ast": 12.1,
+"blk": 2.3,
+"tpm": 6.7,
+"tpm_rank": 294,
+"stl": 7.9
+}
+},
+"home": {
+"id": "2",
+"name": "Auburn Tigers",
+"color": "002b5c",
+"rank": null,
+"record": "6-3",
+"bpi": 19,
+"games": 9,
+"stats": {
+"ats": [
+5,
+4,
+0
+],
+"h1": [
+39.44,
+34.11
+],
+"pts": 81.89,
+"opp": 66.0,
+"fg": 49.4,
+"reb": 39.11,
+"ast": 16.11,
+"blk": 7.78,
+"tpm": 8.89,
+"tpm_rank": 126,
+"stl": 8.56
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+19,
+361
+],
+"markets": {
+"spreads": {
+"point": -37.5,
+"side_a": "home"
+},
+"totals": {
+"point": 144.5
+}
+}
+},
+{
+"event_id": "d6afa96f745b0b81c02f6f0f3e84c546",
+"league": "ncaab",
+"commence_time": "2026-12-13T21:00:00Z",
+"home": "Eastern Kentucky Colonels",
+"away": "Lipscomb Bisons",
+"model": {
+"home_win_prob": 0.5431,
+"away_win_prob": 0.4569,
+"market_home_prob": 0.4970863126307895,
+"disagreement": 4.6,
+"suspect": false,
+"source": "bpi",
+"proj": [
+73.7,
+72.6
+],
+"margin": 1.2,
+"edge": 3.5,
+"ev_home": 6.0,
+"ev_away": -12.0
+},
+"espn_id": "401920712",
+"ats": {
+"side": "home",
+"team": "Eastern Kentucky Colonels",
+"line": -1.5,
+"cover": 0.5759,
+"gap": 2.1,
+"raw": 4.3,
+"check": false,
+"tier": "lean",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2198",
+"color": "660819",
+"abbr": "EKU",
+"school": "Eastern Kentucky",
+"short_": "E Kentucky"
+},
+"away": {
+"id": "288",
+"color": "20366C",
+"abbr": "LIP",
+"school": "Lipscomb",
+"short_": "Lipscomb"
+}
+},
+"team_stats": {
+"away": {
+"id": "288",
+"name": "Lipscomb Bisons",
+"color": "20366C",
+"rank": null,
+"record": "5-7",
+"bpi": 240,
+"games": 12,
+"stats": {
+"ats": [
+5,
+5,
+0
+],
+"h1": [
+37.33,
+38.33
+],
+"pts": 74.58,
+"opp": 80.08,
+"fg": 43.6,
+"reb": 33.92,
+"ast": 15.83,
+"blk": 1.58,
+"tpm": 9.58,
+"tpm_rank": 68,
+"stl": 6.58
+}
+},
+"home": {
+"id": "2198",
+"name": "Eastern Kentucky Colonels",
+"color": "660819",
+"rank": null,
+"record": "5-6",
+"bpi": 284,
+"games": 11,
+"stats": {
+"ats": [
+3,
+4,
+0
+],
+"h1": [
+41.27,
+36.18
+],
+"pts": 82.91,
+"opp": 75.09,
+"fg": 45.0,
+"reb": 39.18,
+"ast": 17.64,
+"blk": 4.27,
+"tpm": 10.45,
+"tpm_rank": 32,
+"stl": 9.73
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+284,
+240
+],
+"markets": {
+"spreads": {
+"point": -1.5,
+"side_a": "home"
+},
+"totals": {
+"point": 156.5
+}
+}
+},
+{
+"event_id": "e6721eb732d48645506a2d9132bb94c0",
+"league": "ncaab",
+"commence_time": "2026-12-13T21:00:00Z",
+"home": "NJIT Highlanders",
+"away": "Drexel Dragons",
+"model": {
+"home_win_prob": 0.3387,
+"away_win_prob": 0.6613,
+"market_home_prob": 0.3671789565282182,
+"disagreement": -2.8,
+"suspect": false,
+"source": "bpi",
+"proj": [
+67.9,
+72.5
+],
+"margin": -4.6,
+"edge": 3.5,
+"ev_home": -8.6,
+"ev_away": 4.6
+},
+"espn_id": "401920873",
+"ats": {
+"side": "home",
+"team": "NJIT Highlanders",
+"line": 4.5,
+"cover": 0.5137,
+"gap": 0.4,
+"raw": 0.8,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2885",
+"color": "EE3024",
+"abbr": "NJIT",
+"school": "NJIT",
+"short_": "NJIT"
+},
+"away": {
+"id": "2182",
+"color": "020260",
+"abbr": "DREX",
+"school": "Drexel",
+"short_": "Drexel"
+}
+},
+"team_stats": {
+"away": {
+"id": "2182",
+"name": "Drexel Dragons",
+"color": "020260",
+"rank": null,
+"record": "4-5",
+"bpi": 233,
+"games": 9,
+"stats": {
+"ats": [
+4,
+5,
+0
+],
+"h1": [
+30.11,
+34.78
+],
+"pts": 67.22,
+"opp": 71.67,
+"fg": 43.5,
+"reb": 32.22,
+"ast": 15.33,
+"blk": 2.89,
+"tpm": 8.78,
+"tpm_rank": 132,
+"stl": 6.11
+}
+},
+"home": {
+"id": "2885",
+"name": "NJIT Highlanders",
+"color": "EE3024",
+"rank": null,
+"record": "3-10",
+"bpi": 351,
+"games": 13,
+"stats": {
+"ats": [
+6,
+7,
+0
+],
+"h1": [
+28.0,
+36.62
+],
+"pts": 61.69,
+"opp": 76.77,
+"fg": 35.1,
+"reb": 33.85,
+"ast": 10.15,
+"blk": 2.54,
+"tpm": 6.46,
+"tpm_rank": 310,
+"stl": 6.54
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+351,
+233
+],
+"system": {
+"side": null,
+"reasons": [],
+"under": true,
+"fav_tt": null
+},
+"markets": {
+"spreads": {
+"point": 4.5,
+"side_a": "home"
+},
+"totals": {
+"point": 133.5
+}
+}
+},
+{
+"event_id": "e75338601a918ba4633434bd6e9ae83d",
+"league": "ncaab",
+"commence_time": "2026-12-13T21:00:00Z",
+"home": "Portland Pilots",
+"away": "Eastern Washington Eagles",
+"model": {
+"home_win_prob": 0.6488,
+"away_win_prob": 0.3512,
+"market_home_prob": 0.6205570358119102,
+"disagreement": 2.8,
+"suspect": false,
+"source": "bpi",
+"proj": [
+75.6,
+71.4
+],
+"margin": 4.2,
+"edge": 3.5,
+"ev_home": 3.0,
+"ev_away": -10.4
+},
+"espn_id": "401917572",
+"ats": {
+"side": "home",
+"team": "Portland Pilots",
+"line": -4.0,
+"cover": 0.5667,
+"gap": 1.9,
+"raw": 3.9,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2501",
+"color": "330072",
+"abbr": "PORT",
+"school": "Portland",
+"short_": "Portland"
+},
+"away": {
+"id": "331",
+"color": "a10022",
+"abbr": "EWU",
+"school": "Eastern Washington",
+"short_": "E Washington"
+}
+},
+"team_stats": {
+"away": {
+"id": "331",
+"name": "Eastern Washington Eagles",
+"color": "a10022",
+"rank": null,
+"record": "3-8",
+"bpi": 225,
+"games": 11,
+"stats": {
+"ats": [
+3,
+6,
+0
+],
+"h1": [
+34.91,
+38.45
+],
+"pts": 75.09,
+"opp": 82.18,
+"fg": 46.4,
+"reb": 34.36,
+"ast": 14.82,
+"blk": 2.27,
+"tpm": 6.09,
+"tpm_rank": 336,
+"stl": 7.82
+}
+},
+"home": {
+"id": "2501",
+"name": "Portland Pilots",
+"color": "330072",
+"rank": null,
+"record": "6-5",
+"bpi": 208,
+"games": 11,
+"stats": {
+"ats": [
+4,
+5,
+0
+],
+"h1": [
+42.36,
+37.09
+],
+"pts": 85.45,
+"opp": 77.64,
+"fg": 51.3,
+"reb": 39.0,
+"ast": 17.55,
+"blk": 2.09,
+"tpm": 7.55,
+"tpm_rank": 234,
+"stl": 4.91
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+208,
+225
+],
+"markets": {
+"spreads": {
+"point": -4.0,
+"side_a": "home"
+},
+"totals": {
+"point": 155.5
+}
+}
+},
+{
+"event_id": "47e5a1c5b9671ed88a2ed93380a2c7ef",
+"league": "ncaab",
+"commence_time": "2026-12-13T21:00:00Z",
+"home": "Vermont Catamounts",
+"away": "Northeastern Huskies",
+"model": {
+"home_win_prob": 0.626,
+"away_win_prob": 0.374,
+"market_home_prob": 0.6155449058030025,
+"disagreement": 1.0,
+"suspect": false,
+"source": "bpi",
+"proj": [
+80.4,
+76.8
+],
+"margin": 3.5,
+"edge": 3.5,
+"ev_home": 1.2,
+"ev_away": -8.4
+},
+"espn_id": "401920698",
+"ats": {
+"side": "home",
+"team": "Vermont Catamounts",
+"line": -3.5,
+"cover": 0.5208,
+"gap": 0.6,
+"raw": 1.2,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "261",
+"color": "154734",
+"abbr": "UVM",
+"school": "Vermont",
+"short_": "Vermont"
+},
+"away": {
+"id": "111",
+"color": "CC0001",
+"abbr": "NE",
+"school": "Northeastern",
+"short_": "Northeastern"
+}
+},
+"team_stats": {
+"away": {
+"id": "111",
+"name": "Northeastern Huskies",
+"color": "CC0001",
+"rank": null,
+"record": "4-7",
+"bpi": 231,
+"games": 11,
+"stats": {
+"ats": [
+7,
+4,
+0
+],
+"h1": [
+34.0,
+35.45
+],
+"pts": 73.91,
+"opp": 79.45,
+"fg": 46.0,
+"reb": 31.55,
+"ast": 13.36,
+"blk": 4.82,
+"tpm": 6.91,
+"tpm_rank": 280,
+"stl": 6.55
+}
+},
+"home": {
+"id": "261",
+"name": "Vermont Catamounts",
+"color": "154734",
+"rank": null,
+"record": "4-9",
+"bpi": 230,
+"games": 13,
+"stats": {
+"ats": [
+4,
+8,
+0
+],
+"h1": [
+35.23,
+34.23
+],
+"pts": 72.54,
+"opp": 74.23,
+"fg": 47.4,
+"reb": 35.77,
+"ast": 12.77,
+"blk": 2.46,
+"tpm": 7.23,
+"tpm_rank": 260,
+"stl": 3.85
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+230,
+231
+],
+"system": {
+"side": null,
+"reasons": [],
+"under": true,
+"fav_tt": {
+"side": "home",
+"line": 76.0
+}
+},
+"markets": {
+"spreads": {
+"point": -3.5,
+"side_a": "home"
+},
+"totals": {
+"point": 148.5
+}
+}
+},
+{
+"event_id": "98d518d606817598ce75af13190099bb",
+"league": "ncaab",
+"commence_time": "2026-12-13T21:30:00Z",
+"home": "North Texas Mean Green",
+"away": "Texas State Bobcats",
+"model": {
+"home_win_prob": 0.3623,
+"away_win_prob": 0.6377,
+"market_home_prob": 0.3925700659541106,
+"disagreement": -3.0,
+"suspect": false,
+"source": "bpi",
+"proj": [
+69.8,
+73.7
+],
+"margin": -3.9,
+"edge": 0.0,
+"ev_home": -9.4,
+"ev_away": 3.6
+},
+"espn_id": "401921421",
+"ats": {
+"side": "away",
+"team": "Texas State Bobcats",
+"line": -3.5,
+"cover": 0.5156,
+"gap": 0.5,
+"raw": 0.9,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "249",
+"color": "068f33",
+"abbr": "UNT",
+"school": "North Texas",
+"short_": "North Texas"
+},
+"away": {
+"id": "326",
+"color": "501214",
+"abbr": "TXST",
+"school": "Texas State",
+"short_": "Texas St"
+}
+},
+"team_stats": {
+"away": {
+"id": "326",
+"name": "Texas State Bobcats",
+"color": "501214",
+"rank": null,
+"record": "12-1",
+"bpi": 80,
+"games": 13,
+"stats": {
+"ats": [
+11,
+1,
+0
+],
+"h1": [
+41.08,
+30.77
+],
+"pts": 82.46,
+"opp": 62.85,
+"fg": 50.3,
+"reb": 36.54,
+"ast": 13.85,
+"blk": 3.46,
+"tpm": 7.38,
+"tpm_rank": 245,
+"stl": 8.46
+}
+},
+"home": {
+"id": "249",
+"name": "North Texas Mean Green",
+"color": "068f33",
+"rank": null,
+"record": "7-3",
+"bpi": 107,
+"games": 10,
+"stats": {
+"ats": [
+3,
+6,
+0
+],
+"h1": [
+36.7,
+30.6
+],
+"pts": 76.2,
+"opp": 65.2,
+"fg": 46.3,
+"reb": 40.0,
+"ast": 12.6,
+"blk": 3.5,
+"tpm": 6.4,
+"tpm_rank": 315,
+"stl": 8.5
+}
+}
+},
+"sys_neutral": true,
+"sys_ranks": [
+107,
+80
+],
+"markets": {
+"spreads": {
+"point": 3.5,
+"side_a": "home"
+},
+"totals": {
+"point": 133.5
+}
+}
+},
+{
+"event_id": "c5977464cc1eb141d7571e1e3c0e8662",
+"league": "ncaab",
+"commence_time": "2026-12-13T22:00:00Z",
+"home": "Arkansas Razorbacks",
+"away": "UT-Arlington Mavericks",
+"model": {
+"home_win_prob": 0.9749,
+"away_win_prob": 0.0251,
+"market_home_prob": 0.9839058868108341,
+"disagreement": -0.9,
+"suspect": false,
+"source": "bpi",
+"proj": [
+85.9,
+64.3
+],
+"margin": 21.5,
+"edge": 3.5,
+"ev_home": -0.1,
+"ev_away": -42.3
+},
+"espn_id": "401929360",
+"ats": {
+"side": "away",
+"team": "UT-Arlington Mavericks",
+"line": 24.0,
+"cover": 0.6093,
+"gap": 4.0,
+"raw": 8.1,
+"check": true,
+"tier": "check",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "8",
+"color": "a32136",
+"abbr": "ARK",
+"school": "Arkansas",
+"short_": "Arkansas"
+},
+"away": {
+"id": "250",
+"color": "004b7c",
+"abbr": "UTA",
+"school": "UT Arlington",
+"short_": "UT Arlington"
+}
+},
+"team_stats": {
+"away": {
+"id": "250",
+"name": "UT Arlington Mavericks",
+"color": "004b7c",
+"rank": null,
+"record": "6-4",
+"bpi": 224,
+"games": 10,
+"stats": {
+"ats": [
+4,
+4,
+0
+],
+"h1": [
+38.7,
+34.5
+],
+"pts": 82.6,
+"opp": 75.7,
+"fg": 46.0,
+"reb": 43.7,
+"ast": 15.4,
+"blk": 4.1,
+"tpm": 8.4,
+"tpm_rank": 163,
+"stl": 5.3
+}
+},
+"home": {
+"id": "8",
+"name": "Arkansas Razorbacks",
+"color": "a32136",
+"rank": null,
+"record": "7-3",
+"bpi": 36,
+"games": 10,
+"stats": {
+"ats": [
+4,
+6,
+0
+],
+"h1": [
+38.6,
+33.4
+],
+"pts": 82.2,
+"opp": 68.5,
+"fg": 50.3,
+"reb": 36.6,
+"ast": 19.3,
+"blk": 6.3,
+"tpm": 8.0,
+"tpm_rank": 200,
+"stl": 8.2
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+36,
+224
+],
+"markets": {
+"spreads": {
+"point": -24.0,
+"side_a": "home"
+},
+"totals": {
+"point": 156.5
+}
+}
+},
+{
+"event_id": "29b707676a87baf783a3a381df5b203e",
+"league": "ncaab",
+"commence_time": "2026-12-13T22:00:00Z",
+"home": "Fairfield Stags",
+"away": "Le Moyne Dolphins",
+"model": {
+"home_win_prob": 0.7674,
+"away_win_prob": 0.2326,
+"market_home_prob": 0.7082059822890109,
+"disagreement": 5.9,
+"suspect": false,
+"source": "bpi",
+"proj": [
+73.8,
+65.8
+],
+"margin": 8.0,
+"edge": 3.5,
+"ev_home": 8.7,
+"ev_away": -22.1
+},
+"espn_id": "401919789",
+"ats": {
+"side": "home",
+"team": "Fairfield Stags",
+"line": -6.5,
+"cover": 0.5133,
+"gap": 0.4,
+"raw": 0.8,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2217",
+"color": "000000",
+"abbr": "FAIR",
+"school": "Fairfield",
+"short_": "Fairfield"
+},
+"away": {
+"id": "2330",
+"color": "",
+"abbr": "LEM",
+"school": "Le Moyne",
+"short_": "Le Moyne"
+}
+},
+"team_stats": {
+"away": {
+"id": "2330",
+"name": "Le Moyne Dolphins",
+"color": "",
+"rank": null,
+"record": "4-8",
+"bpi": 325,
+"games": 12,
+"stats": {
+"ats": [
+5,
+5,
+0
+],
+"h1": [
+30.92,
+36.0
+],
+"pts": 69.42,
+"opp": 73.5,
+"fg": 41.8,
+"reb": 35.92,
+"ast": 15.0,
+"blk": 2.67,
+"tpm": 8.75,
+"tpm_rank": 134,
+"stl": 7.92
+}
+},
+"home": {
+"id": "2217",
+"name": "Fairfield Stags",
+"color": "000000",
+"rank": null,
+"record": "7-4",
+"bpi": 248,
+"games": 11,
+"stats": {
+"ats": [
+6,
+4,
+0
+],
+"h1": [
+29.82,
+35.45
+],
+"pts": 68.18,
+"opp": 68.64,
+"fg": 41.6,
+"reb": 36.45,
+"ast": 9.91,
+"blk": 3.0,
+"tpm": 5.64,
+"tpm_rank": 349,
+"stl": 8.09
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+248,
+325
+],
+"markets": {
+"spreads": {
+"point": -6.5,
+"side_a": "home"
+},
+"totals": {
+"point": 140.5
+}
+}
+},
+{
+"event_id": "84c5fff1fe1f30de29fd0b8762ffead9",
+"league": "ncaab",
+"commence_time": "2026-12-13T22:00:00Z",
+"home": "Illinois St Redbirds",
+"away": "North Dakota St Bison",
+"model": {
+"home_win_prob": 0.9095,
+"away_win_prob": 0.0905,
+"market_home_prob": 0.881646546962583,
+"disagreement": 2.8,
+"suspect": false,
+"source": "bpi",
+"proj": [
+84.9,
+70.2
+],
+"margin": 14.7,
+"edge": 3.5,
+"ev_home": 2.3,
+"ev_away": -36.7
+},
+"espn_id": "401927376",
+"ats": {
+"side": "home",
+"team": "Illinois St Redbirds",
+"line": -12.5,
+"cover": 0.5371,
+"gap": 1.2,
+"raw": 2.4,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2287",
+"color": "CE1126",
+"abbr": "ILST",
+"school": "Illinois State",
+"short_": "Illinois St"
+},
+"away": {
+"id": "2449",
+"color": "01402A",
+"abbr": "NDSU",
+"school": "North Dakota State",
+"short_": "N Dakota St"
+}
+},
+"team_stats": {
+"away": {
+"id": "2449",
+"name": "North Dakota State Bison",
+"color": "01402A",
+"rank": null,
+"record": "4-10",
+"bpi": 260,
+"games": 14,
+"stats": {
+"ats": [
+4,
+8,
+0
+],
+"h1": [
+37.0,
+38.36
+],
+"pts": 76.93,
+"opp": 81.36,
+"fg": 43.4,
+"reb": 35.21,
+"ast": 10.43,
+"blk": 2.57,
+"tpm": 8.86,
+"tpm_rank": 127,
+"stl": 7.64
+}
+},
+"home": {
+"id": "2287",
+"name": "Illinois State Redbirds",
+"color": "CE1126",
+"rank": null,
+"record": "6-5",
+"bpi": 99,
+"games": 11,
+"stats": {
+"ats": [
+3,
+6,
+0
+],
+"h1": [
+40.27,
+32.18
+],
+"pts": 82.55,
+"opp": 68.45,
+"fg": 51.9,
+"reb": 34.55,
+"ast": 19.55,
+"blk": 3.0,
+"tpm": 9.0,
+"tpm_rank": 114,
+"stl": 6.36
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+99,
+260
+],
+"system": {
+"side": "away",
+"reasons": [
+"bigdog"
+],
+"under": false,
+"fav_tt": null
+},
+"markets": {
+"spreads": {
+"point": -12.5,
+"side_a": "home"
+},
+"totals": {
+"point": 147.5
+}
+}
+},
+{
+"event_id": "7ed9960d13f86d3abc7f5c57995cc9b6",
+"league": "ncaab",
+"commence_time": "2026-12-13T22:00:00Z",
+"home": "Loyola (MD) Greyhounds",
+"away": "Central Connecticut St Blue Devils",
+"model": null,
+"markets": {
+"spreads": {
+"point": 1.5,
+"side_a": "home"
+},
+"totals": {
+"point": 129.5
+}
+}
+},
+{
+"event_id": "b06ff280e727f7dceae029e4d2de49bf",
+"league": "ncaab",
+"commence_time": "2026-12-13T22:00:00Z",
+"home": "Sacramento St Hornets",
+"away": "Pepperdine Waves",
+"model": {
+"home_win_prob": 0.4105,
+"away_win_prob": 0.5895,
+"market_home_prob": 0.38035679721428556,
+"disagreement": 3.0,
+"suspect": false,
+"source": "bpi",
+"proj": [
+72.5,
+75.0
+],
+"margin": -2.5,
+"edge": 3.5,
+"ev_home": 5.1,
+"ev_away": -6.0
+},
+"espn_id": "401920352",
+"ats": {
+"side": "away",
+"team": "Pepperdine Waves",
+"line": -4.0,
+"cover": 0.5017,
+"gap": 0.1,
+"raw": 0.1,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "16",
+"color": "00573C",
+"abbr": "SAC",
+"school": "Sacramento State",
+"short_": "Sacramento St"
+},
+"away": {
+"id": "2492",
+"color": "003A72",
+"abbr": "PEPP",
+"school": "Pepperdine",
+"short_": "Pepperdine"
+}
+},
+"team_stats": {
+"away": {
+"id": "2492",
+"name": "Pepperdine Waves",
+"color": "003A72",
+"rank": null,
+"record": "8-4",
+"bpi": 145,
+"games": 12,
+"stats": {
+"ats": [
+1,
+8,
+0
+],
+"h1": [
+43.67,
+32.33
+],
+"pts": 88.58,
+"opp": 70.0,
+"fg": 52.2,
+"reb": 38.17,
+"ast": 17.42,
+"blk": 2.75,
+"tpm": 10.08,
+"tpm_rank": 46,
+"stl": 7.83
+}
+},
+"home": {
+"id": "16",
+"name": "Sacramento State Hornets",
+"color": "00573C",
+"rank": null,
+"record": "2-6",
+"bpi": 259,
+"games": 8,
+"stats": {
+"ats": [
+3,
+3,
+0
+],
+"h1": [
+37.88,
+36.38
+],
+"pts": 77.38,
+"opp": 77.38,
+"fg": 43.4,
+"reb": 37.38,
+"ast": 15.75,
+"blk": 3.38,
+"tpm": 6.12,
+"tpm_rank": 332,
+"stl": 10.12
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+259,
+145
+],
+"markets": {
+"spreads": {
+"point": 4.0,
+"side_a": "home"
+},
+"totals": {
+"point": 153.5
+}
+}
+},
+{
+"event_id": "2be79ffe9ff5299a05fbf1a768403fa3",
+"league": "ncaab",
+"commence_time": "2026-12-13T23:00:00Z",
+"home": "Iowa Hawkeyes",
+"away": "Western Illinois Leathernecks",
+"model": {
+"home_win_prob": 0.99,
+"away_win_prob": 0.01,
+"market_home_prob": null,
+"disagreement": null,
+"suspect": false,
+"source": "bpi",
+"proj": [
+89.9,
+59.1
+],
+"margin": 30.8,
+"edge": 3.5,
+"ev_home": null,
+"ev_away": null
+},
+"espn_id": "401920729",
+"ats": {
+"side": "away",
+"team": "Western Illinois Leathernecks",
+"line": 33.5,
+"cover": 0.6201,
+"gap": 4.9,
+"raw": 9.8,
+"check": true,
+"tier": "check",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2294",
+"color": "231f20",
+"abbr": "IOWA",
+"school": "Iowa",
+"short_": "Iowa"
+},
+"away": {
+"id": "2710",
+"color": "4e1e8a",
+"abbr": "WIU",
+"school": "Western Illinois",
+"short_": "W Illinois"
+}
+},
+"team_stats": {
+"away": {
+"id": "2710",
+"name": "Western Illinois Leathernecks",
+"color": "4e1e8a",
+"rank": null,
+"record": "3-10",
+"bpi": 350,
+"games": 13,
+"stats": {
+"ats": [
+6,
+5,
+0
+],
+"h1": [
+29.31,
+34.69
+],
+"pts": 67.92,
+"opp": 71.54,
+"fg": 41.2,
+"reb": 34.38,
+"ast": 11.38,
+"blk": 2.69,
+"tpm": 5.46,
+"tpm_rank": 357,
+"stl": 7.15
+}
+},
+"home": {
+"id": "2294",
+"name": "Iowa Hawkeyes",
+"color": "231f20",
+"rank": null,
+"record": "6-4",
+"bpi": 34,
+"games": 10,
+"stats": {
+"ats": [
+5,
+5,
+0
+],
+"h1": [
+35.4,
+32.4
+],
+"pts": 78.1,
+"opp": 65.4,
+"fg": 51.7,
+"reb": 34.4,
+"ast": 17.4,
+"blk": 1.9,
+"tpm": 9.1,
+"tpm_rank": 103,
+"stl": 7.4
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+34,
+350
+],
+"markets": {
+"spreads": {
+"point": -33.5,
+"side_a": "home"
+},
+"totals": {
+"point": 132.5
+}
+}
+},
+{
+"event_id": "3e3a3dab5ec81475b824a5695d5c49af",
+"league": "ncaab",
+"commence_time": "2026-12-13T23:00:00Z",
+"home": "Iowa State Cyclones",
+"away": "North Carolina Central Eagles",
+"model": {
+"home_win_prob": 0.99,
+"away_win_prob": 0.01,
+"market_home_prob": null,
+"disagreement": null,
+"suspect": false,
+"source": "bpi",
+"proj": [
+85.6,
+53.7
+],
+"margin": 31.9,
+"edge": 3.5,
+"ev_home": null,
+"ev_away": null
+},
+"espn_id": "401909779",
+"ats": {
+"side": "away",
+"team": "North Carolina Central Eagles",
+"line": 41.5,
+"cover": 0.6963,
+"gap": 8.8,
+"raw": 17.7,
+"check": true,
+"tier": "check",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "66",
+"color": "ae192d",
+"abbr": "ISU",
+"school": "Iowa State",
+"short_": "Iowa State"
+},
+"away": {
+"id": "2428",
+"color": "880023",
+"abbr": "NCCU",
+"school": "North Carolina Central",
+"short_": "NC Central"
+}
+},
+"team_stats": {
+"away": {
+"id": "2428",
+"name": "North Carolina Central Eagles",
+"color": "880023",
+"rank": null,
+"record": "3-9",
+"bpi": 317,
+"games": 12,
+"stats": {
+"ats": [
+4,
+5,
+0
+],
+"h1": [
+33.42,
+36.33
+],
+"pts": 72.75,
+"opp": 71.0,
+"fg": 45.7,
+"reb": 37.42,
+"ast": 13.75,
+"blk": 4.75,
+"tpm": 6.08,
+"tpm_rank": 338,
+"stl": 7.75
+}
+},
+"home": {
+"id": "66",
+"name": "Iowa State Cyclones",
+"color": "ae192d",
+"rank": null,
+"record": "7-3",
+"bpi": 11,
+"games": 10,
+"stats": {
+"ats": [
+5,
+5,
+0
+],
+"h1": [
+37.2,
+26.9
+],
+"pts": 76.7,
+"opp": 60.6,
+"fg": 45.4,
+"reb": 36.8,
+"ast": 15.7,
+"blk": 3.4,
+"tpm": 6.7,
+"tpm_rank": 293,
+"stl": 11.9
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+11,
+317
+],
+"markets": {
+"spreads": {
+"point": -41.5,
+"side_a": "home"
+},
+"totals": {
+"point": 136.5
+}
+}
+},
+{
+"event_id": "bf05b6dee25a2f3a8e3d2894010908e2",
+"league": "ncaab",
+"commence_time": "2026-12-14T00:00:06Z",
+"home": "Loyola Marymount Lions",
+"away": "McNeese Cowboys",
+"model": {
+"home_win_prob": 0.443,
+"away_win_prob": 0.557,
+"market_home_prob": 0.43101606539728315,
+"disagreement": 1.2,
+"suspect": false,
+"source": "bpi",
+"proj": [
+74.0,
+75.6
+],
+"margin": -1.6,
+"edge": 0.0,
+"ev_home": -0.3,
+"ev_away": -3.9
+},
+"espn_id": "401917571",
+"ats": {
+"side": "home",
+"team": "Loyola Marymount Lions",
+"line": 2.5,
+"cover": 0.507,
+"gap": 0.2,
+"raw": 0.4,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2351",
+"color": "880029",
+"abbr": "LMU",
+"school": "Loyola Marymount",
+"short_": "LMU"
+},
+"away": {
+"id": "2377",
+"color": "00529C",
+"abbr": "MCN",
+"school": "McNeese",
+"short_": "McNeese"
+}
+},
+"team_stats": {
+"away": {
+"id": "2377",
+"name": "McNeese Cowboys",
+"color": "00529C",
+"rank": null,
+"record": "7-2",
+"bpi": 124,
+"games": 9,
+"stats": {
+"ats": [
+3,
+4,
+0
+],
+"h1": [
+37.89,
+33.89
+],
+"pts": 83.89,
+"opp": 72.67,
+"fg": 49.5,
+"reb": 35.11,
+"ast": 19.78,
+"blk": 5.33,
+"tpm": 10.0,
+"tpm_rank": 47,
+"stl": 10.11
+}
+},
+"home": {
+"id": "2351",
+"name": "Loyola Marymount Lions",
+"color": "880029",
+"rank": null,
+"record": "6-6",
+"bpi": 144,
+"games": 12,
+"stats": {
+"ats": [
+5,
+6,
+0
+],
+"h1": [
+37.42,
+31.92
+],
+"pts": 77.58,
+"opp": 71.08,
+"fg": 44.7,
+"reb": 38.83,
+"ast": 15.5,
+"blk": 4.5,
+"tpm": 9.58,
+"tpm_rank": 70,
+"stl": 5.33
+}
+}
+},
+"sys_neutral": true,
+"sys_ranks": [
+144,
+124
+],
+"markets": {
+"spreads": {
+"point": 2.5,
+"side_a": "home"
+},
+"totals": {
+"point": 145.5
+}
+}
+},
+{
+"event_id": "63764874b246f2d7c0df673107e793da",
+"league": "ncaab",
+"commence_time": "2026-12-14T01:00:00Z",
+"home": "Washington Huskies",
+"away": "UCLA Bruins",
+"model": {
+"home_win_prob": 0.2358,
+"away_win_prob": 0.7642,
+"market_home_prob": 0.19666130914866348,
+"disagreement": 3.9,
+"suspect": false,
+"source": "bpi",
+"proj": [
+71.1,
+79.0
+],
+"margin": -7.9,
+"edge": 3.5,
+"ev_home": 10.8,
+"ev_away": -5.6
+},
+"espn_id": "401921890",
+"ats": {
+"side": "home",
+"team": "Washington Huskies",
+"line": 9.5,
+"cover": 0.548,
+"gap": 1.5,
+"raw": 3.0,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "264",
+"color": "33006f",
+"abbr": "WASH",
+"school": "Washington",
+"short_": "Washington"
+},
+"away": {
+"id": "26",
+"color": "2774ae",
+"abbr": "UCLA",
+"school": "UCLA",
+"short_": "UCLA"
+}
+},
+"team_stats": {
+"away": {
+"id": "26",
+"name": "UCLA Bruins",
+"color": "2774ae",
+"rank": 12,
+"record": "9-1",
+"bpi": 14,
+"games": 10,
+"stats": {
+"ats": [
+8,
+2,
+0
+],
+"h1": [
+42.8,
+26.6
+],
+"pts": 89.1,
+"opp": 66.2,
+"fg": 49.2,
+"reb": 39.8,
+"ast": 19.0,
+"blk": 3.8,
+"tpm": 8.1,
+"tpm_rank": 185,
+"stl": 9.0
+}
+},
+"home": {
+"id": "264",
+"name": "Washington Huskies",
+"color": "33006f",
+"rank": null,
+"record": "7-4",
+"bpi": 88,
+"games": 11,
+"stats": {
+"ats": [
+5,
+5,
+0
+],
+"h1": [
+39.36,
+31.55
+],
+"pts": 78.0,
+"opp": 69.91,
+"fg": 46.3,
+"reb": 36.09,
+"ast": 16.0,
+"blk": 3.91,
+"tpm": 9.18,
+"tpm_rank": 97,
+"stl": 6.0
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+88,
+14
+],
+"markets": {
+"spreads": {
+"point": 9.5,
+"side_a": "home"
+},
+"totals": {
+"point": 145.5
+}
+}
+},
+{
+"event_id": "espn-401925053",
+"espn_id": "401925053",
+"league": "ncaab",
+"commence_time": "2026-12-13T20:00Z",
+"home": "Grambling Tigers",
+"away": "LSU New Orleans Privateers",
+"model": {
+"home_win_prob": 0.7867,
+"away_win_prob": 0.2133,
+"market_home_prob": null,
+"disagreement": null,
+"suspect": false,
+"source": "bpi",
+"proj": [
+76.0,
+67.2
+],
+"margin": 8.7,
+"edge": 3.5,
+"ev_home": null,
+"ev_away": null
+},
+"line_source": "espn",
+"ats": {
+"side": "home",
+"team": "Grambling Tigers",
+"line": -4.5,
+"cover": 0.5981,
+"gap": 2.9,
+"raw": 5.8,
+"check": false,
+"tier": "lean",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2755",
+"color": "ee8601",
+"abbr": "GRAM",
+"school": "Grambling",
+"short_": "Grambling"
+},
+"away": {
+"id": "2443",
+"color": "461d7c",
+"abbr": "NOLA",
+"school": "LSU New Orleans",
+"short_": "LSU N Orleans"
+}
+},
+"team_stats": {
+"away": {
+"id": "2443",
+"name": "LSU New Orleans Privateers",
+"color": "461d7c",
+"rank": null,
+"record": "3-7",
+"bpi": 342,
+"games": 10,
+"stats": {
+"ats": [
+2,
+6,
+0
+],
+"h1": [
+32.5,
+40.2
+],
+"pts": 74.0,
+"opp": 84.0,
+"fg": 42.0,
+"reb": 38.3,
+"ast": 14.4,
+"blk": 3.2,
+"tpm": 7.0,
+"tpm_rank": 276,
+"stl": 6.6
+}
+},
+"home": {
+"id": "2755",
+"name": "Grambling Tigers",
+"color": "ee8601",
+"rank": null,
+"record": "5-5",
+"bpi": 264,
+"games": 10,
+"stats": {
+"ats": [
+5,
+3,
+0
+],
+"h1": [
+36.1,
+32.9
+],
+"pts": 79.2,
+"opp": 75.1,
+"fg": 44.4,
+"reb": 40.3,
+"ast": 15.5,
+"blk": 4.6,
+"tpm": 7.7,
+"tpm_rank": 221,
+"stl": 7.8
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+264,
+342
+],
+"markets": {
+"spreads": {
+"point": -4.5,
+"side_a": "home"
+},
+"totals": {
+"point": 147.5
+}
+}
+},
+{
+"event_id": "espn-401921270",
+"espn_id": "401921270",
+"league": "ncaab",
+"commence_time": "2026-12-13T22:00Z",
+"home": "Loyola Maryland Greyhounds",
+"away": "Central Connecticut Blue Devils",
+"model": {
+"home_win_prob": 0.4057,
+"away_win_prob": 0.5943,
+"market_home_prob": null,
+"disagreement": null,
+"suspect": false,
+"source": "bpi",
+"proj": [
+69.3,
+71.9
+],
+"margin": -2.6,
+"edge": 3.5,
+"ev_home": null,
+"ev_away": null
+},
+"line_source": "espn",
+"ats": {
+"side": "away",
+"team": "Central Connecticut Blue Devils",
+"line": -1.5,
+"cover": 0.5213,
+"gap": 0.6,
+"raw": 1.2,
+"check": false,
+"tier": "pass",
+"stretch": 1.16
+},
+"teams": {
+"home": {
+"id": "2352",
+"color": "76a7a0",
+"abbr": "L-MD",
+"school": "Loyola Maryland",
+"short_": "Loyola MD"
+},
+"away": {
+"id": "2115",
+"color": "1B49A2",
+"abbr": "CCSU",
+"school": "Central Connecticut",
+"short_": "C Connecticut"
+}
+},
+"team_stats": {
+"away": {
+"id": "2115",
+"name": "Central Connecticut Blue Devils",
+"color": "1B49A2",
+"rank": null,
+"record": "6-4",
+"bpi": 296,
+"games": 10,
+"stats": {
+"ats": [
+5,
+3,
+0
+],
+"h1": [
+31.4,
+31.8
+],
+"pts": 69.4,
+"opp": 67.1,
+"fg": 43.9,
+"reb": 34.1,
+"ast": 13.3,
+"blk": 3.3,
+"tpm": 8.2,
+"tpm_rank": 177,
+"stl": 7.9
+}
+},
+"home": {
+"id": "2352",
+"name": "Loyola Maryland Greyhounds",
+"color": "76a7a0",
+"rank": null,
+"record": "3-7",
+"bpi": 356,
+"games": 10,
+"stats": {
+"ats": [
+2,
+6,
+0
+],
+"h1": [
+27.9,
+34.2
+],
+"pts": 64.2,
+"opp": 73.7,
+"fg": 38.6,
+"reb": 37.9,
+"ast": 13.1,
+"blk": 2.8,
+"tpm": 9.1,
+"tpm_rank": 101,
+"stl": 5.0
+}
+}
+},
+"sys_neutral": false,
+"sys_ranks": [
+356,
+296
+],
+"markets": {
+"spreads": {
+"point": 1.5,
+"side_a": "home"
+},
+"totals": {
+"point": 129.5
+}
+}
+}
+]
+}
