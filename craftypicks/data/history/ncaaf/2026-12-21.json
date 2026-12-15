@@ -1,0 +1,217 @@
+{
+"date": "2026-12-21",
+"games": [
+{
+"event_id": "401874407",
+"league": "ncaaf",
+"commence_time": "2026-12-21T16:00Z",
+"date": "2026-12-21",
+"home": "Middle Tennessee Blue Raiders",
+"away": "App State Mountaineers",
+"model": {
+"home_win_prob": 0.4195396015668851,
+"away_win_prob": 0.5804603984331149
+},
+"line_note": [
+"Spread: App State Mountaineers -6 \u00b7 Total 52.5",
+"FPI line: App State Mountaineers -2.8"
+],
+"spread_home": 6.0,
+"fpi_margin": -2.843,
+"total": 52.5,
+"team_stats": {
+"away": {
+"id": "2026",
+"name": "App State Mountaineers",
+"color": "000000",
+"rank": null,
+"record": "7-5",
+"games": 12,
+"fpi": 108,
+"power_rank": 108,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+6,
+6,
+0
+],
+"pts": 23.92,
+"opp": 22.67,
+"giv": 1.58,
+"tak": 1.33,
+"ypp": 5.6
+}
+},
+"home": {
+"id": "2393",
+"name": "Middle Tennessee Blue Raiders",
+"color": "036eb7",
+"rank": null,
+"record": "7-5",
+"games": 12,
+"fpi": 116,
+"power_rank": 116,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+8,
+4,
+0
+],
+"pts": 28.75,
+"opp": 30.83,
+"giv": 0.92,
+"tak": 1.5,
+"ypp": 6.0
+}
+}
+},
+"ats": {
+"side": "home",
+"team": "Middle Tennessee Blue Raiders",
+"line": 6.0,
+"cover": 0.5534,
+"gap": 2.0,
+"raw": 4.0,
+"check": false,
+"tier": "lean",
+"stretch": 0.83
+},
+"espn_id": "401874407",
+"teams": {
+"home": {
+"id": "2393",
+"color": "036eb7",
+"abbr": "MTSU",
+"school": "Middle Tennessee",
+"short_": "MTSU"
+},
+"away": {
+"id": "2026",
+"color": "000000",
+"abbr": "APP",
+"school": "App State",
+"short_": "App State"
+}
+},
+"sys_neutral": true,
+"sys_ranks": [
+116,
+108
+],
+"system": {
+"side": "away",
+"reasons": [
+"favbottom"
+]
+}
+},
+{
+"event_id": "401874408",
+"league": "ncaaf",
+"commence_time": "2026-12-21T19:30Z",
+"date": "2026-12-21",
+"home": "Texas State Bobcats",
+"away": "Western Michigan Broncos",
+"model": {
+"home_win_prob": 0.7172818852623127,
+"away_win_prob": 0.28271811473768726
+},
+"line_note": [
+"Spread: Texas State Bobcats -13.5 \u00b7 Total 55.5",
+"FPI line: Texas State Bobcats -8.0"
+],
+"spread_home": -13.5,
+"fpi_margin": 8.047,
+"total": 55.5,
+"team_stats": {
+"away": {
+"id": "2711",
+"name": "Western Michigan Broncos",
+"color": "532e1f",
+"rank": null,
+"record": "8-4",
+"games": 12,
+"fpi": 85,
+"power_rank": 85,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+4,
+8,
+0
+],
+"pts": 28.0,
+"opp": 20.17,
+"giv": 0.92,
+"tak": 1.08,
+"ypp": 5.7
+}
+},
+"home": {
+"id": "326",
+"name": "Texas State Bobcats",
+"color": "501214",
+"rank": null,
+"record": "7-5",
+"games": 12,
+"fpi": 52,
+"power_rank": 52,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+6,
+6,
+0
+],
+"pts": 38.08,
+"opp": 30.25,
+"giv": 1.42,
+"tak": 1.0,
+"ypp": 6.8
+}
+}
+},
+"ats": {
+"side": "away",
+"team": "Western Michigan Broncos",
+"line": 13.5,
+"cover": 0.6249,
+"gap": 5.1,
+"raw": 10.2,
+"check": false,
+"tier": "best",
+"stretch": 0.83
+},
+"espn_id": "401874408",
+"teams": {
+"home": {
+"id": "326",
+"color": "501214",
+"abbr": "TXST",
+"school": "Texas State",
+"short_": "Texas St"
+},
+"away": {
+"id": "2711",
+"color": "532e1f",
+"abbr": "WMU",
+"school": "Western Michigan",
+"short_": "W Michigan"
+}
+},
+"sys_neutral": true,
+"sys_ranks": [
+52,
+85
+],
+"system": {
+"side": "away",
+"reasons": [
+"defense"
+]
+}
+}
+]
+}

@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "date": "2026-12-14",
-  "date_label": "Monday, December 14, 2026",
+  "date": "2026-12-15",
+  "date_label": "Tuesday, December 15, 2026",
   "games": [
     {
       "event_id": "401874403",
@@ -15,10 +15,10 @@
         "away_win_prob": 0.23596044795514148
       },
       "line_note": [
-        "Spread: Tulsa Golden Hurricane -6 · Total 53.5",
+        "Spread: Tulsa Golden Hurricane -4 · Total 53.5",
         "FPI line: Tulsa Golden Hurricane -10.1"
       ],
-      "spread_home": -6.0,
+      "spread_home": -4.0,
       "fpi_margin": 10.071,
       "total": 53.5,
       "team_stats": {
@@ -72,10 +72,10 @@
       "ats": {
         "side": "home",
         "team": "Tulsa Golden Hurricane",
-        "line": -6.0,
-        "cover": 0.508,
-        "gap": 0.3,
-        "raw": 0.6,
+        "line": -4.0,
+        "cover": 0.5355,
+        "gap": 1.3,
+        "raw": 2.6,
         "check": false,
         "tier": "pass",
         "stretch": 0.83
@@ -93,10 +93,10 @@
         "away_win_prob": 0.20549779816628022
       },
       "line_note": [
-        "Spread: North Texas Mean Green -11.5 · Total 57.5",
+        "Spread: North Texas Mean Green -12.5 · Total 57.5",
         "FPI line: North Texas Mean Green -11.5"
       ],
-      "spread_home": -11.5,
+      "spread_home": -12.5,
       "fpi_margin": 11.510000000000002,
       "total": 57.5,
       "team_stats": {
@@ -150,10 +150,10 @@
       "ats": {
         "side": "away",
         "team": "Buffalo Bulls",
-        "line": 11.5,
-        "cover": 0.5644,
-        "gap": 2.5,
-        "raw": 5.1,
+        "line": 12.5,
+        "cover": 0.5762,
+        "gap": 3.0,
+        "raw": 6.1,
         "check": false,
         "tier": "lean",
         "stretch": 0.83
@@ -483,10 +483,10 @@
         "away_win_prob": 0.3841879317068724
       },
       "line_note": [
-        "Spread: Tennessee Volunteers -4 · Total 36.5",
+        "Spread: Tennessee Volunteers -4.5 · Total 36.5",
         "FPI line: Tennessee Volunteers -4.1"
       ],
-      "spread_home": -4.0,
+      "spread_home": -4.5,
       "fpi_margin": 4.123000000000001,
       "total": 36.5,
       "team_stats": {
@@ -540,10 +540,10 @@
       "ats": {
         "side": "away",
         "team": "Iowa Hawkeyes",
-        "line": 4.0,
-        "cover": 0.515,
-        "gap": 0.6,
-        "raw": 1.1,
+        "line": 4.5,
+        "cover": 0.5217,
+        "gap": 0.8,
+        "raw": 1.6,
         "check": false,
         "tier": "pass",
         "stretch": 0.83
@@ -704,11 +704,167 @@
         "tier": "pass",
         "stretch": 0.83
       }
+    },
+    {
+      "event_id": "401874407",
+      "league": "ncaaf",
+      "commence_time": "2026-12-21T16:00Z",
+      "date": "2026-12-21",
+      "home": "Middle Tennessee Blue Raiders",
+      "away": "App State Mountaineers",
+      "model": {
+        "home_win_prob": 0.4195396015668851,
+        "away_win_prob": 0.5804603984331149
+      },
+      "line_note": [
+        "Spread: App State Mountaineers -6 · Total 52.5",
+        "FPI line: App State Mountaineers -2.8"
+      ],
+      "spread_home": 6.0,
+      "fpi_margin": -2.843,
+      "total": 52.5,
+      "team_stats": {
+        "away": {
+          "id": "2026",
+          "name": "App State Mountaineers",
+          "color": "000000",
+          "rank": null,
+          "record": "7-5",
+          "games": 12,
+          "fpi": 108,
+          "power_rank": 108,
+          "rank_label": "FPI",
+          "stats": {
+            "ats": [
+              6,
+              6,
+              0
+            ],
+            "pts": 23.92,
+            "opp": 22.67,
+            "giv": 1.58,
+            "tak": 1.33,
+            "ypp": 5.6
+          }
+        },
+        "home": {
+          "id": "2393",
+          "name": "Middle Tennessee Blue Raiders",
+          "color": "036eb7",
+          "rank": null,
+          "record": "7-5",
+          "games": 12,
+          "fpi": 116,
+          "power_rank": 116,
+          "rank_label": "FPI",
+          "stats": {
+            "ats": [
+              8,
+              4,
+              0
+            ],
+            "pts": 28.75,
+            "opp": 30.83,
+            "giv": 0.92,
+            "tak": 1.5,
+            "ypp": 6.0
+          }
+        }
+      },
+      "ats": {
+        "side": "home",
+        "team": "Middle Tennessee Blue Raiders",
+        "line": 6.0,
+        "cover": 0.5534,
+        "gap": 2.0,
+        "raw": 4.0,
+        "check": false,
+        "tier": "lean",
+        "stretch": 0.83
+      }
+    },
+    {
+      "event_id": "401874408",
+      "league": "ncaaf",
+      "commence_time": "2026-12-21T19:30Z",
+      "date": "2026-12-21",
+      "home": "Texas State Bobcats",
+      "away": "Western Michigan Broncos",
+      "model": {
+        "home_win_prob": 0.7172818852623127,
+        "away_win_prob": 0.28271811473768726
+      },
+      "line_note": [
+        "Spread: Texas State Bobcats -13.5 · Total 55.5",
+        "FPI line: Texas State Bobcats -8.0"
+      ],
+      "spread_home": -13.5,
+      "fpi_margin": 8.047,
+      "total": 55.5,
+      "team_stats": {
+        "away": {
+          "id": "2711",
+          "name": "Western Michigan Broncos",
+          "color": "532e1f",
+          "rank": null,
+          "record": "8-4",
+          "games": 12,
+          "fpi": 85,
+          "power_rank": 85,
+          "rank_label": "FPI",
+          "stats": {
+            "ats": [
+              4,
+              8,
+              0
+            ],
+            "pts": 28.0,
+            "opp": 20.17,
+            "giv": 0.92,
+            "tak": 1.08,
+            "ypp": 5.7
+          }
+        },
+        "home": {
+          "id": "326",
+          "name": "Texas State Bobcats",
+          "color": "501214",
+          "rank": null,
+          "record": "7-5",
+          "games": 12,
+          "fpi": 52,
+          "power_rank": 52,
+          "rank_label": "FPI",
+          "stats": {
+            "ats": [
+              6,
+              6,
+              0
+            ],
+            "pts": 38.08,
+            "opp": 30.25,
+            "giv": 1.42,
+            "tak": 1.0,
+            "ypp": 6.8
+          }
+        }
+      },
+      "ats": {
+        "side": "away",
+        "team": "Western Michigan Broncos",
+        "line": 13.5,
+        "cover": 0.6249,
+        "gap": 5.1,
+        "raw": 10.2,
+        "check": false,
+        "tier": "best",
+        "stretch": 0.83
+      }
     }
   ],
   "summary": {
     "graded": 213,
-    "pending": 9,
+    "pending": 11,
     "brier": 0.1912,
     "market_brier": null,
     "fpi_ats": [
@@ -3916,6 +4072,30 @@
       "fpi_margin": 8.765,
       "ats_side": "away",
       "ats_tier": "pass"
+    },
+    {
+      "event_id": "401874407",
+      "date": "2026-12-21",
+      "home": "Middle Tennessee Blue Raiders",
+      "away": "App State Mountaineers",
+      "p_home": 0.4195396015668851,
+      "mkt_home": null,
+      "spread_home": 6.0,
+      "fpi_margin": -2.843,
+      "ats_side": "home",
+      "ats_tier": "lean"
+    },
+    {
+      "event_id": "401874408",
+      "date": "2026-12-21",
+      "home": "Texas State Bobcats",
+      "away": "Western Michigan Broncos",
+      "p_home": 0.7172818852623127,
+      "mkt_home": null,
+      "spread_home": -13.5,
+      "fpi_margin": 8.047,
+      "ats_side": "away",
+      "ats_tier": "best"
     }
   ]
 }
