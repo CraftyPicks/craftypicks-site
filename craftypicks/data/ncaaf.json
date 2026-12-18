@@ -12,7 +12,9 @@
       "away": "UConn Huskies",
       "model": {
         "home_win_prob": 0.5458623621401998,
-        "away_win_prob": 0.4541376378598002
+        "away_win_prob": 0.4541376378598002,
+        "market_home_prob": 0.4826358742837298,
+        "disagreement": 6.3
       },
       "line_note": [
         "Spread: UConn Huskies -1.5 · Total 68.5",
@@ -27,22 +29,22 @@
           "name": "UConn Huskies",
           "color": "0c2340",
           "rank": null,
-          "record": "7-5",
-          "games": 12,
+          "record": "8-5",
+          "games": 13,
           "fpi": 83,
           "power_rank": 83,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              7,
+              8,
               5,
               0
             ],
-            "pts": 32.33,
-            "opp": 24.42,
+            "pts": 33.08,
+            "opp": 23.85,
             "giv": 1.0,
-            "tak": 0.83,
-            "ypp": 6.8
+            "tak": 0.92,
+            "ypp": 6.6
           }
         },
         "home": {
@@ -50,21 +52,21 @@
           "name": "Florida Atlantic Owls",
           "color": "003366",
           "rank": null,
-          "record": "8-4",
-          "games": 12,
+          "record": "8-5",
+          "games": 13,
           "fpi": 87,
           "power_rank": 87,
           "rank_label": "FPI",
           "stats": {
             "ats": [
               8,
-              4,
+              5,
               0
             ],
-            "pts": 38.33,
-            "opp": 31.92,
-            "giv": 1.0,
-            "tak": 1.42,
+            "pts": 36.69,
+            "opp": 32.69,
+            "giv": 1.08,
+            "tak": 1.38,
             "ypp": 5.8
           }
         }
@@ -73,9 +75,9 @@
         "side": "home",
         "team": "Florida Atlantic Owls",
         "line": 1.5,
-        "cover": 0.5434,
-        "gap": 1.6,
-        "raw": 3.1,
+        "cover": 0.5294,
+        "gap": 1.1,
+        "raw": 2.1,
         "check": false,
         "tier": "pass",
         "stretch": 0.85
@@ -171,12 +173,12 @@
         "away_win_prob": 0.5516037601510946
       },
       "line_note": [
-        "Spread: Indiana Hoosiers -1.5 · Total 44.5",
+        "Spread: Indiana Hoosiers -1.5 · Total 43.5",
         "FPI line: Indiana Hoosiers -1.8"
       ],
       "spread_home": 1.5,
       "fpi_margin": -1.815999999999999,
-      "total": 44.5,
+      "total": 43.5,
       "team_stats": {
         "away": {
           "id": "84",
@@ -1320,13 +1322,13 @@
     }
   ],
   "summary": {
-    "graded": 216,
-    "pending": 17,
-    "brier": 0.1894,
+    "graded": 217,
+    "pending": 16,
+    "brier": 0.1899,
     "market_brier": null,
     "fpi_ats": [
       55,
-      47,
+      48,
       3
     ],
     "ats_tiers": {
@@ -1337,7 +1339,7 @@
       ],
       "lean": [
         4,
-        1,
+        2,
         1
       ],
       "check": [
@@ -4474,7 +4476,9 @@
       "spread_home": 3.0,
       "fpi_margin": 1.657,
       "ats_side": "home",
-      "ats_tier": "lean"
+      "ats_tier": "lean",
+      "home_won": false,
+      "fpi_ats": "L"
     },
     {
       "event_id": "401874406",
