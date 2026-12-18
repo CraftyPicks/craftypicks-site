@@ -1,0 +1,205 @@
+{
+"date": "2026-12-24",
+"games": [
+{
+"event_id": "401874415",
+"league": "ncaaf",
+"commence_time": "2026-12-24T19:30Z",
+"date": "2026-12-24",
+"home": "Tulane Green Wave",
+"away": "Wyoming Cowboys",
+"model": {
+"home_win_prob": 0.5463718569507992,
+"away_win_prob": 0.45362814304920085
+},
+"line_note": [
+"Spread: Wyoming Cowboys -2.5 \u00b7 Total 45.5",
+"FPI line: Tulane Green Wave -1.6"
+],
+"spread_home": 2.5,
+"fpi_margin": 1.6310000000000002,
+"total": 45.5,
+"team_stats": {
+"away": {
+"id": "2751",
+"name": "Wyoming Cowboys",
+"color": "492f24",
+"rank": null,
+"record": "7-5",
+"games": 12,
+"fpi": 107,
+"power_rank": 107,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+7,
+5,
+0
+],
+"pts": 20.92,
+"opp": 20.92,
+"giv": 1.42,
+"tak": 1.17,
+"ypp": 5.7
+}
+},
+"home": {
+"id": "2655",
+"name": "Tulane Green Wave",
+"color": "006747",
+"rank": null,
+"record": "6-6",
+"games": 12,
+"fpi": 102,
+"power_rank": 102,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+5,
+7,
+0
+],
+"pts": 21.83,
+"opp": 28.17,
+"giv": 1.83,
+"tak": 1.17,
+"ypp": 5.5
+}
+}
+},
+"ats": {
+"side": "home",
+"team": "Tulane Green Wave",
+"line": 2.5,
+"cover": 0.5222,
+"gap": 0.8,
+"raw": 1.6,
+"check": false,
+"tier": "pass",
+"stretch": 0.88
+},
+"espn_id": "401874415",
+"teams": {
+"home": {
+"id": "2655",
+"color": "006747",
+"abbr": "TULN",
+"school": "Tulane",
+"short_": "Tulane"
+},
+"away": {
+"id": "2751",
+"color": "492f24",
+"abbr": "WYO",
+"school": "Wyoming",
+"short_": "Wyoming"
+}
+},
+"sys_neutral": true,
+"sys_ranks": [
+102,
+107
+]
+},
+{
+"event_id": "401874416",
+"league": "ncaaf",
+"commence_time": "2026-12-25T00:00Z",
+"date": "2026-12-24",
+"home": "UNLV Rebels",
+"away": "San Diego State Aztecs",
+"model": {
+"home_win_prob": 0.5791200463491726,
+"away_win_prob": 0.4208799536508274
+},
+"line_note": [
+"Spread: UNLV Rebels -2.5 \u00b7 Total 51.5",
+"FPI line: UNLV Rebels -2.8"
+],
+"spread_home": -2.5,
+"fpi_margin": 2.795,
+"total": 51.5,
+"team_stats": {
+"away": {
+"id": "21",
+"name": "San Diego State Aztecs",
+"color": "a6192e",
+"rank": null,
+"record": "6-7",
+"games": 13,
+"fpi": 95,
+"power_rank": 95,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+6,
+7,
+0
+],
+"pts": 24.69,
+"opp": 30.0,
+"giv": 1.31,
+"tak": 1.23,
+"ypp": 5.2
+}
+},
+"home": {
+"id": "2439",
+"name": "UNLV Rebels",
+"color": "cf0a2c",
+"rank": null,
+"record": "8-4",
+"games": 12,
+"fpi": 81,
+"power_rank": 81,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+6,
+6,
+0
+],
+"pts": 26.17,
+"opp": 23.67,
+"giv": 1.42,
+"tak": 1.25,
+"ypp": 5.7
+}
+}
+},
+"ats": {
+"side": "home",
+"team": "UNLV Rebels",
+"line": -2.5,
+"cover": 0.5097,
+"gap": 0.3,
+"raw": 0.7,
+"check": false,
+"tier": "pass",
+"stretch": 0.88
+},
+"espn_id": "401874416",
+"teams": {
+"home": {
+"id": "2439",
+"color": "cf0a2c",
+"abbr": "UNLV",
+"school": "UNLV",
+"short_": "UNLV"
+},
+"away": {
+"id": "21",
+"color": "a6192e",
+"abbr": "SDSU",
+"school": "San Diego State",
+"short_": "San Diego St"
+}
+},
+"sys_neutral": true,
+"sys_ranks": [
+81,
+95
+]
+}
+]
+}
