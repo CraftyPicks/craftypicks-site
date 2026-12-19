@@ -73,12 +73,12 @@
 "side": "home",
 "team": "Florida Atlantic Owls",
 "line": 1.5,
-"cover": 0.5308,
+"cover": 0.5294,
 "gap": 1.1,
-"raw": 2.2,
+"raw": 2.1,
 "check": false,
 "tier": "pass",
-"stretch": 0.87
+"stretch": 0.85
 },
 "espn_id": "401874405",
 "teams": {
@@ -118,7 +118,9 @@
 "away": "Cincinnati Bearcats",
 "model": {
 "home_win_prob": 0.9350504630875878,
-"away_win_prob": 0.06494953691241223
+"away_win_prob": 0.06494953691241223,
+"market_home_prob": 0.817258883248731,
+"disagreement": 11.8
 },
 "line_note": [
 "Spread: Alabama Crimson Tide -14 \u00b7 Total 55.5",
@@ -133,21 +135,21 @@
 "name": "Cincinnati Bearcats",
 "color": "000000",
 "rank": null,
-"record": "6-6",
-"games": 12,
+"record": "6-7",
+"games": 13,
 "fpi": 60,
 "power_rank": 60,
 "rank_label": "FPI",
 "stats": {
 "ats": [
-6,
+7,
 6,
 0
 ],
-"pts": 29.58,
-"opp": 31.33,
-"giv": 0.92,
-"tak": 1.5,
+"pts": 29.38,
+"opp": 31.77,
+"giv": 0.85,
+"tak": 1.46,
 "ypp": 6.5
 }
 },
@@ -155,25 +157,36 @@
 "id": "333",
 "name": "Alabama Crimson Tide",
 "color": "9e1b32",
-"rank": 6,
-"record": "9-3",
-"games": 12,
+"rank": 13,
+"record": "10-3",
+"games": 13,
 "fpi": 6,
 "power_rank": 6,
 "rank_label": "FPI",
 "stats": {
 "ats": [
 6,
-6,
+7,
 0
 ],
-"pts": 35.67,
-"opp": 18.25,
-"giv": 1.42,
-"tak": 1.92,
+"pts": 35.77,
+"opp": 18.92,
+"giv": 1.38,
+"tak": 1.77,
 "ypp": 6.3
 }
 }
+},
+"ats": {
+"side": "away",
+"team": "Cincinnati Bearcats",
+"line": 14.0,
+"cover": 0.5025,
+"gap": 0.1,
+"raw": 0.2,
+"check": false,
+"tier": "pass",
+"stretch": 0.85
 },
 "espn_id": "401874406",
 "teams": {
@@ -268,12 +281,12 @@
 "side": "away",
 "team": "Indiana Hoosiers",
 "line": 1.5,
-"cover": 0.5308,
+"cover": 0.5294,
 "gap": 1.1,
-"raw": 2.2,
+"raw": 2.1,
 "check": false,
 "tier": "pass",
-"stretch": 0.87
+"stretch": 0.85
 },
 "espn_id": "401874295",
 "teams": {
