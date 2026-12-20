@@ -92,7 +92,9 @@
       "away": "Boise State Broncos",
       "model": {
         "home_win_prob": 0.895454963024998,
-        "away_win_prob": 0.10454503697500195
+        "away_win_prob": 0.10454503697500195,
+        "market_home_prob": 0.8720930232558138,
+        "disagreement": 2.3
       },
       "line_note": [
         "Spread: Texas Longhorns -18.5 · Total 51.5",
@@ -106,46 +108,46 @@
           "id": "68",
           "name": "Boise State Broncos",
           "color": "0033a0",
-          "rank": null,
-          "record": "11-2",
-          "games": 13,
+          "rank": 12,
+          "record": "11-3",
+          "games": 14,
           "fpi": 36,
           "power_rank": 36,
           "rank_label": "FPI",
           "stats": {
             "ats": [
               5,
-              8,
+              9,
               0
             ],
-            "pts": 38.0,
-            "opp": 25.77,
-            "giv": 0.85,
-            "tak": 1.0,
-            "ypp": 6.8
+            "pts": 36.57,
+            "opp": 27.07,
+            "giv": 0.86,
+            "tak": 1.07,
+            "ypp": 6.6
           }
         },
         "home": {
           "id": "251",
           "name": "Texas Longhorns",
           "color": "af5c37",
-          "rank": 3,
-          "record": "10-3",
-          "games": 13,
+          "rank": 5,
+          "record": "11-3",
+          "games": 14,
           "fpi": 4,
           "power_rank": 4,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              6,
+              7,
               7,
               0
             ],
-            "pts": 29.23,
-            "opp": 17.0,
-            "giv": 1.54,
-            "tak": 1.38,
-            "ypp": 5.3
+            "pts": 30.29,
+            "opp": 17.07,
+            "giv": 1.57,
+            "tak": 1.36,
+            "ypp": 5.4
           }
         }
       },
@@ -153,11 +155,11 @@
         "side": "away",
         "team": "Boise State Broncos",
         "line": 18.5,
-        "cover": 0.5954,
-        "gap": 4.0,
-        "raw": 8.1,
+        "cover": 0.585,
+        "gap": 3.6,
+        "raw": 7.2,
         "check": false,
-        "tier": "best",
+        "tier": "lean",
         "stretch": 1.04
       }
     },
@@ -953,10 +955,10 @@
         "away_win_prob": 0.4593499896192046
       },
       "line_note": [
-        "Spread: Wyoming Cowboys -2.5 · Total 45.5",
+        "Spread: Wyoming Cowboys -1.5 · Total 45.5",
         "FPI line: Tulane Green Wave -1.4"
       ],
-      "spread_home": 2.5,
+      "spread_home": 1.5,
       "fpi_margin": 1.4290000000000003,
       "total": 45.5,
       "team_stats": {
@@ -1010,10 +1012,10 @@
       "ats": {
         "side": "home",
         "team": "Tulane Green Wave",
-        "line": 2.5,
-        "cover": 0.5236,
-        "gap": 0.8,
-        "raw": 1.7,
+        "line": 1.5,
+        "cover": 0.5098,
+        "gap": 0.3,
+        "raw": 0.7,
         "check": false,
         "tier": "pass",
         "stretch": 1.04
@@ -1099,13 +1101,13 @@
     }
   ],
   "summary": {
-    "graded": 220,
-    "pending": 13,
-    "brier": 0.1904,
+    "graded": 221,
+    "pending": 12,
+    "brier": 0.1896,
     "market_brier": null,
     "fpi_ats": [
       56,
-      50,
+      51,
       3
     ],
     "ats_tiers": {
@@ -1121,7 +1123,7 @@
       ],
       "check": [
         0,
-        1,
+        2,
         0
       ],
       "pass": [
@@ -4309,7 +4311,9 @@
       "spread_home": -20.5,
       "fpi_margin": 17.866,
       "ats_side": "away",
-      "ats_tier": "check"
+      "ats_tier": "check",
+      "home_won": true,
+      "fpi_ats": "L"
     },
     {
       "event_id": "401874298",
