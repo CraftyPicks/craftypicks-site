@@ -1,0 +1,211 @@
+{
+"date": "2026-12-28",
+"games": [
+{
+"event_id": "401874423",
+"league": "ncaaf",
+"commence_time": "2026-12-28T19:00Z",
+"date": "2026-12-28",
+"home": "Virginia Tech Hokies",
+"away": "Army Black Knights",
+"model": {
+"home_win_prob": 0.6014933217392233,
+"away_win_prob": 0.3985066782607767
+},
+"line_note": [
+"Spread: Virginia Tech Hokies -2.5 \u00b7 Total 49.5",
+"FPI line: Virginia Tech Hokies -3.6"
+],
+"spread_home": -2.5,
+"fpi_margin": 3.601,
+"total": 49.5,
+"team_stats": {
+"away": {
+"id": "349",
+"name": "Army Black Knights",
+"color": "000000",
+"rank": null,
+"record": "7-5",
+"games": 12,
+"fpi": 80,
+"power_rank": 80,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+5,
+6,
+1
+],
+"pts": 29.83,
+"opp": 23.25,
+"giv": 0.5,
+"tak": 0.83,
+"ypp": 6.0
+}
+},
+"home": {
+"id": "259",
+"name": "Virginia Tech Hokies",
+"color": "6a2c3e",
+"rank": null,
+"record": "6-6",
+"games": 12,
+"fpi": 66,
+"power_rank": 66,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+6,
+6,
+0
+],
+"pts": 30.25,
+"opp": 26.67,
+"giv": 1.5,
+"tak": 0.75,
+"ypp": 5.6
+}
+}
+},
+"ats": {
+"side": "away",
+"team": "Army Black Knights",
+"line": 2.5,
+"cover": 0.525,
+"gap": 0.9,
+"raw": 1.8,
+"check": false,
+"tier": "pass",
+"stretch": 0.8
+},
+"espn_id": "401874423",
+"teams": {
+"home": {
+"id": "259",
+"color": "6a2c3e",
+"abbr": "VT",
+"school": "Virginia Tech",
+"short_": "Virginia Tech"
+},
+"away": {
+"id": "349",
+"color": "000000",
+"abbr": "ARMY",
+"school": "Army",
+"short_": "Army"
+}
+},
+"sys_neutral": true,
+"sys_ranks": [
+66,
+80
+]
+},
+{
+"event_id": "401915453",
+"league": "ncaaf",
+"commence_time": "2026-12-28T22:00Z",
+"date": "2026-12-28",
+"home": "Arizona Wildcats",
+"away": "Duke Blue Devils",
+"model": {
+"home_win_prob": 0.5784774681347632,
+"away_win_prob": 0.4215225318652368
+},
+"line_note": [
+"Spread: Arizona Wildcats -5.5 \u00b7 Total 51.5",
+"FPI line: Arizona Wildcats -2.8"
+],
+"spread_home": -5.5,
+"fpi_margin": 2.7720000000000002,
+"total": 51.5,
+"team_stats": {
+"away": {
+"id": "150",
+"name": "Duke Blue Devils",
+"color": "00539b",
+"rank": null,
+"record": "7-5",
+"games": 12,
+"fpi": 30,
+"power_rank": 30,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+8,
+4,
+0
+],
+"pts": 28.25,
+"opp": 17.0,
+"giv": 0.75,
+"tak": 1.0,
+"ypp": 5.9
+}
+},
+"home": {
+"id": "12",
+"name": "Arizona Wildcats",
+"color": "cc0033",
+"rank": 16,
+"record": "9-3",
+"games": 12,
+"fpi": 21,
+"power_rank": 21,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+5,
+7,
+0
+],
+"pts": 35.33,
+"opp": 22.33,
+"giv": 1.0,
+"tak": 1.25,
+"ypp": 6.4
+}
+}
+},
+"ats": {
+"side": "away",
+"team": "Duke Blue Devils",
+"line": 5.5,
+"cover": 0.5523,
+"gap": 1.9,
+"raw": 3.9,
+"check": false,
+"tier": "pass",
+"stretch": 0.8
+},
+"espn_id": "401915453",
+"teams": {
+"home": {
+"id": "12",
+"color": "cc0033",
+"abbr": "ARIZ",
+"school": "Arizona",
+"short_": "Arizona"
+},
+"away": {
+"id": "150",
+"color": "00539b",
+"abbr": "DUKE",
+"school": "Duke",
+"short_": "Duke"
+}
+},
+"sys_neutral": true,
+"sys_ranks": [
+21,
+30
+],
+"system": {
+"side": "away",
+"reasons": [
+"defense"
+]
+}
+}
+]
+}
