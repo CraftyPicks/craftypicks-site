@@ -12,7 +12,9 @@
       "away": "Delaware Blue Hens",
       "model": {
         "home_win_prob": 0.539827837277029,
-        "away_win_prob": 0.460172162722971
+        "away_win_prob": 0.460172162722971,
+        "market_home_prob": 0.3630958183058778,
+        "disagreement": 17.7
       },
       "line_note": [
         "Spread: Delaware Blue Hens -2.5 · Total 57.5",
@@ -27,22 +29,22 @@
           "name": "Delaware Blue Hens",
           "color": "00539f",
           "rank": null,
-          "record": "6-6",
-          "games": 12,
+          "record": "6-7",
+          "games": 13,
           "fpi": 103,
           "power_rank": 103,
           "rank_label": "FPI",
           "stats": {
             "ats": [
               7,
-              5,
+              6,
               0
             ],
-            "pts": 29.42,
+            "pts": 27.85,
             "opp": 28.0,
-            "giv": 1.17,
-            "tak": 1.5,
-            "ypp": 6.1
+            "giv": 1.31,
+            "tak": 1.46,
+            "ypp": 6.0
           }
         },
         "home": {
@@ -50,22 +52,22 @@
           "name": "Miami (OH) RedHawks",
           "color": "c41230",
           "rank": null,
-          "record": "8-4",
-          "games": 12,
+          "record": "9-4",
+          "games": 13,
           "fpi": 98,
           "power_rank": 98,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              7,
+              8,
               5,
               0
             ],
-            "pts": 27.42,
-            "opp": 23.67,
-            "giv": 0.67,
-            "tak": 1.25,
-            "ypp": 6.1
+            "pts": 27.46,
+            "opp": 22.54,
+            "giv": 0.69,
+            "tak": 1.38,
+            "ypp": 6.2
           }
         }
       },
@@ -73,11 +75,11 @@
         "side": "home",
         "team": "Miami (OH) RedHawks",
         "line": 2.5,
-        "cover": 0.5512,
-        "gap": 1.9,
-        "raw": 3.7,
+        "cover": 0.5594,
+        "gap": 2.1,
+        "raw": 4.3,
         "check": false,
-        "tier": "pass",
+        "tier": "lean",
         "stretch": 0.8
       }
     },
@@ -249,12 +251,12 @@
         "away_win_prob": 0.5230687895255339
       },
       "line_note": [
-        "Spread: Louisiana Ragin' Cajuns -3 · Total 48.5",
+        "Spread: Louisiana Ragin' Cajuns -3 · Total 49.5",
         "FPI line: Louisiana Ragin' Cajuns -0.8"
       ],
       "spread_home": 3.0,
       "fpi_margin": -0.81,
-      "total": 48.5,
+      "total": 49.5,
       "team_stats": {
         "away": {
           "id": "309",
@@ -1242,12 +1244,12 @@
     }
   ],
   "summary": {
-    "graded": 224,
-    "pending": 16,
-    "brier": 0.1885,
+    "graded": 225,
+    "pending": 15,
+    "brier": 0.1887,
     "market_brier": null,
     "fpi_ats": [
-      57,
+      58,
       53,
       3
     ],
@@ -1258,7 +1260,7 @@
         0
       ],
       "lean": [
-        4,
+        5,
         3,
         1
       ],
@@ -4508,7 +4510,9 @@
       "spread_home": 3.0,
       "fpi_margin": 1.2390000000000008,
       "ats_side": "home",
-      "ats_tier": "lean"
+      "ats_tier": "lean",
+      "home_won": true,
+      "fpi_ats": "W"
     },
     {
       "event_id": "401874410",
