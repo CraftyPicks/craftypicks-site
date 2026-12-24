@@ -92,7 +92,9 @@
       "away": "UTSA Roadrunners",
       "model": {
         "home_win_prob": 0.510912559755641,
-        "away_win_prob": 0.489087440244359
+        "away_win_prob": 0.489087440244359,
+        "market_home_prob": 0.7508125677139762,
+        "disagreement": -24.0
       },
       "line_note": [
         "Spread: Air Force Falcons -9.5 · Total 53.5",
@@ -107,22 +109,22 @@
           "name": "UTSA Roadrunners",
           "color": "0c2340",
           "rank": null,
-          "record": "11-2",
-          "games": 13,
+          "record": "11-3",
+          "games": 14,
           "fpi": 76,
           "power_rank": 76,
           "rank_label": "FPI",
           "stats": {
             "ats": [
               7,
-              6,
+              7,
               0
             ],
-            "pts": 32.15,
-            "opp": 27.77,
-            "giv": 1.15,
-            "tak": 1.38,
-            "ypp": 5.9
+            "pts": 30.36,
+            "opp": 28.0,
+            "giv": 1.21,
+            "tak": 1.29,
+            "ypp": 5.8
           }
         },
         "home": {
@@ -130,22 +132,22 @@
           "name": "Air Force Falcons",
           "color": "003594",
           "rank": null,
-          "record": "9-3",
-          "games": 12,
+          "record": "10-3",
+          "games": 13,
           "fpi": 74,
           "power_rank": 74,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              8,
+              9,
               4,
               0
             ],
-            "pts": 29.42,
-            "opp": 20.08,
-            "giv": 0.83,
-            "tak": 0.92,
-            "ypp": 5.7
+            "pts": 29.54,
+            "opp": 19.08,
+            "giv": 0.77,
+            "tak": 1.0,
+            "ypp": 5.8
           }
         }
       },
@@ -153,11 +155,11 @@
         "side": "away",
         "team": "UTSA Roadrunners",
         "line": 9.5,
-        "cover": 0.6036,
-        "gap": 4.0,
-        "raw": 8.1,
+        "cover": 0.5935,
+        "gap": 3.6,
+        "raw": 7.3,
         "check": false,
-        "tier": "best",
+        "tier": "lean",
         "stretch": 0.7
       }
     },
@@ -1255,13 +1257,13 @@
     }
   ],
   "summary": {
-    "graded": 228,
-    "pending": 15,
-    "brier": 0.1881,
+    "graded": 229,
+    "pending": 14,
+    "brier": 0.1883,
     "market_brier": null,
     "fpi_ats": [
       58,
-      56,
+      57,
       3
     ],
     "ats_tiers": {
@@ -1272,7 +1274,7 @@
       ],
       "lean": [
         5,
-        3,
+        4,
         1
       ],
       "check": [
@@ -4577,7 +4579,9 @@
       "spread_home": -8.5,
       "fpi_margin": 0.33599999999999985,
       "ats_side": "away",
-      "ats_tier": "lean"
+      "ats_tier": "lean",
+      "home_won": true,
+      "fpi_ats": "L"
     },
     {
       "event_id": "401915245",
