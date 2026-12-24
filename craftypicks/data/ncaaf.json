@@ -12,7 +12,9 @@
       "away": "Wyoming Cowboys",
       "model": {
         "home_win_prob": 0.5316541281433844,
-        "away_win_prob": 0.4683458718566156
+        "away_win_prob": 0.4683458718566156,
+        "market_home_prob": 0.4739134147382802,
+        "disagreement": 5.8
       },
       "line_note": [
         "Spread: Wyoming Cowboys -1.5 · Total 45.5",
@@ -27,21 +29,21 @@
           "name": "Wyoming Cowboys",
           "color": "492f24",
           "rank": null,
-          "record": "7-5",
-          "games": 12,
+          "record": "8-5",
+          "games": 13,
           "fpi": 106,
           "power_rank": 106,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              7,
+              8,
               5,
               0
             ],
-            "pts": 20.92,
-            "opp": 20.92,
-            "giv": 1.42,
-            "tak": 1.17,
+            "pts": 21.92,
+            "opp": 21.31,
+            "giv": 1.31,
+            "tak": 1.15,
             "ypp": 5.7
           }
         },
@@ -50,21 +52,21 @@
           "name": "Tulane Green Wave",
           "color": "006747",
           "rank": null,
-          "record": "6-6",
-          "games": 12,
+          "record": "6-7",
+          "games": 13,
           "fpi": 102,
           "power_rank": 102,
           "rank_label": "FPI",
           "stats": {
             "ats": [
               5,
-              7,
+              8,
               0
             ],
-            "pts": 21.83,
-            "opp": 28.17,
-            "giv": 1.83,
-            "tak": 1.17,
+            "pts": 22.15,
+            "opp": 28.62,
+            "giv": 1.77,
+            "tak": 1.08,
             "ypp": 5.5
           }
         }
@@ -73,9 +75,9 @@
         "side": "home",
         "team": "Tulane Green Wave",
         "line": 1.5,
-        "cover": 0.5042,
+        "cover": 0.5014,
         "gap": 0.1,
-        "raw": 0.3,
+        "raw": 0.1,
         "check": false,
         "tier": "pass",
         "stretch": 0.7
@@ -93,10 +95,10 @@
         "away_win_prob": 0.4143268486041264
       },
       "line_note": [
-        "Spread: UNLV Rebels -5.5 · Total 50.5",
+        "Spread: UNLV Rebels -7 · Total 50.5",
         "FPI line: UNLV Rebels -3.0"
       ],
-      "spread_home": -5.5,
+      "spread_home": -7.0,
       "fpi_margin": 3.0300000000000002,
       "total": 50.5,
       "team_stats": {
@@ -150,12 +152,12 @@
       "ats": {
         "side": "away",
         "team": "San Diego State Aztecs",
-        "line": 5.5,
-        "cover": 0.5336,
-        "gap": 1.2,
-        "raw": 2.5,
+        "line": 7.0,
+        "cover": 0.5529,
+        "gap": 2.0,
+        "raw": 4.0,
         "check": false,
-        "tier": "pass",
+        "tier": "lean",
         "stretch": 0.7
       }
     },
@@ -249,12 +251,12 @@
         "away_win_prob": 0.5795390056751288
       },
       "line_note": [
-        "Spread: James Madison Dukes -5.5 · Total 51.5",
+        "Spread: James Madison Dukes -5.5 · Total 50.5",
         "FPI line: James Madison Dukes -2.8"
       ],
       "spread_home": 5.5,
       "fpi_margin": -2.81,
-      "total": 51.5,
+      "total": 50.5,
       "team_stats": {
         "away": {
           "id": "256",
@@ -327,10 +329,10 @@
         "away_win_prob": 0.4247385253961349
       },
       "line_note": [
-        "Spread: North Carolina Tar Heels -6.5 · Total 47.5",
+        "Spread: North Carolina Tar Heels -7 · Total 47.5",
         "FPI line: North Carolina Tar Heels -2.7"
       ],
-      "spread_home": -6.5,
+      "spread_home": -7.0,
       "fpi_margin": 2.657000000000001,
       "total": 47.5,
       "team_stats": {
@@ -384,10 +386,10 @@
       "ats": {
         "side": "away",
         "team": "Illinois Fighting Illini",
-        "line": 6.5,
-        "cover": 0.5623,
-        "gap": 2.4,
-        "raw": 4.7,
+        "line": 7.0,
+        "cover": 0.5686,
+        "gap": 2.6,
+        "raw": 5.2,
         "check": false,
         "tier": "lean",
         "stretch": 0.7
@@ -1175,13 +1177,13 @@
     }
   ],
   "summary": {
-    "graded": 231,
-    "pending": 15,
-    "brier": 0.1899,
+    "graded": 232,
+    "pending": 14,
+    "brier": 0.1903,
     "market_brier": null,
     "fpi_ats": [
       59,
-      58,
+      59,
       3
     ],
     "ats_tiers": {
@@ -1202,7 +1204,7 @@
       ],
       "pass": [
         20,
-        17,
+        18,
         0
       ]
     }
@@ -4539,7 +4541,9 @@
       "spread_home": 2.5,
       "fpi_margin": 1.6310000000000002,
       "ats_side": "home",
-      "ats_tier": "pass"
+      "ats_tier": "pass",
+      "home_won": false,
+      "fpi_ats": "L"
     },
     {
       "event_id": "401874416",
