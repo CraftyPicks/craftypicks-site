@@ -10,7 +10,9 @@
 "away": "Virginia Cavaliers",
 "model": {
 "home_win_prob": 0.6570774610565743,
-"away_win_prob": 0.3429225389434257
+"away_win_prob": 0.3429225389434257,
+"market_home_prob": 0.4782608695652174,
+"disagreement": 17.9
 },
 "line_note": [
 "Spread: Northwestern Wildcats -2.5 \u00b7 Total 42.5",
@@ -25,21 +27,21 @@
 "name": "Virginia Cavaliers",
 "color": "232d4b",
 "rank": null,
-"record": "7-5",
-"games": 12,
+"record": "7-6",
+"games": 13,
 "fpi": 42,
 "power_rank": 42,
 "rank_label": "FPI",
 "stats": {
 "ats": [
 6,
-5,
+6,
 1
 ],
-"pts": 28.92,
-"opp": 21.0,
-"giv": 0.5,
-"tak": 1.42,
+"pts": 27.77,
+"opp": 20.92,
+"giv": 0.62,
+"tak": 1.31,
 "ypp": 5.5
 }
 },
@@ -48,22 +50,22 @@
 "name": "Northwestern Wildcats",
 "color": "492f92",
 "rank": null,
-"record": "7-5",
-"games": 12,
+"record": "8-5",
+"games": 13,
 "fpi": 24,
 "power_rank": 24,
 "rank_label": "FPI",
 "stats": {
 "ats": [
-7,
+8,
 5,
 0
 ],
-"pts": 28.83,
-"opp": 19.92,
-"giv": 0.5,
-"tak": 1.83,
-"ypp": 6.2
+"pts": 28.15,
+"opp": 19.46,
+"giv": 0.46,
+"tak": 1.85,
+"ypp": 6.1
 }
 }
 },
@@ -71,12 +73,12 @@
 "side": "home",
 "team": "Northwestern Wildcats",
 "line": -2.5,
-"cover": 0.5042,
-"gap": 0.1,
-"raw": 0.3,
+"cover": 0.5069,
+"gap": 0.2,
+"raw": 0.5,
 "check": false,
 "tier": "pass",
-"stretch": 0.89
+"stretch": 0.88
 },
 "espn_id": "401874417",
 "teams": {
@@ -110,7 +112,9 @@
 "away": "James Madison Dukes",
 "model": {
 "home_win_prob": 0.42300404872891384,
-"away_win_prob": 0.5769959512710862
+"away_win_prob": 0.5769959512710862,
+"market_home_prob": 0.22316684378320936,
+"disagreement": 20.0
 },
 "line_note": [
 "Spread: James Madison Dukes -10.5 \u00b7 Total 48.5",
@@ -125,21 +129,21 @@
 "name": "James Madison Dukes",
 "color": "450084",
 "rank": null,
-"record": "9-3",
-"games": 12,
+"record": "10-3",
+"games": 13,
 "fpi": 48,
 "power_rank": 48,
 "rank_label": "FPI",
 "stats": {
 "ats": [
-8,
+9,
 4,
 0
 ],
-"pts": 41.17,
-"opp": 20.75,
-"giv": 1.0,
-"tak": 1.25,
+"pts": 40.38,
+"opp": 20.46,
+"giv": 1.15,
+"tak": 1.23,
 "ypp": 6.5
 }
 },
@@ -148,22 +152,22 @@
 "name": "Pittsburgh Panthers",
 "color": "003594",
 "rank": null,
-"record": "6-6",
-"games": 12,
+"record": "6-7",
+"games": 13,
 "fpi": 56,
 "power_rank": 56,
 "rank_label": "FPI",
 "stats": {
 "ats": [
 5,
-7,
+8,
 0
 ],
-"pts": 27.0,
-"opp": 23.08,
-"giv": 1.67,
-"tak": 1.5,
-"ypp": 5.8
+"pts": 26.23,
+"opp": 23.69,
+"giv": 1.62,
+"tak": 1.62,
+"ypp": 5.7
 }
 }
 },
@@ -171,12 +175,12 @@
 "side": "home",
 "team": "Pittsburgh Panthers",
 "line": 10.5,
-"cover": 0.5663,
-"gap": 2.6,
-"raw": 5.2,
+"cover": 0.5638,
+"gap": 2.5,
+"raw": 5.0,
 "check": false,
 "tier": "lean",
-"stretch": 0.89
+"stretch": 0.88
 },
 "espn_id": "401874418",
 "teams": {
@@ -282,7 +286,7 @@
 "raw": 6.5,
 "check": false,
 "tier": "lean",
-"stretch": 0.89
+"stretch": 0.88
 },
 "espn_id": "401874419",
 "teams": {
@@ -382,7 +386,7 @@
 "raw": 8.4,
 "check": false,
 "tier": "best",
-"stretch": 0.89
+"stretch": 0.88
 },
 "espn_id": "401874420",
 "teams": {
@@ -425,10 +429,10 @@
 "away_win_prob": 0.42359136739724146
 },
 "line_note": [
-"Spread: UCF Knights -3.5 \u00b7 Total 41.5",
+"Spread: UCF Knights -3 \u00b7 Total 41.5",
 "FPI line: UCF Knights -2.7"
 ],
-"spread_home": -3.5,
+"spread_home": -3.0,
 "fpi_margin": 2.698,
 "total": 41.5,
 "team_stats": {
@@ -482,13 +486,13 @@
 "ats": {
 "side": "away",
 "team": "Minnesota Golden Gophers",
-"line": 3.5,
-"cover": 0.5137,
-"gap": 0.5,
-"raw": 1.0,
+"line": 3.0,
+"cover": 0.5083,
+"gap": 0.3,
+"raw": 0.6,
 "check": false,
 "tier": "pass",
-"stretch": 0.89
+"stretch": 0.88
 },
 "espn_id": "401874422",
 "teams": {

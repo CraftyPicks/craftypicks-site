@@ -12,7 +12,9 @@
       "away": "Virginia Cavaliers",
       "model": {
         "home_win_prob": 0.6570774610565743,
-        "away_win_prob": 0.3429225389434257
+        "away_win_prob": 0.3429225389434257,
+        "market_home_prob": 0.4782608695652174,
+        "disagreement": 17.9
       },
       "line_note": [
         "Spread: Northwestern Wildcats -2.5 · Total 42.5",
@@ -27,21 +29,21 @@
           "name": "Virginia Cavaliers",
           "color": "232d4b",
           "rank": null,
-          "record": "7-5",
-          "games": 12,
+          "record": "7-6",
+          "games": 13,
           "fpi": 42,
           "power_rank": 42,
           "rank_label": "FPI",
           "stats": {
             "ats": [
               6,
-              5,
+              6,
               1
             ],
-            "pts": 28.92,
-            "opp": 21.0,
-            "giv": 0.5,
-            "tak": 1.42,
+            "pts": 27.77,
+            "opp": 20.92,
+            "giv": 0.62,
+            "tak": 1.31,
             "ypp": 5.5
           }
         },
@@ -50,22 +52,22 @@
           "name": "Northwestern Wildcats",
           "color": "492f92",
           "rank": null,
-          "record": "7-5",
-          "games": 12,
+          "record": "8-5",
+          "games": 13,
           "fpi": 24,
           "power_rank": 24,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              7,
+              8,
               5,
               0
             ],
-            "pts": 28.83,
-            "opp": 19.92,
-            "giv": 0.5,
-            "tak": 1.83,
-            "ypp": 6.2
+            "pts": 28.15,
+            "opp": 19.46,
+            "giv": 0.46,
+            "tak": 1.85,
+            "ypp": 6.1
           }
         }
       },
@@ -73,12 +75,12 @@
         "side": "home",
         "team": "Northwestern Wildcats",
         "line": -2.5,
-        "cover": 0.5042,
-        "gap": 0.1,
-        "raw": 0.3,
+        "cover": 0.5069,
+        "gap": 0.2,
+        "raw": 0.5,
         "check": false,
         "tier": "pass",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -90,7 +92,9 @@
       "away": "James Madison Dukes",
       "model": {
         "home_win_prob": 0.42300404872891384,
-        "away_win_prob": 0.5769959512710862
+        "away_win_prob": 0.5769959512710862,
+        "market_home_prob": 0.22316684378320936,
+        "disagreement": 20.0
       },
       "line_note": [
         "Spread: James Madison Dukes -10.5 · Total 48.5",
@@ -105,21 +109,21 @@
           "name": "James Madison Dukes",
           "color": "450084",
           "rank": null,
-          "record": "9-3",
-          "games": 12,
+          "record": "10-3",
+          "games": 13,
           "fpi": 48,
           "power_rank": 48,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              8,
+              9,
               4,
               0
             ],
-            "pts": 41.17,
-            "opp": 20.75,
-            "giv": 1.0,
-            "tak": 1.25,
+            "pts": 40.38,
+            "opp": 20.46,
+            "giv": 1.15,
+            "tak": 1.23,
             "ypp": 6.5
           }
         },
@@ -128,22 +132,22 @@
           "name": "Pittsburgh Panthers",
           "color": "003594",
           "rank": null,
-          "record": "6-6",
-          "games": 12,
+          "record": "6-7",
+          "games": 13,
           "fpi": 56,
           "power_rank": 56,
           "rank_label": "FPI",
           "stats": {
             "ats": [
               5,
-              7,
+              8,
               0
             ],
-            "pts": 27.0,
-            "opp": 23.08,
-            "giv": 1.67,
-            "tak": 1.5,
-            "ypp": 5.8
+            "pts": 26.23,
+            "opp": 23.69,
+            "giv": 1.62,
+            "tak": 1.62,
+            "ypp": 5.7
           }
         }
       },
@@ -151,12 +155,12 @@
         "side": "home",
         "team": "Pittsburgh Panthers",
         "line": 10.5,
-        "cover": 0.5663,
-        "gap": 2.6,
-        "raw": 5.2,
+        "cover": 0.5638,
+        "gap": 2.5,
+        "raw": 5.0,
         "check": false,
         "tier": "lean",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -234,7 +238,7 @@
         "raw": 6.5,
         "check": false,
         "tier": "lean",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -312,7 +316,7 @@
         "raw": 8.4,
         "check": false,
         "tier": "best",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -327,10 +331,10 @@
         "away_win_prob": 0.42359136739724146
       },
       "line_note": [
-        "Spread: UCF Knights -3.5 · Total 41.5",
+        "Spread: UCF Knights -3 · Total 41.5",
         "FPI line: UCF Knights -2.7"
       ],
-      "spread_home": -3.5,
+      "spread_home": -3.0,
       "fpi_margin": 2.698,
       "total": 41.5,
       "team_stats": {
@@ -384,13 +388,13 @@
       "ats": {
         "side": "away",
         "team": "Minnesota Golden Gophers",
-        "line": 3.5,
-        "cover": 0.5137,
-        "gap": 0.5,
-        "raw": 1.0,
+        "line": 3.0,
+        "cover": 0.5083,
+        "gap": 0.3,
+        "raw": 0.6,
         "check": false,
         "tier": "pass",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -468,7 +472,7 @@
         "raw": 0.6,
         "check": false,
         "tier": "pass",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -546,7 +550,7 @@
         "raw": 4.9,
         "check": false,
         "tier": "lean",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -619,12 +623,12 @@
         "side": "away",
         "team": "East Carolina Pirates",
         "line": 15.5,
-        "cover": 0.5885,
-        "gap": 3.6,
-        "raw": 7.3,
+        "cover": 0.5897,
+        "gap": 3.7,
+        "raw": 7.4,
         "check": false,
         "tier": "lean",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -702,7 +706,7 @@
         "raw": 7.1,
         "check": false,
         "tier": "lean",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -717,12 +721,12 @@
         "away_win_prob": 0.2776911080249499
       },
       "line_note": [
-        "Spread: Oregon Ducks -3 · Total 57.5",
+        "Spread: Oregon Ducks -3 · Total 59.5",
         "FPI line: Oregon Ducks -8.3"
       ],
       "spread_home": -3.0,
       "fpi_margin": 8.256,
-      "total": 57.5,
+      "total": 59.5,
       "team_stats": {
         "away": {
           "id": "248",
@@ -780,7 +784,7 @@
         "raw": 1.5,
         "check": false,
         "tier": "pass",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -853,12 +857,12 @@
         "side": "away",
         "team": "Louisville Cardinals",
         "line": 7.5,
-        "cover": 0.6469,
+        "cover": 0.6456,
         "gap": 5.7,
-        "raw": 11.4,
+        "raw": 11.3,
         "check": false,
         "tier": "best",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -936,7 +940,7 @@
         "raw": 6.3,
         "check": false,
         "tier": "lean",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -1009,12 +1013,12 @@
         "side": "away",
         "team": "Miami Hurricanes",
         "line": -1.5,
-        "cover": 0.5098,
+        "cover": 0.5084,
         "gap": 0.3,
-        "raw": 0.7,
+        "raw": 0.6,
         "check": false,
         "tier": "pass",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -1029,12 +1033,12 @@
         "away_win_prob": 0.4894007809537425
       },
       "line_note": [
-        "Spread: Florida Gators -3 · Total 46.5",
+        "Spread: Florida Gators -3 · Total 47.5",
         "FPI line: Nebraska Cornhuskers -0.4"
       ],
       "spread_home": 3.0,
       "fpi_margin": 0.3719999999999999,
-      "total": 46.5,
+      "total": 47.5,
       "team_stats": {
         "away": {
           "id": "57",
@@ -1092,7 +1096,7 @@
         "raw": 4.4,
         "check": false,
         "tier": "lean",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -1170,7 +1174,7 @@
         "raw": 3.6,
         "check": false,
         "tier": "pass",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -1185,12 +1189,12 @@
         "away_win_prob": 0.43166261025258723
       },
       "line_note": [
-        "Spread: USC Trojans -1.5 · Total 62.5",
+        "Spread: USC Trojans -1.5 · Total 63.5",
         "FPI line: Ole Miss Rebels -2.4"
       ],
       "spread_home": 1.5,
       "fpi_margin": 2.41,
-      "total": 62.5,
+      "total": 63.5,
       "team_stats": {
         "away": {
           "id": "30",
@@ -1248,7 +1252,7 @@
         "raw": 3.0,
         "check": false,
         "tier": "pass",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -1321,12 +1325,12 @@
         "side": "away",
         "team": "Baylor Bears",
         "line": 3.0,
-        "cover": 0.5358,
-        "gap": 1.3,
-        "raw": 2.6,
+        "cover": 0.5372,
+        "gap": 1.4,
+        "raw": 2.7,
         "check": false,
         "tier": "pass",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -1399,12 +1403,12 @@
         "side": "away",
         "team": "Iowa Hawkeyes",
         "line": 10.0,
-        "cover": 0.5347,
+        "cover": 0.536,
         "gap": 1.4,
-        "raw": 2.7,
+        "raw": 2.8,
         "check": false,
         "tier": "pass",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -1482,7 +1486,7 @@
         "raw": 7.6,
         "check": false,
         "tier": "lean",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     },
     {
@@ -1560,18 +1564,18 @@
         "raw": 4.7,
         "check": false,
         "tier": "lean",
-        "stretch": 0.89
+        "stretch": 0.88
       }
     }
   ],
   "summary": {
-    "graded": 233,
-    "pending": 20,
-    "brier": 0.1903,
+    "graded": 235,
+    "pending": 18,
+    "brier": 0.1899,
     "market_brier": null,
     "fpi_ats": [
+      61,
       60,
-      59,
       3
     ],
     "ats_tiers": {
@@ -1591,7 +1595,7 @@
         0
       ],
       "pass": [
-        21,
+        22,
         18,
         0
       ]
@@ -4957,7 +4961,9 @@
       "spread_home": -2.5,
       "fpi_margin": 5.6290000000000004,
       "ats_side": "home",
-      "ats_tier": "pass"
+      "ats_tier": "pass",
+      "home_won": true,
+      "fpi_ats": "W"
     },
     {
       "event_id": "401874418",
@@ -4967,7 +4973,9 @@
       "p_home": 0.4234515141699329,
       "mkt_home": null,
       "spread_home": 5.5,
-      "fpi_margin": -2.7030000000000003
+      "fpi_margin": -2.7030000000000003,
+      "home_won": false,
+      "fpi_ats": "L"
     },
     {
       "event_id": "401874419",
