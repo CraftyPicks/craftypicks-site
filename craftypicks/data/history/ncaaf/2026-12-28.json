@@ -9,16 +9,16 @@
 "home": "Virginia Tech Hokies",
 "away": "Army Black Knights",
 "model": {
-"home_win_prob": 0.6052379211475,
-"away_win_prob": 0.39476207885250003
+"home_win_prob": 0.6019894755379306,
+"away_win_prob": 0.3980105244620694
 },
 "line_note": [
-"Spread: Virginia Tech Hokies -1.5 \u00b7 Total 45.5",
-"FPI line: Virginia Tech Hokies -3.7"
+"Spread: Army Black Knights -2.5 \u00b7 Total 44.5",
+"FPI line: Virginia Tech Hokies -3.6"
 ],
-"spread_home": -1.5,
-"fpi_margin": 3.737,
-"total": 45.5,
+"spread_home": 2.5,
+"fpi_margin": 3.6189999999999998,
+"total": 44.5,
 "team_stats": {
 "away": {
 "id": "349",
@@ -68,15 +68,15 @@
 }
 },
 "ats": {
-"side": "away",
-"team": "Army Black Knights",
-"line": 1.5,
-"cover": 0.5084,
-"gap": 0.3,
-"raw": 0.6,
+"side": "home",
+"team": "Virginia Tech Hokies",
+"line": 2.5,
+"cover": 0.5429,
+"gap": 1.6,
+"raw": 3.1,
 "check": false,
 "tier": "pass",
-"stretch": 0.88
+"stretch": 0.75
 },
 "espn_id": "401874423",
 "teams": {
@@ -99,7 +99,13 @@
 "sys_ranks": [
 63,
 80
+],
+"system": {
+"side": "home",
+"reasons": [
+"defense"
 ]
+}
 },
 {
 "event_id": "401915453",
@@ -109,15 +115,15 @@
 "home": "Arizona Wildcats",
 "away": "Duke Blue Devils",
 "model": {
-"home_win_prob": 0.5727410996125458,
-"away_win_prob": 0.4272589003874542
+"home_win_prob": 0.5766603614696931,
+"away_win_prob": 0.42333963853030687
 },
 "line_note": [
-"Spread: Arizona Wildcats -6.5 \u00b7 Total 51.5",
-"FPI line: Arizona Wildcats -2.6"
+"Spread: Arizona Wildcats -7 \u00b7 Total 51.5",
+"FPI line: Arizona Wildcats -2.7"
 ],
-"spread_home": -6.5,
-"fpi_margin": 2.567,
+"spread_home": -7.0,
+"fpi_margin": 2.7070000000000007,
 "total": 51.5,
 "team_stats": {
 "away": {
@@ -170,13 +176,13 @@
 "ats": {
 "side": "away",
 "team": "Duke Blue Devils",
-"line": 6.5,
-"cover": 0.565,
-"gap": 2.5,
-"raw": 4.9,
+"line": 7.0,
+"cover": 0.5725,
+"gap": 2.8,
+"raw": 5.5,
 "check": false,
 "tier": "lean",
-"stretch": 0.88
+"stretch": 0.75
 },
 "espn_id": "401915453",
 "teams": {

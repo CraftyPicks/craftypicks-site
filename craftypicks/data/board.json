@@ -1,39 +1,144 @@
 {
- "generated_at": "2026-12-26T12:59:34-05:00",
- "date": "2026-12-26",
+ "generated_at": "2026-12-27T13:26:03-05:00",
+ "date": "2026-12-27",
  "leagues": {
   "nba": {
    "label": "NBA",
    "games": [
     {
-     "event_id": "de67d90d643a0a3e7b6c41da95a1a0a5",
+     "event_id": "1d08c42d1c7e9e05aa7999caa59e843d",
      "league": "nba",
-     "commence_time": "2026-12-26T18:10:00Z",
-     "home": "Washington Wizards",
-     "away": "Portland Trail Blazers",
+     "commence_time": "2026-12-27T20:40:00Z",
+     "home": "Houston Rockets",
+     "away": "Oklahoma City Thunder",
      "markets": {
       "h2h": {
        "point": null,
        "side_a": "home",
-       "fair_home": 0.2669995458153488,
-       "fair_away": 0.7346147932277615,
-       "fair_price_home": 275,
-       "fair_price_away": -277,
+       "fair_home": 0.9244682178774705,
+       "fair_away": 0.07777048145324318,
+       "fair_price_home": -1224,
+       "fair_price_away": 1186,
        "best_home": {
-        "book": "DraftKings",
-        "price": 249
+        "book": "BetUS",
+        "price": -1250
        },
        "best_away": {
-        "book": "BetUS",
-        "price": -285
+        "book": "BetMGM",
+        "price": 1050
        },
-       "edge_home": -6.817158510443266,
-       "edge_away": -0.7625630201094191,
+       "edge_home": -0.15743246923318327,
+       "edge_away": -10.563946328770346,
        "books": 9,
-       "width": 55
+       "width": 540
       },
       "spreads": {
-       "point": 8.0,
+       "point": -17.0,
+       "side_a": "home",
+       "fair_home": 0.5046414606260592,
+       "fair_away": 0.4953585393739408,
+       "fair_price_home": -102,
+       "fair_price_away": 102,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": -109
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -103
+       },
+       "edge_home": -3.2384722285813075,
+       "edge_away": -2.371083987466033,
+       "books": 5,
+       "width": 20
+      },
+      "totals": {
+       "point": 219.5,
+       "side_a": "over",
+       "fair_home": 0.4972632779155637,
+       "fair_away": 0.5066048735838403,
+       "fair_price_home": 101,
+       "fair_price_away": -103,
+       "best_home": {
+        "book": "FanDuel",
+        "price": -105
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -107
+       },
+       "edge_home": -2.915264787913757,
+       "edge_away": -1.9932627739673359,
+       "books": 4,
+       "width": 18.5,
+       "model": null
+      }
+     },
+     "model": {
+      "home_win_prob": 0.6709,
+      "away_win_prob": 0.3291,
+      "market_home_prob": 0.9244682178774705,
+      "disagreement": -25.4,
+      "suspect": false,
+      "source": "elo",
+      "ev_home": -27.5,
+      "ev_away": 278.5
+     },
+     "detail": {
+      "home_form": {
+       "w": 18,
+       "l": 7,
+       "streak": "W1",
+       "l10_w": 7,
+       "l10_l": 3
+      },
+      "away_form": {
+       "w": 16,
+       "l": 9,
+       "streak": "W2",
+       "l10_w": 6,
+       "l10_l": 4
+      },
+      "series": [
+       {
+        "date": "2026-11-01",
+        "away": "Oklahoma City Thunder",
+        "away_runs": 98,
+        "home": "Houston Rockets",
+        "home_runs": 119
+       }
+      ]
+     }
+    },
+    {
+     "event_id": "c5c7e995033853dc33d3f59eec77f0d5",
+     "league": "nba",
+     "commence_time": "2026-12-27T23:10:00Z",
+     "home": "Cleveland Cavaliers",
+     "away": "Washington Wizards",
+     "markets": {
+      "h2h": {
+       "point": null,
+       "side_a": "home",
+       "fair_home": 0.7877023445192362,
+       "fair_away": 0.21436358428395258,
+       "fair_price_home": -371,
+       "fair_price_away": 366,
+       "best_home": {
+        "book": "FanDuel",
+        "price": -390
+       },
+       "best_away": {
+        "book": "BetRivers",
+        "price": 335
+       },
+       "edge_home": -1.0322695347626394,
+       "edge_away": -6.751840836480627,
+       "books": 9,
+       "width": 88
+      },
+      "spreads": {
+       "point": -10.0,
        "side_a": "home",
        "fair_home": 0.5,
        "fair_away": 0.5,
@@ -53,49 +158,476 @@
        "width": 20
       },
       "totals": {
-       "point": 221.5,
+       "point": 228.5,
        "side_a": "over",
-       "fair_home": 0.5038731948700624,
-       "fair_away": 0.49922100507800965,
-       "fair_price_home": -102,
-       "fair_price_away": 100,
+       "fair_home": 0.4951508646680016,
+       "fair_away": 0.5048491353319985,
+       "fair_price_home": 102,
+       "fair_price_away": -102,
        "best_home": {
+        "book": "LowVig.ag",
+        "price": -104
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -110
+       },
+       "edge_home": -2.8742534689689068,
+       "edge_away": -3.619710527527559,
+       "books": 7,
+       "width": 20,
+       "model": null
+      }
+     },
+     "model": {
+      "home_win_prob": 0.7014,
+      "away_win_prob": 0.2986,
+      "market_home_prob": 0.7877023445192362,
+      "disagreement": -8.6,
+      "suspect": false,
+      "source": "elo",
+      "ev_home": -11.9,
+      "ev_away": 29.9
+     },
+     "detail": {
+      "home_form": {
+       "w": 13,
+       "l": 13,
+       "streak": "W3",
+       "l10_w": 5,
+       "l10_l": 5
+      },
+      "away_form": {
+       "w": 9,
+       "l": 18,
+       "streak": "W1",
+       "l10_w": 5,
+       "l10_l": 5
+      },
+      "series": [
+       {
+        "date": "2026-10-28",
+        "away": "Washington Wizards",
+        "away_runs": 111,
+        "home": "Cleveland Cavaliers",
+        "home_runs": 121
+       },
+       {
+        "date": "2026-12-24",
+        "away": "Cleveland Cavaliers",
+        "away_runs": 125,
+        "home": "Washington Wizards",
+        "home_runs": 112
+       }
+      ]
+     }
+    },
+    {
+     "event_id": "6096ed1bf26268622d4bc6f3da0f0c7d",
+     "league": "nba",
+     "commence_time": "2026-12-27T23:10:00Z",
+     "home": "Miami Heat",
+     "away": "Charlotte Hornets",
+     "markets": {
+      "h2h": {
+       "point": null,
+       "side_a": "home",
+       "fair_home": 0.7994152543958393,
+       "fair_away": 0.20359305719577117,
+       "fair_price_home": -399,
+       "fair_price_away": 391,
+       "best_home": {
+        "book": "Bovada",
+        "price": -415
+       },
+       "best_away": {
+        "book": "BetRivers",
+        "price": 360
+       },
+       "edge_home": -0.7954563822030886,
+       "edge_away": -6.347193689945274,
+       "books": 9,
+       "width": 100
+      },
+      "spreads": {
+       "point": -10.5,
+       "side_a": "home",
+       "fair_home": 0.4979757166261951,
+       "fair_away": 0.5020242833738049,
+       "fair_price_home": 101,
+       "fair_price_away": -101,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": -106
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -106
+       },
+       "edge_home": -3.223587146230006,
+       "edge_away": -2.4367902122605587,
+       "books": 9,
+       "width": 20
+      },
+      "totals": {
+       "point": 216.5,
+       "side_a": "over",
+       "fair_home": 0.49535891408911437,
+       "fair_away": 0.507377807995322,
+       "fair_price_home": 102,
+       "fair_price_away": -103,
+       "best_home": {
+        "book": "BetMGM",
+        "price": -105
+       },
+       "best_away": {
         "book": "Bovada",
         "price": -110
        },
-       "best_away": {
-        "book": "DraftKings",
-        "price": -106
-       },
-       "edge_home": -3.8060264338971694,
-       "edge_away": -2.981578258424533,
+       "edge_home": -3.2870691540300534,
+       "edge_away": -3.1369639281658035,
        "books": 4,
        "width": 20.0,
        "model": null
       }
      },
      "model": {
-      "home_win_prob": 0.5309,
-      "away_win_prob": 0.4691,
-      "market_home_prob": 0.2669995458153488,
-      "disagreement": 26.4,
+      "home_win_prob": 0.6946,
+      "away_win_prob": 0.3054,
+      "market_home_prob": 0.7994152543958393,
+      "disagreement": -10.5,
       "suspect": false,
       "source": "elo",
-      "ev_home": 85.3,
-      "ev_away": -36.6
+      "ev_home": -13.8,
+      "ev_away": 40.5
      },
      "detail": {
       "home_form": {
-       "w": 8,
-       "l": 18,
-       "streak": "L1",
-       "l10_w": 4,
-       "l10_l": 6
+       "w": 17,
+       "l": 10,
+       "streak": "L2",
+       "l10_w": 6,
+       "l10_l": 4
       },
       "away_form": {
-       "w": 13,
-       "l": 11,
-       "streak": "L2",
+       "w": 12,
+       "l": 13,
+       "streak": "W3",
+       "l10_w": 7,
+       "l10_l": 3
+      },
+      "series": [
+       {
+        "date": "2026-10-24",
+        "away": "Miami Heat",
+        "away_runs": 110,
+        "home": "Charlotte Hornets",
+        "home_runs": 115
+       }
+      ]
+     }
+    },
+    {
+     "event_id": "0bc6f06ce733090aebc162502efa0d7d",
+     "league": "nba",
+     "commence_time": "2026-12-27T23:10:00Z",
+     "home": "New York Knicks",
+     "away": "Brooklyn Nets",
+     "markets": {
+      "h2h": {
+       "point": null,
+       "side_a": "home",
+       "fair_home": 0.8050098932816602,
+       "fair_away": 0.198478300457085,
+       "fair_price_home": -413,
+       "fair_price_away": 404,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": -425
+       },
+       "best_away": {
+        "book": "BetRivers",
+        "price": 380
+       },
+       "edge_home": -0.5576014181478572,
+       "edge_away": -4.730415780599195,
+       "books": 9,
+       "width": 98
+      },
+      "spreads": {
+       "point": -10.5,
+       "side_a": "home",
+       "fair_home": 0.5063736850976692,
+       "fair_away": 0.4965274285268838,
+       "fair_price_home": -103,
+       "fair_price_away": 101,
+       "best_home": {
+        "book": "Bovada",
+        "price": -110
+       },
+       "best_away": {
+        "book": "BetMGM",
+        "price": -105
+       },
+       "edge_home": -3.328660117717691,
+       "edge_away": -3.0589306209417355,
+       "books": 5,
+       "width": 20
+      },
+      "totals": {
+       "point": 212.5,
+       "side_a": "over",
+       "fair_home": 0.499845216769483,
+       "fair_away": 0.5001547832305171,
+       "fair_price_home": 100,
+       "fair_price_away": -100,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": -105
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -109
+       },
+       "edge_home": -2.411171964053321,
+       "edge_away": -4.09876174754305,
+       "books": 9,
+       "width": 20,
+       "model": null
+      }
+     },
+     "model": {
+      "home_win_prob": 0.6625,
+      "away_win_prob": 0.3375,
+      "market_home_prob": 0.8050098932816602,
+      "disagreement": -14.3,
+      "suspect": false,
+      "source": "elo",
+      "ev_home": -18.2,
+      "ev_away": 62.0
+     },
+     "detail": {
+      "home_form": {
+       "w": 11,
+       "l": 13,
+       "streak": "L4",
+       "l10_w": 3,
+       "l10_l": 7
+      },
+      "away_form": {
+       "w": 10,
+       "l": 15,
+       "streak": "W1",
+       "l10_w": 6,
+       "l10_l": 4
+      },
+      "series": [
+       {
+        "date": "2026-11-03",
+        "away": "Brooklyn Nets",
+        "away_runs": 90,
+        "home": "New York Knicks",
+        "home_runs": 103
+       }
+      ]
+     }
+    },
+    {
+     "event_id": "5629844b64f516e3ac845e724ab277ff",
+     "league": "nba",
+     "commence_time": "2026-12-27T23:10:00Z",
+     "home": "Orlando Magic",
+     "away": "Milwaukee Bucks",
+     "markets": {
+      "h2h": {
+       "point": null,
+       "side_a": "home",
+       "fair_home": 0.7572162547058041,
+       "fair_away": 0.2444168860297486,
+       "fair_price_home": -312,
+       "fair_price_away": 309,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": -322
+       },
+       "best_away": {
+        "book": "BetUS",
+        "price": 280
+       },
+       "edge_home": -0.7623417745809574,
+       "edge_away": -7.121583308695534,
+       "books": 9,
+       "width": 67
+      },
+      "spreads": {
+       "point": -9.0,
+       "side_a": "home",
+       "fair_home": 0.49825965299849384,
+       "fair_away": 0.5064332141832588,
+       "fair_price_home": 101,
+       "fair_price_away": -103,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": -103
+       },
+       "best_away": {
+        "book": "BetUS",
+        "price": -105
+       },
+       "edge_home": -1.7993111080638335,
+       "edge_away": -1.1249438975542314,
+       "books": 5,
+       "width": 20
+      },
+      "totals": {
+       "point": 221.0,
+       "side_a": "over",
+       "fair_home": 0.5046919314601385,
+       "fair_away": 0.49767953733132514,
+       "fair_price_home": -102,
+       "fair_price_away": 101,
+       "best_home": {
+        "book": "BetUS",
+        "price": -110
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -104
+       },
+       "edge_home": -3.6497221757917417,
+       "edge_away": -2.378244600393903,
+       "books": 4,
+       "width": 20.0,
+       "model": null
+      }
+     },
+     "model": {
+      "home_win_prob": 0.8003,
+      "away_win_prob": 0.1997,
+      "market_home_prob": 0.7572162547058041,
+      "disagreement": 4.3,
+      "suspect": false,
+      "source": "elo",
+      "ev_home": 4.9,
+      "ev_away": -24.1
+     },
+     "detail": {
+      "home_form": {
+       "w": 11,
+       "l": 12,
+       "streak": "L1",
+       "l10_w": 6,
+       "l10_l": 4
+      },
+      "away_form": {
+       "w": 3,
+       "l": 23,
+       "streak": "L9",
+       "l10_w": 1,
+       "l10_l": 9
+      },
+      "series": [
+       {
+        "date": "2026-11-14",
+        "away": "Milwaukee Bucks",
+        "away_runs": 99,
+        "home": "Orlando Magic",
+        "home_runs": 107
+       }
+      ]
+     }
+    },
+    {
+     "event_id": "c9278850beae8cad061017701480f1cd",
+     "league": "nba",
+     "commence_time": "2026-12-27T23:10:00Z",
+     "home": "Sacramento Kings",
+     "away": "Utah Jazz",
+     "markets": {
+      "h2h": {
+       "point": null,
+       "side_a": "home",
+       "fair_home": 0.43320636074502966,
+       "fair_away": 0.5695815067520412,
+       "fair_price_home": 131,
+       "fair_price_away": -132,
+       "best_home": {
+        "book": "Bovada",
+        "price": 130
+       },
+       "best_away": {
+        "book": "FanDuel",
+        "price": -138
+       },
+       "edge_home": -0.36253702864319504,
+       "edge_away": -1.7678270963870868,
+       "books": 9,
+       "width": 20
+      },
+      "spreads": {
+       "point": 2.5,
+       "side_a": "home",
+       "fair_home": 0.49485366390082364,
+       "fair_away": 0.5051463360991765,
+       "fair_price_home": 102,
+       "fair_price_away": -102,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": -103
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -109
+       },
+       "edge_home": -2.4705885710027187,
+       "edge_away": -3.1416658305248757,
+       "books": 8,
+       "width": 20.0
+      },
+      "totals": {
+       "point": 235.5,
+       "side_a": "over",
+       "fair_home": 0.4970994885263837,
+       "fair_away": 0.5052211614346704,
+       "fair_price_home": 101,
+       "fair_price_away": -102,
+       "best_home": {
+        "book": "FanDuel",
+        "price": -106
+       },
+       "best_away": {
+        "book": "MyBookie.ag",
+        "price": -110
+       },
+       "edge_home": -3.3938729844952387,
+       "edge_away": -3.548687362472003,
+       "books": 5,
+       "width": 20,
+       "model": null
+      }
+     },
+     "model": {
+      "home_win_prob": 0.5403,
+      "away_win_prob": 0.4597,
+      "market_home_prob": 0.43320636074502966,
+      "disagreement": 10.7,
+      "suspect": false,
+      "source": "elo",
+      "ev_home": 24.3,
+      "ev_away": -20.7
+     },
+     "detail": {
+      "home_form": {
+       "w": 3,
+       "l": 21,
+       "streak": "L3",
+       "l10_w": 2,
+       "l10_l": 8
+      },
+      "away_form": {
+       "w": 7,
+       "l": 19,
+       "streak": "L1",
        "l10_w": 3,
        "l10_l": 7
       },
@@ -103,372 +635,58 @@
      }
     },
     {
-     "event_id": "9309de3312832381732f0c61d63dbf50",
+     "event_id": "c15b99332759d26013dbcfb249f371cb",
      "league": "nba",
-     "commence_time": "2026-12-26T20:40:00Z",
-     "home": "Atlanta Hawks",
-     "away": "Charlotte Hornets",
+     "commence_time": "2026-12-28T00:10:00Z",
+     "home": "Detroit Pistons",
+     "away": "Portland Trail Blazers",
      "markets": {
       "h2h": {
        "point": null,
        "side_a": "home",
-       "fair_home": 0.659769271196658,
-       "fair_away": 0.34134933982955684,
-       "fair_price_home": -194,
-       "fair_price_away": 193,
-       "best_home": {
-        "book": "LowVig.ag",
-        "price": -204
-       },
-       "best_away": {
-        "book": "BetUS",
-        "price": 183
-       },
-       "edge_home": -1.6814419393215596,
-       "edge_away": -3.3981368282354096,
-       "books": 9,
-       "width": 34
-      },
-      "spreads": {
-       "point": -5.5,
-       "side_a": "home",
-       "fair_home": 0.49264815242701704,
-       "fair_away": 0.509343080374346,
-       "fair_price_home": 103,
-       "fair_price_away": -104,
-       "best_home": {
-        "book": "LowVig.ag",
-        "price": -101
-       },
-       "best_away": {
-        "book": "BetUS",
-        "price": -110
-       },
-       "edge_home": -1.958139962544142,
-       "edge_away": -2.7617755648975892,
-       "books": 7,
-       "width": 20
-      },
-      "totals": {
-       "point": 211.5,
-       "side_a": "over",
-       "fair_home": 0.49940969920944894,
-       "fair_away": 0.5023352099335212,
-       "fair_price_home": 100,
-       "fair_price_away": -101,
-       "best_home": {
-        "book": "LowVig.ag",
-        "price": -105
-       },
-       "best_away": {
-        "book": "BetRivers",
-        "price": -107
-       },
-       "edge_home": -2.4962015829171067,
-       "edge_away": -2.8192631250103792,
-       "books": 9,
-       "width": 20,
-       "model": null
-      }
-     },
-     "model": {
-      "home_win_prob": 0.6886,
-      "away_win_prob": 0.3114,
-      "market_home_prob": 0.659769271196658,
-      "disagreement": 2.9,
-      "suspect": false,
-      "source": "elo",
-      "ev_home": 2.6,
-      "ev_away": -11.9
-     },
-     "detail": {
-      "home_form": {
-       "w": 13,
-       "l": 11,
-       "streak": "W1",
-       "l10_w": 5,
-       "l10_l": 5
-      },
-      "away_form": {
-       "w": 11,
-       "l": 13,
-       "streak": "W2",
-       "l10_w": 6,
-       "l10_l": 4
-      },
-      "series": [
-       {
-        "date": "2026-10-23",
-        "away": "Atlanta Hawks",
-        "away_runs": 128,
-        "home": "Charlotte Hornets",
-        "home_runs": 81
-       }
-      ]
-     }
-    },
-    {
-     "event_id": "6d44f442ccd625d5aa74066003030039",
-     "league": "nba",
-     "commence_time": "2026-12-26T22:10:00Z",
-     "home": "Utah Jazz",
-     "away": "Indiana Pacers",
-     "markets": {
-      "h2h": {
-       "point": null,
-       "side_a": "home",
-       "fair_home": 0.4244111747687901,
-       "fair_away": 0.576602622504617,
-       "fair_price_home": 136,
-       "fair_price_away": -136,
-       "best_home": {
-        "book": "LowVig.ag",
-        "price": 131
-       },
-       "best_away": {
-        "book": "Bovada",
-        "price": -145
-       },
-       "edge_home": -1.9610186284094833,
-       "edge_away": -2.5740396457716033,
-       "books": 9,
-       "width": 20
-      },
-      "spreads": {
-       "point": 2.5,
-       "side_a": "home",
-       "fair_home": 0.49191318279946633,
-       "fair_away": 0.512424511656908,
-       "fair_price_home": 103,
-       "fair_price_away": -105,
-       "best_home": {
-        "book": "DraftKings",
-        "price": -103
-       },
-       "best_away": {
-        "book": "BetUS",
-        "price": -110
-       },
-       "edge_home": -3.0501202832119825,
-       "edge_away": -2.1735023200448236,
-       "books": 5,
-       "width": 21
-      },
-      "totals": {
-       "point": 232.5,
-       "side_a": "over",
-       "fair_home": 0.49912779466819857,
-       "fair_away": 0.5020325303123285,
-       "fair_price_home": 100,
-       "fair_price_away": -101,
+       "fair_home": 0.5491483473783042,
+       "fair_away": 0.4556938571401482,
+       "fair_price_home": -122,
+       "fair_price_away": 119,
        "best_home": {
         "book": "FanDuel",
-        "price": -106
+        "price": -118
        },
        "best_away": {
         "book": "LowVig.ag",
-        "price": -107
+        "price": 119
        },
-       "edge_home": -2.999692734293485,
-       "edge_away": -2.8778189021943845,
-       "books": 9,
-       "width": 20,
-       "model": null
-      }
-     },
-     "model": {
-      "home_win_prob": 0.5545,
-      "away_win_prob": 0.4455,
-      "market_home_prob": 0.4244111747687901,
-      "disagreement": 13.0,
-      "suspect": false,
-      "source": "elo",
-      "ev_home": 28.1,
-      "ev_away": -24.7
-     },
-     "detail": {
-      "home_form": {
-       "w": 7,
-       "l": 18,
-       "streak": "W1",
-       "l10_w": 4,
-       "l10_l": 6
-      },
-      "away_form": {
-       "w": 12,
-       "l": 13,
-       "streak": "W1",
-       "l10_w": 7,
-       "l10_l": 3
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "d9c0710852c86a326f1fc450fb4c25cd",
-     "league": "nba",
-     "commence_time": "2026-12-26T23:10:00Z",
-     "home": "Brooklyn Nets",
-     "away": "New Orleans Pelicans",
-     "markets": {
-      "h2h": {
-       "point": null,
-       "side_a": "home",
-       "fair_home": 0.5536913717735685,
-       "fair_away": 0.44761040935721313,
-       "fair_price_home": -124,
-       "fair_price_away": 123,
-       "best_home": {
-        "book": "Bovada",
-        "price": -130
-       },
-       "best_away": {
-        "book": "LowVig.ag",
-        "price": 117
-       },
-       "edge_home": -2.0392188400609577,
-       "edge_away": -2.868541169484762,
+       "edge_home": 1.4528302783646752,
+       "edge_away": -0.20304528630754604,
        "books": 9,
        "width": 20
       },
       "spreads": {
-       "point": -2.0,
+       "point": -1.5,
        "side_a": "home",
-       "fair_home": 0.5087890764511505,
-       "fair_away": 0.49419777275089394,
-       "fair_price_home": -104,
+       "fair_home": 0.5084925876026878,
+       "fair_away": 0.4938286779339027,
+       "fair_price_home": -103,
        "fair_price_away": 102,
-       "best_home": {
-        "book": "Bovada",
-        "price": -110
-       },
-       "best_away": {
-        "book": "LowVig.ag",
-        "price": -101
-       },
-       "edge_home": -2.8675399502349097,
-       "edge_away": -1.6497501753171495,
-       "books": 5,
-       "width": 20
-      },
-      "totals": {
-       "point": 225.5,
-       "side_a": "over",
-       "fair_home": 0.49900319390651265,
-       "fair_away": 0.5023228917855183,
-       "fair_price_home": 100,
-       "fair_price_away": -101,
        "best_home": {
         "book": "FanDuel",
-        "price": -106
-       },
-       "best_away": {
-        "book": "LowVig.ag",
-        "price": -107
-       },
-       "edge_home": -3.0239075993003626,
-       "edge_away": -2.821646168595998,
-       "books": 8,
-       "width": 20.0,
-       "model": null
-      }
-     },
-     "model": {
-      "home_win_prob": 0.738,
-      "away_win_prob": 0.262,
-      "market_home_prob": 0.5536913717735685,
-      "disagreement": 18.4,
-      "suspect": false,
-      "source": "elo",
-      "ev_home": 30.6,
-      "ev_away": -43.1
-     },
-     "detail": {
-      "home_form": {
-       "w": 9,
-       "l": 15,
-       "streak": "L1",
-       "l10_w": 6,
-       "l10_l": 4
-      },
-      "away_form": {
-       "w": 6,
-       "l": 19,
-       "streak": "L6",
-       "l10_w": 1,
-       "l10_l": 9
-      },
-      "series": [
-       {
-        "date": "2026-11-12",
-        "away": "Brooklyn Nets",
-        "away_runs": 145,
-        "home": "New Orleans Pelicans",
-        "home_runs": 111
-       },
-       {
-        "date": "2026-12-11",
-        "away": "New Orleans Pelicans",
-        "away_runs": 116,
-        "home": "Brooklyn Nets",
-        "home_runs": 121
-       }
-      ]
-     }
-    },
-    {
-     "event_id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
-     "league": "nba",
-     "commence_time": "2026-12-27T00:10:00Z",
-     "home": "Orlando Magic",
-     "away": "Toronto Raptors",
-     "markets": {
-      "h2h": {
-       "point": null,
-       "side_a": "home",
-       "fair_home": 0.6002738880700716,
-       "fair_away": 0.4008499599323378,
-       "fair_price_home": -150,
-       "fair_price_away": 149,
-       "best_home": {
-        "book": "BetOnline.ag",
-        "price": -157
+        "price": -112
        },
        "best_away": {
         "book": "Bovada",
-        "price": 140
-       },
-       "edge_home": -1.7386055834341385,
-       "edge_away": -3.7960096162389267,
-       "books": 9,
-       "width": 25
-      },
-      "spreads": {
-       "point": -3.5,
-       "side_a": "home",
-       "fair_home": 0.502329246682321,
-       "fair_away": 0.4991213101299554,
-       "fair_price_home": -101,
-       "fair_price_away": 100,
-       "best_home": {
-        "book": "LowVig.ag",
-        "price": -106
-       },
-       "best_away": {
-        "book": "DraftKings",
         "price": -105
        },
-       "edge_home": -2.377523757964023,
-       "edge_away": -2.5525061174848984,
-       "books": 9,
-       "width": 20
+       "edge_home": -3.749617346634099,
+       "edge_away": -3.5858295462380396,
+       "books": 4,
+       "width": 20.0
       },
       "totals": {
-       "point": 215.5,
+       "point": 218.0,
        "side_a": "over",
-       "fair_home": 0.5003894974609951,
-       "fair_away": 0.4996105025390048,
-       "fair_price_home": -100,
+       "fair_home": 0.5,
+       "fair_away": 0.5,
+       "fair_price_home": 100,
        "fair_price_away": 100,
        "best_home": {
         "book": "LowVig.ag",
@@ -478,321 +696,418 @@
         "book": "LowVig.ag",
         "price": -107
        },
-       "edge_home": -3.1956766594149535,
-       "edge_away": -3.346379415351408,
-       "books": 7,
+       "edge_home": -3.2710280373831724,
+       "edge_away": -3.2710280373831724,
+       "books": 3,
        "width": 20,
        "model": null
       }
      },
      "model": {
-      "home_win_prob": 0.6979,
-      "away_win_prob": 0.3021,
-      "market_home_prob": 0.6002738880700716,
-      "disagreement": 9.8,
+      "home_win_prob": 0.6736,
+      "away_win_prob": 0.3264,
+      "market_home_prob": 0.5491483473783042,
+      "disagreement": 12.4,
       "suspect": false,
       "source": "elo",
-      "ev_home": 14.2,
-      "ev_away": -27.5
+      "ev_home": 24.4,
+      "ev_away": -28.5
      },
      "detail": {
       "home_form": {
-       "w": 11,
-       "l": 12,
-       "streak": "L1",
-       "l10_w": 6,
-       "l10_l": 4
-      },
-      "away_form": {
-       "w": 9,
-       "l": 16,
-       "streak": "L2",
-       "l10_w": 4,
-       "l10_l": 6
-      },
-      "series": [
-       {
-        "date": "2026-10-28",
-        "away": "Orlando Magic",
-        "away_runs": 99,
-        "home": "Toronto Raptors",
-        "home_runs": 129
-       }
-      ]
-     }
-    },
-    {
-     "event_id": "3301eda55963f5f3b07831c63daf38c8",
-     "league": "nba",
-     "commence_time": "2026-12-27T01:10:00Z",
-     "home": "Chicago Bulls",
-     "away": "Detroit Pistons",
-     "markets": {
-      "h2h": {
-       "point": null,
-       "side_a": "home",
-       "fair_home": 0.37212926825500897,
-       "fair_away": 0.6278707317449911,
-       "fair_price_home": 169,
-       "fair_price_away": -169,
-       "best_home": {
-        "book": "LowVig.ag",
-        "price": 158
-       },
-       "best_away": {
-        "book": "LowVig.ag",
-        "price": -180
-       },
-       "edge_home": -3.9906487902076737,
-       "edge_away": -2.33121950633472,
-       "books": 9,
-       "width": 30
-      },
-      "spreads": {
-       "point": 4.5,
-       "side_a": "home",
-       "fair_home": 0.5011561131337248,
-       "fair_away": 0.4988438868662753,
-       "fair_price_home": -100,
-       "fair_price_away": 100,
-       "best_home": {
-        "book": "LowVig.ag",
-        "price": -106
-       },
-       "best_away": {
-        "book": "LowVig.ag",
-        "price": -106
-       },
-       "edge_home": -2.6055100891063168,
-       "edge_away": -3.0548672693842427,
-       "books": 9,
-       "width": 20
-      },
-      "totals": {
-       "point": 225.0,
-       "side_a": "over",
-       "fair_home": 0.5090519150375816,
-       "fair_away": 0.494197772750894,
-       "fair_price_home": -104,
-       "fair_price_away": 102,
-       "best_home": {
-        "book": "MyBookie.ag",
-        "price": -110
-       },
-       "best_away": {
-        "book": "LowVig.ag",
-        "price": -102
-       },
-       "edge_home": -2.8173616746435037,
-       "edge_away": -2.129460690509233,
-       "books": 5,
-       "width": 20,
-       "model": null
-      }
-     },
-     "model": {
-      "home_win_prob": 0.5973,
-      "away_win_prob": 0.4027,
-      "market_home_prob": 0.37212926825500897,
-      "disagreement": 22.5,
-      "suspect": false,
-      "source": "elo",
-      "ev_home": 54.1,
-      "ev_away": -37.4
-     },
-     "detail": {
-      "home_form": {
-       "w": 10,
-       "l": 13,
-       "streak": "W1",
-       "l10_w": 5,
-       "l10_l": 5
-      },
-      "away_form": {
        "w": 14,
        "l": 10,
        "streak": "L1",
        "l10_w": 4,
        "l10_l": 6
       },
-      "series": []
-     }
-    },
-    {
-     "event_id": "c93e7c4124dedbbbdae8c014f49b46ce",
-     "league": "nba",
-     "commence_time": "2026-12-27T01:10:00Z",
-     "home": "Dallas Mavericks",
-     "away": "Phoenix Suns",
-     "markets": {
-      "h2h": {
-       "point": null,
-       "side_a": "home",
-       "fair_home": 0.567612105159441,
-       "fair_away": 0.4340500495774908,
-       "fair_price_home": -131,
-       "fair_price_away": 130,
-       "best_home": {
-        "book": "FanDuel",
-        "price": -138
-       },
-       "best_away": {
-        "book": "BetUS",
-        "price": 125
-       },
-       "edge_home": -2.1074775159804493,
-       "edge_away": -2.3387388450645696,
-       "books": 9,
-       "width": 20
-      },
-      "spreads": {
-       "point": -2.5,
-       "side_a": "home",
-       "fair_home": 0.4985495922365534,
-       "fair_away": 0.5041041573449959,
-       "fair_price_home": 101,
-       "fair_price_away": -102,
-       "best_home": {
-        "book": "LowVig.ag",
-        "price": -101
-       },
-       "best_away": {
-        "book": "FanDuel",
-        "price": -106
-       },
-       "edge_home": -0.7836950103492779,
-       "edge_away": -2.0325882895573963,
-       "books": 9,
-       "width": 20
-      },
-      "totals": {
-       "point": 221.5,
-       "side_a": "over",
-       "fair_home": 0.498674084649489,
-       "fair_away": 0.5013259153505111,
-       "fair_price_home": 101,
-       "fair_price_away": -101,
-       "best_home": {
-        "book": "LowVig.ag",
-        "price": -107
-       },
-       "best_away": {
-        "book": "LowVig.ag",
-        "price": -107
-       },
-       "edge_home": -3.527536894911937,
-       "edge_away": -3.014519179854397,
-       "books": 8,
-       "width": 20.0,
-       "model": null
-      }
-     },
-     "model": {
-      "home_win_prob": 0.6494,
-      "away_win_prob": 0.3506,
-      "market_home_prob": 0.567612105159441,
-      "disagreement": 8.2,
-      "suspect": false,
-      "source": "elo",
-      "ev_home": 12.0,
-      "ev_away": -21.1
-     },
-     "detail": {
-      "home_form": {
-       "w": 13,
-       "l": 11,
-       "streak": "W3",
-       "l10_w": 6,
-       "l10_l": 4
-      },
       "away_form": {
        "w": 13,
        "l": 12,
-       "streak": "L1",
-       "l10_w": 6,
-       "l10_l": 4
+       "streak": "L3",
+       "l10_w": 3,
+       "l10_l": 7
       },
       "series": []
      }
     },
     {
-     "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
+     "event_id": "f6dae664b09deb354075b57032fdf18c",
      "league": "nba",
-     "commence_time": "2026-12-27T03:40:00Z",
-     "home": "Los Angeles Clippers",
-     "away": "Memphis Grizzlies",
+     "commence_time": "2026-12-28T00:10:00Z",
+     "home": "San Antonio Spurs",
+     "away": "Atlanta Hawks",
      "markets": {
       "h2h": {
        "point": null,
        "side_a": "home",
-       "fair_home": 0.23104017547622752,
-       "fair_away": 0.7707906595647955,
-       "fair_price_home": 333,
-       "fair_price_away": -336,
+       "fair_home": 0.6367752825783622,
+       "fair_away": 0.36322471742163775,
+       "fair_price_home": -175,
+       "fair_price_away": 175,
        "best_home": {
         "book": "LowVig.ag",
-        "price": 301
+        "price": -185
        },
        "best_away": {
-        "book": "FanDuel",
-        "price": -340
+        "book": "LowVig.ag",
+        "price": 162
        },
-       "edge_home": -7.352889634032778,
-       "edge_away": -0.25062052690880965,
+       "edge_home": -1.9021861973874343,
+       "edge_away": -4.835124035530902,
        "books": 9,
-       "width": 75
+       "width": 30
       },
       "spreads": {
-       "point": 9.0,
+       "point": -4.5,
        "side_a": "home",
-       "fair_home": 0.4988398355278899,
-       "fair_away": 0.5011601644721102,
-       "fair_price_home": 100,
-       "fair_price_away": -100,
+       "fair_home": 0.5052090522365538,
+       "fair_away": 0.4971115977245003,
+       "fair_price_home": -102,
+       "fair_price_away": 101,
        "best_home": {
-        "book": "LowVig.ag",
-        "price": -104
+        "book": "FanDuel",
+        "price": -110
        },
        "best_away": {
-        "book": "LowVig.ag",
-        "price": -108
+        "book": "DraftKings",
+        "price": -106
        },
-       "edge_home": -2.1506476464523585,
-       "edge_away": -3.4802646201861798,
+       "edge_home": -3.5509991184760947,
+       "edge_away": -3.39151968750277,
        "books": 5,
        "width": 20
       },
       "totals": {
        "point": 221.5,
        "side_a": "over",
-       "fair_home": 0.5015498893130551,
-       "fair_away": 0.49999721066098096,
-       "fair_price_home": -101,
+       "fair_home": 0.49884792195799654,
+       "fair_away": 0.5011520780420035,
+       "fair_price_home": 100,
+       "fair_price_away": -100,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": -107
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -107
+       },
+       "edge_home": -3.493906686630571,
+       "edge_away": -3.0481493881357737,
+       "books": 9,
+       "width": 20,
+       "model": null
+      }
+     },
+     "model": {
+      "home_win_prob": 0.763,
+      "away_win_prob": 0.237,
+      "market_home_prob": 0.6367752825783622,
+      "disagreement": 12.6,
+      "suspect": false,
+      "source": "elo",
+      "ev_home": 17.5,
+      "ev_away": -37.9
+     },
+     "detail": {
+      "home_form": {
+       "w": 22,
+       "l": 6,
+       "streak": "W4",
+       "l10_w": 8,
+       "l10_l": 2
+      },
+      "away_form": {
+       "w": 13,
+       "l": 12,
+       "streak": "L1",
+       "l10_w": 5,
+       "l10_l": 5
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "169054107e05e46cd457492d878e90fe",
+     "league": "nba",
+     "commence_time": "2026-12-28T01:10:00Z",
+     "home": "Denver Nuggets",
+     "away": "Indiana Pacers",
+     "markets": {
+      "h2h": {
+       "point": null,
+       "side_a": "home",
+       "fair_home": 0.8038501746725961,
+       "fair_away": 0.199452725745179,
+       "fair_price_home": -410,
+       "fair_price_away": 401,
+       "best_home": {
+        "book": "BetUS",
+        "price": -415
+       },
+       "best_away": {
+        "book": "BetRivers",
+        "price": 375
+       },
+       "edge_home": -0.24509880568988895,
+       "edge_away": -5.259955271039973,
+       "books": 9,
+       "width": 100
+      },
+      "spreads": {
+       "point": -10.5,
+       "side_a": "home",
+       "fair_home": 0.5093617708484104,
+       "fair_away": 0.49348846147305847,
+       "fair_price_home": -104,
+       "fair_price_away": 103,
+       "best_home": {
+        "book": "BetRivers",
+        "price": -110
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -101
+       },
+       "edge_home": -2.758207383485284,
+       "edge_away": -1.7909101424903429,
+       "books": 6,
+       "width": 20.0
+      },
+      "totals": {
+       "point": 233.5,
+       "side_a": "over",
+       "fair_home": 0.4995326030468058,
+       "fair_away": 0.5004673969531942,
+       "fair_price_home": 100,
+       "fair_price_away": -100,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": -107
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -107
+       },
+       "edge_home": -3.3614496909450398,
+       "edge_away": -3.180606383821305,
+       "books": 6,
+       "width": 20.0,
+       "model": null
+      }
+     },
+     "model": {
+      "home_win_prob": 0.6713,
+      "away_win_prob": 0.3287,
+      "market_home_prob": 0.8038501746725961,
+      "disagreement": -13.3,
+      "suspect": false,
+      "source": "elo",
+      "ev_home": -16.7,
+      "ev_away": 56.1
+     },
+     "detail": {
+      "home_form": {
+       "w": 13,
+       "l": 10,
+       "streak": "W3",
+       "l10_w": 6,
+       "l10_l": 4
+      },
+      "away_form": {
+       "w": 13,
+       "l": 13,
+       "streak": "W2",
+       "l10_w": 7,
+       "l10_l": 3
+      },
+      "series": [
+       {
+        "date": "2026-11-07",
+        "away": "Denver Nuggets",
+        "away_runs": 114,
+        "home": "Indiana Pacers",
+        "home_runs": 102
+       }
+      ]
+     }
+    },
+    {
+     "event_id": "0c4be7559b2ad55500930c8d4fb66a9f",
+     "league": "nba",
+     "commence_time": "2026-12-28T01:40:00Z",
+     "home": "Golden State Warriors",
+     "away": "Minnesota Timberwolves",
+     "markets": {
+      "h2h": {
+       "point": null,
+       "side_a": "home",
+       "fair_home": 0.48545812818946155,
+       "fair_away": 0.5172460587436698,
+       "fair_price_home": 106,
+       "fair_price_away": -107,
+       "best_home": {
+        "book": "BetRivers",
+        "price": 104
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -113
+       },
+       "edge_home": -0.9665418493498446,
+       "edge_away": -2.5014066261932144,
+       "books": 9,
+       "width": 20
+      },
+      "spreads": {
+       "point": 1.5,
+       "side_a": "home",
+       "fair_home": 0.5060949955994348,
+       "fair_away": 0.49795803953718026,
+       "fair_price_home": -102,
+       "fair_price_away": 101,
+       "best_home": {
+        "book": "BetRivers",
+        "price": -109
+       },
+       "best_away": {
+        "book": "BetMGM",
+        "price": -105
+       },
+       "edge_home": -2.959766898823962,
+       "edge_away": -2.7796208522648023,
+       "books": 5,
+       "width": 20
+      },
+      "totals": {
+       "point": 230.0,
+       "side_a": "over",
+       "fair_home": 0.5,
+       "fair_away": 0.5,
+       "fair_price_home": 100,
        "fair_price_away": 100,
        "best_home": {
         "book": "LowVig.ag",
         "price": -107
        },
        "best_away": {
-        "book": "FanDuel",
-        "price": -106
+        "book": "LowVig.ag",
+        "price": -107
        },
-       "edge_home": -2.9711896375678393,
-       "edge_away": -2.830730758337668,
+       "edge_home": -3.2710280373831724,
+       "edge_away": -3.2710280373831724,
+       "books": 4,
+       "width": 20.0,
+       "model": null
+      }
+     },
+     "model": {
+      "home_win_prob": 0.5323,
+      "away_win_prob": 0.4677,
+      "market_home_prob": 0.48545812818946155,
+      "disagreement": 4.7,
+      "suspect": false,
+      "source": "elo",
+      "ev_home": 8.6,
+      "ev_away": -11.8
+     },
+     "detail": {
+      "home_form": {
+       "w": 12,
+       "l": 15,
+       "streak": "L3",
+       "l10_w": 4,
+       "l10_l": 6
+      },
+      "away_form": {
+       "w": 18,
+       "l": 9,
+       "streak": "L1",
+       "l10_w": 5,
+       "l10_l": 5
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "905903cb978f25e3d19378be9f4d166a",
+     "league": "nba",
+     "commence_time": "2026-12-28T02:10:00Z",
+     "home": "Los Angeles Clippers",
+     "away": "Philadelphia 76ers",
+     "markets": {
+      "h2h": {
+       "point": null,
+       "side_a": "home",
+       "fair_home": 0.22158304204405938,
+       "fair_away": 0.7801541010896498,
+       "fair_price_home": 351,
+       "fair_price_away": -355,
+       "best_home": {
+        "book": "BetUS",
+        "price": 320
+       },
+       "best_away": {
+        "book": "FanDuel",
+        "price": -370
+       },
+       "edge_home": -6.935122341495048,
+       "edge_away": -0.8993439156390892,
+       "books": 9,
+       "width": 83
+      },
+      "spreads": {
+       "point": 9.5,
+       "side_a": "home",
+       "fair_home": 0.5005739674219208,
+       "fair_away": 0.5008934202143298,
+       "fair_price_home": -100,
+       "fair_price_away": -100,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": -104
+       },
+       "best_away": {
+        "book": "DraftKings",
+        "price": -107
+       },
+       "edge_home": -1.8104910057001378,
+       "edge_away": -3.0981887996576862,
+       "books": 9,
+       "width": 20
+      },
+      "totals": {
+       "point": 221.5,
+       "side_a": "over",
+       "fair_home": 0.5005670653407174,
+       "fair_away": 0.49943293465928257,
+       "fair_price_home": -100,
+       "fair_price_away": 100,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": -107
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -107
+       },
+       "edge_home": -3.161324742496724,
+       "edge_away": -3.380731332269632,
        "books": 7,
        "width": 20,
        "model": null
       }
      },
      "model": {
-      "home_win_prob": 0.4515,
-      "away_win_prob": 0.5485,
-      "market_home_prob": 0.23104017547622752,
-      "disagreement": 22.0,
+      "home_win_prob": 0.4565,
+      "away_win_prob": 0.5435,
+      "market_home_prob": 0.22158304204405938,
+      "disagreement": 23.5,
       "suspect": false,
       "source": "elo",
-      "ev_home": 81.1,
-      "ev_away": -29.0
+      "ev_home": 91.7,
+      "ev_away": -31.0
      },
      "detail": {
       "home_form": {
@@ -801,6 +1116,103 @@
        "streak": "W1",
        "l10_w": 2,
        "l10_l": 8
+      },
+      "away_form": {
+       "w": 16,
+       "l": 9,
+       "streak": "W1",
+       "l10_w": 4,
+       "l10_l": 6
+      },
+      "series": []
+     }
+    },
+    {
+     "event_id": "63b6ce78d173fb2b424ca34daf663502",
+     "league": "nba",
+     "commence_time": "2026-12-28T02:10:00Z",
+     "home": "Los Angeles Lakers",
+     "away": "Memphis Grizzlies",
+     "markets": {
+      "h2h": {
+       "point": null,
+       "side_a": "home",
+       "fair_home": 0.5548987783430499,
+       "fair_away": 0.4464030027877319,
+       "fair_price_home": -125,
+       "fair_price_away": 124,
+       "best_home": {
+        "book": "FanDuel",
+        "price": -130
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": 117
+       },
+       "edge_home": -1.8256007546911757,
+       "edge_away": -3.1305483950621826,
+       "books": 9,
+       "width": 20
+      },
+      "spreads": {
+       "point": -2.5,
+       "side_a": "home",
+       "fair_home": 0.49695153784879575,
+       "fair_away": 0.5030484621512042,
+       "fair_price_home": 101,
+       "fair_price_away": -101,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": -104
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -108
+       },
+       "edge_home": -2.521044498890057,
+       "edge_away": -3.11659247458288,
+       "books": 9,
+       "width": 20
+      },
+      "totals": {
+       "point": 221.5,
+       "side_a": "over",
+       "fair_home": 0.4995326030468058,
+       "fair_away": 0.5004673969531942,
+       "fair_price_home": 100,
+       "fair_price_away": -100,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": -107
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -107
+       },
+       "edge_home": -3.3614496909450398,
+       "edge_away": -3.180606383821305,
+       "books": 6,
+       "width": 20.0,
+       "model": null
+      }
+     },
+     "model": {
+      "home_win_prob": 0.6892,
+      "away_win_prob": 0.3108,
+      "market_home_prob": 0.5548987783430499,
+      "disagreement": 13.4,
+      "suspect": false,
+      "source": "elo",
+      "ev_home": 21.9,
+      "ev_away": -32.6
+     },
+     "detail": {
+      "home_form": {
+       "w": 19,
+       "l": 7,
+       "streak": "L2",
+       "l10_w": 7,
+       "l10_l": 3
       },
       "away_form": {
        "w": 17,
@@ -818,212 +1230,317 @@
    "label": "NFL",
    "games": [
     {
-     "event_id": "ca8982dccb6c3ae01525800317287f02",
+     "event_id": "29425f5c68826d615277cf9be2b82e00",
      "league": "nfl",
-     "commence_time": "2026-12-26T21:30:00Z",
-     "home": "Indianapolis Colts",
-     "away": "Cincinnati Bengals",
+     "commence_time": "2026-12-27T21:05:00Z",
+     "home": "Las Vegas Raiders",
+     "away": "Tennessee Titans",
      "markets": {
       "h2h": {
        "point": null,
        "side_a": "home",
-       "fair_home": 0.18708644523244627,
-       "fair_away": 0.8156193768652952,
-       "fair_price_home": 435,
-       "fair_price_away": -442,
-       "best_home": {
-        "book": "FanDuel",
-        "price": 400
-       },
-       "best_away": {
-        "book": "Bovada",
-        "price": -450
-       },
-       "edge_home": -6.456777383776857,
-       "edge_away": -0.3131872720194717,
-       "books": 9,
-       "width": 119
-      },
-      "spreads": {
-       "point": 9.5,
-       "side_a": "home",
-       "fair_home": 0.49825721255581956,
-       "fair_away": 0.5036768631938825,
-       "fair_price_home": 101,
-       "fair_price_away": -101,
-       "best_home": {
-        "book": "BetUS",
-        "price": -105
-       },
-       "best_away": {
-        "book": "BetMGM",
-        "price": -105
-       },
-       "edge_home": -2.721210881959041,
-       "edge_away": -1.663088614527708,
-       "books": 7,
-       "width": 20
-      },
-      "totals": {
-       "point": 54.0,
-       "side_a": "over",
-       "fair_home": 0.5023543279744438,
-       "fair_away": 0.49999668487812254,
-       "fair_price_home": -101,
-       "fair_price_away": 100,
-       "best_home": {
-        "book": "Bovada",
-        "price": -108
-       },
-       "best_away": {
-        "book": "LowVig.ag",
-        "price": -104
-       },
-       "edge_home": -3.2502775752922988,
-       "edge_away": -1.923727196983649,
-       "books": 6,
-       "width": 20.0,
-       "model": null
-      }
-     },
-     "model": {
-      "home_win_prob": 0.4515,
-      "away_win_prob": 0.5485,
-      "market_home_prob": 0.18708644523244627,
-      "disagreement": 26.4,
-      "suspect": false,
-      "source": "elo",
-      "ev_home": 125.8,
-      "ev_away": -33.0
-     },
-     "detail": {
-      "home_form": {
-       "w": 4,
-       "l": 10,
-       "streak": "L1",
-       "l10_w": 2,
-       "l10_l": 8
-      },
-      "away_form": {
-       "w": 10,
-       "l": 5,
-       "streak": "L1",
-       "l10_w": 7,
-       "l10_l": 3
-      },
-      "series": []
-     }
-    },
-    {
-     "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
-     "league": "nfl",
-     "commence_time": "2026-12-27T01:00:00Z",
-     "home": "Minnesota Vikings",
-     "away": "Washington Commanders",
-     "markets": {
-      "h2h": {
-       "point": null,
-       "side_a": "home",
-       "fair_home": 0.7634587447576673,
-       "fair_away": 0.24161032550574746,
-       "fair_price_home": -323,
-       "fair_price_away": 314,
+       "fair_home": 0.5933227417221921,
+       "fair_away": 0.40976778377794404,
+       "fair_price_home": -146,
+       "fair_price_away": 144,
        "best_home": {
         "book": "BetRivers",
-        "price": -315
+        "price": -148
        },
        "best_away": {
-        "book": "BetOnline.ag",
-        "price": 306
+        "book": "MyBookie.ag",
+        "price": 136
        },
-       "edge_home": 0.5826600236291807,
-       "edge_away": -1.9062078446665187,
+       "edge_home": -0.5783513870921297,
+       "edge_away": -3.294803028405191,
        "books": 9,
-       "width": 70
+       "width": 24
       },
       "spreads": {
-       "point": -7.0,
+       "point": -3.0,
        "side_a": "home",
-       "fair_home": 0.5084928230447059,
-       "fair_away": 0.4940347886816489,
-       "fair_price_home": -103,
-       "fair_price_away": 102,
-       "best_home": {
-        "book": "FanDuel",
-        "price": -108
-       },
-       "best_away": {
-        "book": "LowVig.ag",
-        "price": 101
-       },
-       "edge_home": -2.068048895093677,
-       "edge_away": -0.6990074749885722,
-       "books": 9,
-       "width": 20
-      },
-      "totals": {
-       "point": 42.0,
-       "side_a": "over",
-       "fair_home": 0.49303760827878385,
-       "fair_away": 0.5102120795096917,
+       "fair_home": 0.4921690651542049,
+       "fair_away": 0.5090251890861585,
        "fair_price_home": 103,
        "fair_price_away": -104,
        "best_home": {
         "book": "LowVig.ag",
-        "price": -102
+        "price": 101
        },
        "best_away": {
-        "book": "MyBookie.ag",
+        "book": "BetMGM",
+        "price": -108
+       },
+       "edge_home": -1.0740179040048259,
+       "edge_away": -1.9655191389620685,
+       "books": 8,
+       "width": 20.0
+      },
+      "totals": {
+       "point": 51.5,
+       "side_a": "over",
+       "fair_home": 0.5102120795096917,
+       "fair_away": 0.49389847616749294,
+       "fair_price_home": -104,
+       "fair_price_away": 102,
+       "best_home": {
+        "book": "BetRivers",
         "price": -110
        },
-       "edge_home": -2.3592187526330024,
-       "edge_away": -2.595875729967939,
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -102
+       },
+       "edge_home": -2.595875729967939,
+       "edge_away": -2.1887331511435515,
        "books": 5,
        "width": 20,
        "model": null
       }
      },
      "model": {
-      "home_win_prob": 0.7155,
-      "away_win_prob": 0.2845,
-      "market_home_prob": 0.7634587447576673,
-      "disagreement": -4.8,
+      "home_win_prob": 0.6519,
+      "away_win_prob": 0.3481,
+      "market_home_prob": 0.5933227417221921,
+      "disagreement": 5.9,
       "suspect": false,
       "source": "elo",
-      "ev_home": -5.7,
-      "ev_away": 15.5
+      "ev_home": 9.2,
+      "ev_away": -17.8
+     },
+     "detail": {
+      "home_form": {
+       "w": 6,
+       "l": 9,
+       "streak": "L2",
+       "l10_w": 3,
+       "l10_l": 7
+      },
+      "away_form": {
+       "w": 3,
+       "l": 11,
+       "streak": "W1",
+       "l10_w": 3,
+       "l10_l": 7
+      },
+      "series": [
+       {
+        "date": "2025-10-12",
+        "away": "Tennessee Titans",
+        "away_runs": 10,
+        "home": "Las Vegas Raiders",
+        "home_runs": 20
+       }
+      ]
+     }
+    },
+    {
+     "event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+     "league": "nfl",
+     "commence_time": "2026-12-27T21:25:00Z",
+     "home": "Kansas City Chiefs",
+     "away": "San Francisco 49ers",
+     "markets": {
+      "h2h": {
+       "point": null,
+       "side_a": "home",
+       "fair_home": 0.41856213167299877,
+       "fair_away": 0.5851811031607759,
+       "fair_price_home": 139,
+       "fair_price_away": -141,
+       "best_home": {
+        "book": "MyBookie.ag",
+        "price": 137
+       },
+       "best_away": {
+        "book": "DraftKings",
+        "price": -143
+       },
+       "edge_home": -0.8007747934992815,
+       "edge_away": -0.5601342181339009,
+       "books": 9,
+       "width": 20
+      },
+      "spreads": {
+       "point": 2.5,
+       "side_a": "home",
+       "fair_home": 0.4883286132501488,
+       "fair_away": 0.5132703176053729,
+       "fair_price_home": 105,
+       "fair_price_away": -105,
+       "best_home": {
+        "book": "FanDuel",
+        "price": 100
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -110
+       },
+       "edge_home": -2.334277349970243,
+       "edge_away": -2.0120302753379002,
+       "books": 8,
+       "width": 20.0
+      },
+      "totals": {
+       "point": 47.5,
+       "side_a": "over",
+       "fair_home": 0.5000127416718262,
+       "fair_away": 0.5023209786181118,
+       "fair_price_home": -100,
+       "fair_price_away": -101,
+       "best_home": {
+        "book": "FanDuel",
+        "price": -104
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -105
+       },
+       "edge_home": -1.9205775951417814,
+       "edge_away": -1.9278089364638984,
+       "books": 9,
+       "width": 20,
+       "model": null
+      }
+     },
+     "model": {
+      "home_win_prob": 0.448,
+      "away_win_prob": 0.552,
+      "market_home_prob": 0.41856213167299877,
+      "disagreement": 2.9,
+      "suspect": false,
+      "source": "elo",
+      "ev_home": 6.2,
+      "ev_away": -6.2
      },
      "detail": {
       "home_form": {
        "w": 11,
-       "l": 6,
-       "streak": "L2",
+       "l": 7,
+       "streak": "L3",
        "l10_w": 5,
        "l10_l": 5
       },
       "away_form": {
-       "w": 8,
-       "l": 9,
-       "streak": "L1",
-       "l10_w": 7,
-       "l10_l": 3
+       "w": 16,
+       "l": 1,
+       "streak": "W8",
+       "l10_w": 9,
+       "l10_l": 1
       },
       "series": [
        {
-        "date": "2025-12-07",
-        "away": "Washington Commanders",
-        "away_runs": 0,
-        "home": "Minnesota Vikings",
-        "home_runs": 31
+        "date": "2024-10-20",
+        "away": "Kansas City Chiefs",
+        "away_runs": 28,
+        "home": "San Francisco 49ers",
+        "home_runs": 18
        }
       ]
+     }
+    },
+    {
+     "event_id": "b1c4ec04c3398a9efa25492000858384",
+     "league": "nfl",
+     "commence_time": "2026-12-28T01:20:00Z",
+     "home": "Dallas Cowboys",
+     "away": "Jacksonville Jaguars",
+     "markets": {
+      "h2h": {
+       "point": null,
+       "side_a": "home",
+       "fair_home": 0.3690093749103134,
+       "fair_away": 0.6327237691621741,
+       "fair_price_home": 171,
+       "fair_price_away": -172,
+       "best_home": {
+        "book": "MyBookie.ag",
+        "price": 161
+       },
+       "best_away": {
+        "book": "DraftKings",
+        "price": -180
+       },
+       "edge_home": -3.6885531484081913,
+       "edge_away": -1.5763025747729142,
+       "books": 9,
+       "width": 29
+      },
+      "spreads": {
+       "point": 3.0,
+       "side_a": "home",
+       "fair_home": 0.484677872914427,
+       "fair_away": 0.5153221270855731,
+       "fair_price_home": 106,
+       "fair_price_away": -106,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": 101
+       },
+       "best_away": {
+        "book": "LowVig.ag",
+        "price": -112
+       },
+       "edge_home": -2.579747544200184,
+       "edge_away": -2.4568830873736625,
+       "books": 6,
+       "width": 20.0
+      },
+      "totals": {
+       "point": 56.5,
+       "side_a": "over",
+       "fair_home": 0.5031959115334751,
+       "fair_away": 0.4981142108141517,
+       "fair_price_home": -101,
+       "fair_price_away": 101,
+       "best_home": {
+        "book": "LowVig.ag",
+        "price": -107
+       },
+       "best_away": {
+        "book": "DraftKings",
+        "price": -105
+       },
+       "edge_home": -2.6527535631501395,
+       "edge_away": -2.7491302696180107,
+       "books": 9,
+       "width": 20,
+       "model": null
+      }
+     },
+     "model": {
+      "home_win_prob": 0.3603,
+      "away_win_prob": 0.6397,
+      "market_home_prob": 0.3690093749103134,
+      "disagreement": -0.9,
+      "suspect": false,
+      "source": "elo",
+      "ev_home": -6.0,
+      "ev_away": -0.5
+     },
+     "detail": {
+      "home_form": {
+       "w": 6,
+       "l": 13,
+       "streak": "L4",
+       "l10_w": 4,
+       "l10_l": 6
+      },
+      "away_form": {
+       "w": 12,
+       "l": 4,
+       "streak": "W3",
+       "l10_w": 8,
+       "l10_l": 2
+      },
+      "series": []
      }
     }
    ]
   }
  },
  "counts": {
-  "nba": 8,
-  "nfl": 2
+  "nba": 12,
+  "nfl": 3
  }
 }
