@@ -76,7 +76,7 @@
 "raw": 17.5,
 "check": true,
 "tier": "check",
-"stretch": 0.74
+"stretch": 0.75
 },
 "espn_id": "401874427",
 "teams": {
@@ -119,12 +119,12 @@
 "away_win_prob": 0.5526490942901328
 },
 "line_note": [
-"Spread: Kentucky Wildcats -3.5 \u00b7 Total 44.5",
+"Spread: Kentucky Wildcats -1.5 \u00b7 Total 42.5",
 "FPI line: Penn State Nittany Lions -1.9"
 ],
-"spread_home": -3.5,
+"spread_home": -1.5,
 "fpi_margin": -1.8529999999999998,
-"total": 44.5,
+"total": 42.5,
 "team_stats": {
 "away": {
 "id": "213",
@@ -176,13 +176,13 @@
 "ats": {
 "side": "away",
 "team": "Penn State Nittany Lions",
-"line": 3.5,
-"cover": 0.5845,
-"gap": 3.1,
-"raw": 6.2,
+"line": 1.5,
+"cover": 0.5587,
+"gap": 2.1,
+"raw": 4.2,
 "check": false,
 "tier": "lean",
-"stretch": 0.74
+"stretch": 0.75
 },
 "espn_id": "401874428",
 "teams": {
@@ -225,12 +225,12 @@
 "away_win_prob": 0.5932005229964008
 },
 "line_note": [
-"Spread: Utah Utes -1.5 \u00b7 Total 62.5",
+"Spread: Miami Hurricanes -1.5 \u00b7 Total 63.5",
 "FPI line: Miami Hurricanes -3.3"
 ],
-"spread_home": -1.5,
+"spread_home": 1.5,
 "fpi_margin": -3.3009999999999984,
-"total": 62.5,
+"total": 63.5,
 "team_stats": {
 "away": {
 "id": "2390",
@@ -282,13 +282,13 @@
 "ats": {
 "side": "away",
 "team": "Miami Hurricanes",
-"line": 1.5,
-"cover": 0.5448,
-"gap": 1.6,
-"raw": 3.2,
+"line": -1.5,
+"cover": 0.5028,
+"gap": 0.1,
+"raw": 0.2,
 "check": false,
 "tier": "pass",
-"stretch": 0.74
+"stretch": 0.75
 },
 "espn_id": "401874299",
 "teams": {
@@ -311,7 +311,13 @@
 "sys_ranks": [
 10,
 5
+],
+"system": {
+"side": "home",
+"reasons": [
+"defense"
 ]
+}
 }
 ]
 }
