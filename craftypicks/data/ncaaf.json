@@ -92,7 +92,9 @@
       "away": "Oklahoma State Cowboys",
       "model": {
         "home_win_prob": 0.34218762848826645,
-        "away_win_prob": 0.6578123715117336
+        "away_win_prob": 0.6578123715117336,
+        "market_home_prob": 0.6636481241914618,
+        "disagreement": -32.1
       },
       "line_note": [
         "Spread: Clemson Tigers -5.5 · Total 48.5",
@@ -107,22 +109,22 @@
           "name": "Oklahoma State Cowboys",
           "color": "fe5c00",
           "rank": null,
-          "record": "8-4",
-          "games": 12,
+          "record": "9-4",
+          "games": 13,
           "fpi": 27,
           "power_rank": 27,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              7,
+              8,
               4,
               1
             ],
-            "pts": 41.75,
-            "opp": 30.92,
-            "giv": 1.5,
-            "tak": 1.42,
-            "ypp": 7.1
+            "pts": 41.92,
+            "opp": 30.15,
+            "giv": 1.38,
+            "tak": 1.54,
+            "ypp": 7.0
           }
         },
         "home": {
@@ -130,21 +132,21 @@
           "name": "Clemson Tigers",
           "color": "f56600",
           "rank": null,
-          "record": "8-4",
-          "games": 12,
+          "record": "8-5",
+          "games": 13,
           "fpi": 48,
           "power_rank": 48,
           "rank_label": "FPI",
           "stats": {
             "ats": [
               6,
-              6,
+              7,
               0
             ],
             "pts": 20.92,
-            "opp": 19.42,
-            "giv": 1.42,
-            "tak": 1.33,
+            "opp": 21.31,
+            "giv": 1.54,
+            "tak": 1.23,
             "ypp": 4.8
           }
         }
@@ -153,9 +155,9 @@
         "side": "away",
         "team": "Oklahoma State Cowboys",
         "line": 5.5,
-        "cover": 0.632,
-        "gap": 5.0,
-        "raw": 10.0,
+        "cover": 0.6409,
+        "gap": 5.3,
+        "raw": 10.7,
         "check": false,
         "tier": "best",
         "stretch": 0.75
@@ -407,10 +409,10 @@
         "away_win_prob": 0.5932005229964008
       },
       "line_note": [
-        "Spread: Miami Hurricanes -1.5 · Total 63.5",
+        "Spread: Utah Utes -1.5 · Total 63.5",
         "FPI line: Miami Hurricanes -3.3"
       ],
-      "spread_home": 1.5,
+      "spread_home": -1.5,
       "fpi_margin": -3.3009999999999984,
       "total": 63.5,
       "team_stats": {
@@ -464,10 +466,10 @@
       "ats": {
         "side": "away",
         "team": "Miami Hurricanes",
-        "line": -1.5,
-        "cover": 0.5028,
-        "gap": 0.1,
-        "raw": 0.2,
+        "line": 1.5,
+        "cover": 0.5448,
+        "gap": 1.6,
+        "raw": 3.2,
         "check": false,
         "tier": "pass",
         "stretch": 0.75
@@ -641,12 +643,12 @@
         "away_win_prob": 0.4325893310765141
       },
       "line_note": [
-        "Spread: Ole Miss Rebels -3.5 · Total 66.5",
+        "Spread: Ole Miss Rebels -3.5 · Total 67.5",
         "FPI line: Ole Miss Rebels -2.4"
       ],
       "spread_home": -3.5,
       "fpi_margin": 2.376999999999999,
-      "total": 66.5,
+      "total": 67.5,
       "team_stats": {
         "away": {
           "id": "30",
@@ -1333,12 +1335,12 @@
     }
   ],
   "summary": {
-    "graded": 241,
-    "pending": 16,
-    "brier": 0.1909,
+    "graded": 242,
+    "pending": 15,
+    "brier": 0.1906,
     "market_brier": null,
     "fpi_ats": [
-      64,
+      65,
       63,
       3
     ],
@@ -1349,7 +1351,7 @@
         0
       ],
       "lean": [
-        8,
+        9,
         6,
         1
       ],
@@ -4835,7 +4837,9 @@
       "spread_home": -2.5,
       "fpi_margin": -5.273999999999999,
       "ats_side": "away",
-      "ats_tier": "lean"
+      "ats_tier": "lean",
+      "home_won": false,
+      "fpi_ats": "W"
     },
     {
       "event_id": "401874426",
