@@ -9,61 +9,63 @@
 "home": "Auburn Tigers",
 "away": "Louisville Cardinals",
 "model": {
-"home_win_prob": 0.40029970549364935,
-"away_win_prob": 0.5997002945063507
+"home_win_prob": 0.40104512194688813,
+"away_win_prob": 0.5989548780531119,
+"market_home_prob": 0.817258883248731,
+"disagreement": -41.6
 },
 "line_note": [
 "Spread: Auburn Tigers -14 \u00b7 Total 50.5",
 "FPI line: Louisville Cardinals -3.5"
 ],
 "spread_home": -14.0,
-"fpi_margin": -3.5359999999999996,
+"fpi_margin": -3.5090000000000003,
 "total": 50.5,
 "team_stats": {
 "away": {
 "id": "97",
 "name": "Louisville Cardinals",
 "color": "c9001f",
-"rank": 19,
-"record": "8-4",
-"games": 12,
+"rank": null,
+"record": "8-5",
+"games": 13,
 "fpi": 18,
 "power_rank": 18,
 "rank_label": "FPI",
 "stats": {
 "ats": [
 7,
-5,
+6,
 0
 ],
-"pts": 37.17,
-"opp": 23.42,
-"giv": 0.83,
-"tak": 1.83,
-"ypp": 6.9
+"pts": 35.62,
+"opp": 26.31,
+"giv": 1.0,
+"tak": 1.77,
+"ypp": 6.8
 }
 },
 "home": {
 "id": "2",
 "name": "Auburn Tigers",
 "color": "002b5c",
-"rank": null,
-"record": "8-4",
-"games": 12,
+"rank": 23,
+"record": "9-4",
+"games": 13,
 "fpi": 26,
 "power_rank": 26,
 "rank_label": "FPI",
 "stats": {
 "ats": [
-4,
+5,
 8,
 0
 ],
-"pts": 29.08,
-"opp": 23.83,
-"giv": 1.25,
-"tak": 1.75,
-"ypp": 5.7
+"pts": 31.54,
+"opp": 23.31,
+"giv": 1.23,
+"tak": 1.85,
+"ypp": 5.8
 }
 }
 },
@@ -71,12 +73,12 @@
 "side": "away",
 "team": "Louisville Cardinals",
 "line": 14.0,
-"cover": 0.7066,
-"gap": 8.8,
-"raw": 17.5,
+"cover": 0.686,
+"gap": 7.8,
+"raw": 15.6,
 "check": true,
 "tier": "check",
-"stretch": 0.75
+"stretch": 0.78
 },
 "espn_id": "401874427",
 "teams": {
@@ -115,15 +117,15 @@
 "home": "Kentucky Wildcats",
 "away": "Penn State Nittany Lions",
 "model": {
-"home_win_prob": 0.44735090570986724,
-"away_win_prob": 0.5526490942901328
+"home_win_prob": 0.44452752796984696,
+"away_win_prob": 0.555472472030153
 },
 "line_note": [
 "Spread: Kentucky Wildcats -1.5 \u00b7 Total 42.5",
-"FPI line: Penn State Nittany Lions -1.9"
+"FPI line: Penn State Nittany Lions -2.0"
 ],
 "spread_home": -1.5,
-"fpi_margin": -1.8529999999999998,
+"fpi_margin": -1.9530000000000012,
 "total": 42.5,
 "team_stats": {
 "away": {
@@ -133,8 +135,8 @@
 "rank": null,
 "record": "7-5",
 "games": 12,
-"fpi": 28,
-"power_rank": 28,
+"fpi": 27,
+"power_rank": 27,
 "rank_label": "FPI",
 "stats": {
 "ats": [
@@ -182,7 +184,7 @@
 "raw": 4.2,
 "check": false,
 "tier": "lean",
-"stretch": 0.75
+"stretch": 0.78
 },
 "espn_id": "401874428",
 "teams": {
@@ -204,7 +206,7 @@
 "sys_neutral": true,
 "sys_ranks": [
 35,
-28
+27
 ],
 "system": {
 "side": "away",
@@ -221,16 +223,16 @@
 "home": "Utah Utes",
 "away": "Miami Hurricanes",
 "model": {
-"home_win_prob": 0.40679947700359914,
-"away_win_prob": 0.5932005229964008
+"home_win_prob": 0.4089626307848415,
+"away_win_prob": 0.5910373692151585
 },
 "line_note": [
-"Spread: Utah Utes -1.5 \u00b7 Total 63.5",
-"FPI line: Miami Hurricanes -3.3"
+"Spread: Utah Utes -1.5 \u00b7 Total 60.5",
+"FPI line: Miami Hurricanes -3.2"
 ],
 "spread_home": -1.5,
-"fpi_margin": -3.3009999999999984,
-"total": 63.5,
+"fpi_margin": -3.2230000000000025,
+"total": 60.5,
 "team_stats": {
 "away": {
 "id": "2390",
@@ -262,8 +264,8 @@
 "rank": 2,
 "record": "13-0",
 "games": 13,
-"fpi": 10,
-"power_rank": 10,
+"fpi": 11,
+"power_rank": 11,
 "rank_label": "FPI",
 "stats": {
 "ats": [
@@ -288,7 +290,7 @@
 "raw": 3.2,
 "check": false,
 "tier": "pass",
-"stretch": 0.75
+"stretch": 0.78
 },
 "espn_id": "401874299",
 "teams": {
@@ -309,7 +311,7 @@
 },
 "sys_neutral": true,
 "sys_ranks": [
-10,
+11,
 5
 ]
 }
