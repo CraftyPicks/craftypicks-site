@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-30",
-  "date_label": "Wednesday, December 30, 2026",
+  "date": "2026-12-31",
+  "date_label": "Thursday, December 31, 2026",
   "rows": [
     {
       "tab": "system",
-      "event_id": "401927334",
+      "event_id": "401913429",
       "date": "2026-12-31",
-      "commence_time": "2026-12-31T00:00Z",
+      "commence_time": "2026-12-31T21:00Z",
       "home": {
-        "id": "2184",
-        "name": "Duquesne Dukes",
-        "abbr": "DUQ",
-        "short": "Duquesne",
-        "school": "Duquesne",
-        "color": "002D62",
+        "id": "147",
+        "name": "Montana State Bobcats",
+        "abbr": "MTST",
+        "short": "Montana St",
+        "school": "Montana State",
+        "color": "00205c",
+        "rank": null,
+        "record": "7-6"
+      },
+      "away": {
+        "id": "2502",
+        "name": "Portland State Vikings",
+        "abbr": "PRST",
+        "short": "Portland St",
+        "school": "Portland State",
+        "color": "00311e",
         "rank": null,
         "record": "9-5"
       },
-      "away": {
-        "id": "2166",
-        "name": "Davidson Wildcats",
-        "abbr": "DAV",
-        "short": "Davidson",
-        "school": "Davidson",
-        "color": "000000",
-        "rank": null,
-        "record": "12-2"
-      },
       "side": "away",
-      "line": -4.5,
+      "line": 7.5,
       "est": false,
       "ml": null,
       "checks": [
@@ -36,110 +36,8 @@
           "key": "reb",
           "mark": "y",
           "v": [
-            38.5,
-            34.86
-          ]
-        },
-        {
-          "key": "ats",
-          "mark": "na",
-          "v": [
-            3,
-            0,
-            "away"
-          ]
-        },
-        {
-          "key": "bpi",
-          "mark": "na",
-          "v": [
-            94,
-            203,
-            -4.5
-          ]
-        },
-        {
-          "key": "h2h",
-          "mark": "y",
-          "v": [
-            4,
-            5
-          ]
-        },
-        {
-          "key": "depth",
-          "mark": "y",
-          "v": [
-            3,
-            0
-          ]
-        },
-        {
-          "key": "form",
-          "mark": "y",
-          "v": [
-            3,
-            3,
-            "away"
-          ]
-        },
-        {
-          "key": "def",
-          "mark": "y",
-          "v": [
-            1.6,
-            0.4
-          ]
-        }
-      ],
-      "passed": 5,
-      "applicable": 5,
-      "postseason": false,
-      "under_note": false,
-      "total": 135.5,
-      "result": "W",
-      "closing": -4.5,
-      "final": [
-        85,
-        57
-      ]
-    },
-    {
-      "tab": "1h",
-      "event_id": "401927338",
-      "date": "2026-12-31",
-      "commence_time": "2026-12-31T00:00Z",
-      "home": {
-        "id": "2244",
-        "name": "George Mason Patriots",
-        "abbr": "GMU",
-        "short": "George Mason",
-        "school": "George Mason",
-        "color": "016600",
-        "rank": null,
-        "record": "12-2"
-      },
-      "away": {
-        "id": "257",
-        "name": "Richmond Spiders",
-        "abbr": "RICH",
-        "short": "Richmond",
-        "school": "Richmond",
-        "color": "9e0712",
-        "rank": null,
-        "record": "9-5"
-      },
-      "side": "home",
-      "line": -4.5,
-      "est": true,
-      "ml": null,
-      "checks": [
-        {
-          "key": "reb",
-          "mark": "y",
-          "v": [
-            38.29,
-            33.07
+            44.64,
+            35.15
           ]
         },
         {
@@ -147,190 +45,6 @@
           "mark": "y",
           "v": [
             6,
-            3,
-            "home"
-          ]
-        },
-        {
-          "key": "h2h",
-          "mark": "y",
-          "v": [
-            3,
-            5
-          ]
-        },
-        {
-          "key": "depth",
-          "mark": "n",
-          "v": [
-            0,
-            2
-          ]
-        },
-        {
-          "key": "form",
-          "mark": "y",
-          "v": [
-            5,
-            5,
-            "home"
-          ]
-        },
-        {
-          "key": "def",
-          "mark": "n",
-          "v": [
-            3.6,
-            3.9
-          ]
-        }
-      ],
-      "passed": 4,
-      "applicable": 6,
-      "postseason": false,
-      "under_note": false,
-      "total": 145.5,
-      "result": "W",
-      "final": [
-        74,
-        87
-      ]
-    },
-    {
-      "tab": "1h",
-      "event_id": "401927337",
-      "date": "2026-12-31",
-      "commence_time": "2026-12-31T00:00Z",
-      "home": {
-        "id": "2603",
-        "name": "Saint Joseph's Hawks",
-        "abbr": "JOES",
-        "short": "Saint Joseph's",
-        "school": "Saint Joseph's",
-        "color": "9e1b32",
-        "rank": null,
-        "record": "11-2"
-      },
-      "away": {
-        "id": "227",
-        "name": "Rhode Island Rams",
-        "abbr": "URI",
-        "short": "Rhode Island",
-        "school": "Rhode Island",
-        "color": "091f3f",
-        "rank": null,
-        "record": "11-2"
-      },
-      "side": "home",
-      "line": -3.0,
-      "est": true,
-      "ml": null,
-      "checks": [
-        {
-          "key": "reb",
-          "mark": "n",
-          "v": [
-            37.0,
-            37.83
-          ]
-        },
-        {
-          "key": "ats",
-          "mark": "y",
-          "v": [
-            4,
-            3,
-            "home"
-          ]
-        },
-        {
-          "key": "h2h",
-          "mark": "y",
-          "v": [
-            3,
-            4
-          ]
-        },
-        {
-          "key": "depth",
-          "mark": "n",
-          "v": [
-            2,
-            1
-          ]
-        },
-        {
-          "key": "form",
-          "mark": "y",
-          "v": [
-            5,
-            5,
-            "home"
-          ]
-        },
-        {
-          "key": "def",
-          "mark": "y",
-          "v": [
-            7.3,
-            0.3
-          ]
-        }
-      ],
-      "passed": 4,
-      "applicable": 6,
-      "postseason": false,
-      "under_note": false,
-      "total": 142.5,
-      "result": "W",
-      "final": [
-        62,
-        75
-      ]
-    },
-    {
-      "tab": "system",
-      "event_id": "401927751",
-      "date": "2026-12-31",
-      "commence_time": "2026-12-31T01:00Z",
-      "home": {
-        "id": "202",
-        "name": "Tulsa Golden Hurricane",
-        "abbr": "TLSA",
-        "short": "Tulsa",
-        "school": "Tulsa",
-        "color": "003595",
-        "rank": null,
-        "record": "10-4"
-      },
-      "away": {
-        "id": "58",
-        "name": "South Florida Bulls",
-        "abbr": "USF",
-        "short": "South Florida",
-        "school": "South Florida",
-        "color": "006747",
-        "rank": null,
-        "record": "9-5"
-      },
-      "side": "away",
-      "line": 4.5,
-      "est": false,
-      "ml": null,
-      "checks": [
-        {
-          "key": "reb",
-          "mark": "n",
-          "v": [
-            38.29,
-            40.21
-          ]
-        },
-        {
-          "key": "ats",
-          "mark": "y",
-          "v": [
-            3,
             1,
             "away"
           ]
@@ -339,111 +53,24 @@
           "key": "bpi",
           "mark": "na",
           "v": [
-            98,
-            86,
-            4.5
+            143,
+            101,
+            7.5
           ]
         },
         {
           "key": "h2h",
-          "mark": "y",
-          "v": [
-            4,
-            5
-          ]
-        },
-        {
-          "key": "depth",
-          "mark": "y",
-          "v": [
-            3,
-            1
-          ]
-        },
-        {
-          "key": "form",
           "mark": "n",
           "v": [
             2,
-            4,
-            "away"
-          ]
-        },
-        {
-          "key": "def",
-          "mark": "y",
-          "v": [
-            1.6,
-            0.4
-          ]
-        }
-      ],
-      "passed": 4,
-      "applicable": 6,
-      "postseason": false,
-      "under_note": false,
-      "total": 159.5
-    },
-    {
-      "tab": "1h",
-      "event_id": "401911563",
-      "date": "2026-12-31",
-      "commence_time": "2026-12-31T02:00Z",
-      "home": {
-        "id": "2565",
-        "name": "SIU Edwardsville Cougars",
-        "abbr": "SIUE",
-        "short": "SIUE",
-        "school": "SIU Edwardsville",
-        "color": "eb1c23",
-        "rank": null,
-        "record": "7-8"
-      },
-      "away": {
-        "id": "2815",
-        "name": "Lindenwood Lions",
-        "abbr": "LIN",
-        "short": "Lindenwood",
-        "school": "Lindenwood",
-        "color": "000000",
-        "rank": null,
-        "record": "6-9"
-      },
-      "side": "home",
-      "line": -3.0,
-      "est": true,
-      "ml": null,
-      "checks": [
-        {
-          "key": "reb",
-          "mark": "n",
-          "v": [
-            35.53,
-            43.21
-          ]
-        },
-        {
-          "key": "ats",
-          "mark": "y",
-          "v": [
-            3,
-            1,
-            "home"
-          ]
-        },
-        {
-          "key": "h2h",
-          "mark": "y",
-          "v": [
-            4,
             5
           ]
         },
         {
           "key": "depth",
-          "mark": "n",
+          "mark": "y",
           "v": [
-            1,
+            3,
             0
           ]
         },
@@ -451,17 +78,17 @@
           "key": "form",
           "mark": "y",
           "v": [
-            4,
+            3,
             5,
-            "home"
+            "away"
           ]
         },
         {
           "key": "def",
-          "mark": "y",
+          "mark": "n",
           "v": [
-            1.3,
-            -1.4
+            -0.1,
+            3.8
           ]
         }
       ],
@@ -469,35 +96,35 @@
       "applicable": 6,
       "postseason": false,
       "under_note": false,
-      "total": 138.5
+      "total": 152.5
     },
     {
       "tab": "1h",
-      "event_id": "401927749",
+      "event_id": "401905211",
       "date": "2026-12-31",
-      "commence_time": "2026-12-31T02:30Z",
+      "commence_time": "2026-12-31T21:00Z",
       "home": {
-        "id": "235",
-        "name": "Memphis Tigers",
-        "abbr": "MEM",
-        "short": "Memphis",
-        "school": "Memphis",
-        "color": "004991",
+        "id": "232",
+        "name": "Charleston Cougars",
+        "abbr": "COFC",
+        "short": "Charleston",
+        "school": "Charleston",
+        "color": "7a2531",
         "rank": null,
-        "record": "8-5"
+        "record": "8-6"
       },
       "away": {
-        "id": "151",
-        "name": "East Carolina Pirates",
-        "abbr": "ECU",
-        "short": "East Carolina",
-        "school": "East Carolina",
-        "color": "582c83",
+        "id": "111",
+        "name": "Northeastern Huskies",
+        "abbr": "NE",
+        "short": "Northeastern",
+        "school": "Northeastern",
+        "color": "CC0001",
         "rank": null,
-        "record": "5-8"
+        "record": "5-9"
       },
       "side": "home",
-      "line": -9.0,
+      "line": -4.0,
       "est": true,
       "ml": null,
       "checks": [
@@ -505,16 +132,16 @@
           "key": "reb",
           "mark": "y",
           "v": [
-            36.31,
-            33.31
+            37.0,
+            31.15
           ]
         },
         {
           "key": "ats",
-          "mark": "y",
+          "mark": "n",
           "v": [
+            1,
             4,
-            2,
             "home"
           ]
         },
@@ -522,8 +149,8 @@
           "key": "h2h",
           "mark": "y",
           "v": [
-            3,
-            4
+            5,
+            5
           ]
         },
         {
@@ -538,17 +165,17 @@
           "key": "form",
           "mark": "y",
           "v": [
-            4,
+            3,
             5,
             "home"
           ]
         },
         {
           "key": "def",
-          "mark": "n",
+          "mark": "y",
           "v": [
-            0.2,
-            2.8
+            1.4,
+            -0.2
           ]
         }
       ],
@@ -556,35 +183,35 @@
       "applicable": 6,
       "postseason": false,
       "under_note": false,
-      "total": 156.5
+      "total": 163.5
     }
   ],
   "summary": {
     "system": {
-      "w": 14,
+      "w": 15,
       "l": 10,
       "p": 0,
       "pending": 1,
-      "units": 2.73,
+      "units": 3.64,
       "checks": {
         "reb": [
           13,
           7
         ],
         "h2h": [
-          7,
+          8,
           3
         ],
         "depth": [
-          5,
+          6,
           5
         ],
         "def": [
-          13,
+          14,
           10
         ],
         "ats": [
-          10,
+          11,
           9
         ],
         "form": [
@@ -594,11 +221,11 @@
       }
     },
     "1h": {
-      "w": 75,
+      "w": 76,
       "l": 68,
-      "p": 1,
-      "pending": 2,
-      "units": 0.18,
+      "p": 2,
+      "pending": 1,
+      "units": 1.09,
       "checks": {
         "reb": [
           59,
@@ -609,19 +236,19 @@
           19
         ],
         "form": [
-          74,
+          75,
           67
         ],
         "def": [
-          68,
+          69,
           63
         ],
         "h2h": [
-          21,
+          22,
           19
         ],
         "ats": [
-          62,
+          63,
           50
         ]
       }
@@ -16425,7 +16052,13 @@
       "applicable": 6,
       "postseason": false,
       "under_note": false,
-      "total": 159.5
+      "total": 159.5,
+      "result": "W",
+      "closing": 4.5,
+      "final": [
+        88,
+        87
+      ]
     },
     {
       "tab": "1h",
@@ -16512,7 +16145,12 @@
       "applicable": 6,
       "postseason": false,
       "under_note": false,
-      "total": 138.5
+      "total": 138.5,
+      "result": "W",
+      "final": [
+        62,
+        74
+      ]
     },
     {
       "tab": "1h",
@@ -16599,7 +16237,195 @@
       "applicable": 6,
       "postseason": false,
       "under_note": false,
-      "total": 156.5
+      "total": 156.5,
+      "result": "P",
+      "final": [
+        73,
+        89
+      ]
+    },
+    {
+      "tab": "system",
+      "event_id": "401913429",
+      "date": "2026-12-31",
+      "commence_time": "2026-12-31T21:00Z",
+      "home": {
+        "id": "147",
+        "name": "Montana State Bobcats",
+        "abbr": "MTST",
+        "short": "Montana St",
+        "school": "Montana State",
+        "color": "00205c",
+        "rank": null,
+        "record": "7-6"
+      },
+      "away": {
+        "id": "2502",
+        "name": "Portland State Vikings",
+        "abbr": "PRST",
+        "short": "Portland St",
+        "school": "Portland State",
+        "color": "00311e",
+        "rank": null,
+        "record": "9-5"
+      },
+      "side": "away",
+      "line": 7.5,
+      "est": false,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "y",
+          "v": [
+            44.64,
+            35.15
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "y",
+          "v": [
+            6,
+            1,
+            "away"
+          ]
+        },
+        {
+          "key": "bpi",
+          "mark": "na",
+          "v": [
+            143,
+            101,
+            7.5
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "n",
+          "v": [
+            2,
+            5
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "y",
+          "v": [
+            3,
+            0
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "y",
+          "v": [
+            3,
+            5,
+            "away"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "n",
+          "v": [
+            -0.1,
+            3.8
+          ]
+        }
+      ],
+      "passed": 4,
+      "applicable": 6,
+      "postseason": false,
+      "under_note": false,
+      "total": 152.5
+    },
+    {
+      "tab": "1h",
+      "event_id": "401905211",
+      "date": "2026-12-31",
+      "commence_time": "2026-12-31T21:00Z",
+      "home": {
+        "id": "232",
+        "name": "Charleston Cougars",
+        "abbr": "COFC",
+        "short": "Charleston",
+        "school": "Charleston",
+        "color": "7a2531",
+        "rank": null,
+        "record": "8-6"
+      },
+      "away": {
+        "id": "111",
+        "name": "Northeastern Huskies",
+        "abbr": "NE",
+        "short": "Northeastern",
+        "school": "Northeastern",
+        "color": "CC0001",
+        "rank": null,
+        "record": "5-9"
+      },
+      "side": "home",
+      "line": -4.0,
+      "est": true,
+      "ml": null,
+      "checks": [
+        {
+          "key": "reb",
+          "mark": "y",
+          "v": [
+            37.0,
+            31.15
+          ]
+        },
+        {
+          "key": "ats",
+          "mark": "n",
+          "v": [
+            1,
+            4,
+            "home"
+          ]
+        },
+        {
+          "key": "h2h",
+          "mark": "y",
+          "v": [
+            5,
+            5
+          ]
+        },
+        {
+          "key": "depth",
+          "mark": "n",
+          "v": [
+            2,
+            2
+          ]
+        },
+        {
+          "key": "form",
+          "mark": "y",
+          "v": [
+            3,
+            5,
+            "home"
+          ]
+        },
+        {
+          "key": "def",
+          "mark": "y",
+          "v": [
+            1.4,
+            -0.2
+          ]
+        }
+      ],
+      "passed": 4,
+      "applicable": 6,
+      "postseason": false,
+      "under_note": false,
+      "total": 163.5
     }
   ]
 }
