@@ -73,12 +73,12 @@
 "side": "away",
 "team": "Louisville Cardinals",
 "line": 14.0,
-"cover": 0.686,
+"cover": 0.6871,
 "gap": 7.8,
-"raw": 15.6,
+"raw": 15.7,
 "check": true,
 "tier": "check",
-"stretch": 0.78
+"stretch": 0.8
 },
 "espn_id": "401874427",
 "teams": {
@@ -118,7 +118,9 @@
 "away": "Penn State Nittany Lions",
 "model": {
 "home_win_prob": 0.44452752796984696,
-"away_win_prob": 0.555472472030153
+"away_win_prob": 0.555472472030153,
+"market_home_prob": 0.5634920634920635,
+"disagreement": -11.9
 },
 "line_note": [
 "Spread: Kentucky Wildcats -1.5 \u00b7 Total 42.5",
@@ -133,45 +135,45 @@
 "name": "Penn State Nittany Lions",
 "color": "061440",
 "rank": null,
-"record": "7-5",
-"games": 12,
+"record": "8-5",
+"games": 13,
 "fpi": 27,
 "power_rank": 27,
 "rank_label": "FPI",
 "stats": {
 "ats": [
-6,
+7,
 6,
 0
 ],
-"pts": 29.42,
+"pts": 29.23,
 "opp": 19.92,
-"giv": 0.92,
-"tak": 1.33,
-"ypp": 6.0
+"giv": 1.08,
+"tak": 1.46,
+"ypp": 5.9
 }
 },
 "home": {
 "id": "96",
 "name": "Kentucky Wildcats",
 "color": "0033a0",
-"rank": null,
-"record": "8-4",
-"games": 12,
+"rank": 24,
+"record": "8-5",
+"games": 13,
 "fpi": 35,
 "power_rank": 35,
 "rank_label": "FPI",
 "stats": {
 "ats": [
 8,
-4,
+5,
 0
 ],
-"pts": 26.75,
-"opp": 25.17,
-"giv": 1.08,
-"tak": 1.58,
-"ypp": 5.8
+"pts": 26.23,
+"opp": 25.31,
+"giv": 1.23,
+"tak": 1.69,
+"ypp": 5.6
 }
 }
 },
@@ -179,12 +181,12 @@
 "side": "away",
 "team": "Penn State Nittany Lions",
 "line": 1.5,
-"cover": 0.5587,
-"gap": 2.1,
-"raw": 4.2,
+"cover": 0.5615,
+"gap": 2.2,
+"raw": 4.4,
 "check": false,
 "tier": "lean",
-"stretch": 0.78
+"stretch": 0.8
 },
 "espn_id": "401874428",
 "teams": {
@@ -227,10 +229,10 @@
 "away_win_prob": 0.5910373692151585
 },
 "line_note": [
-"Spread: Utah Utes -1.5 \u00b7 Total 60.5",
+"Spread: Miami Hurricanes -1.5 \u00b7 Total 60.5",
 "FPI line: Miami Hurricanes -3.2"
 ],
-"spread_home": -1.5,
+"spread_home": 1.5,
 "fpi_margin": -3.2230000000000025,
 "total": 60.5,
 "team_stats": {
@@ -284,13 +286,13 @@
 "ats": {
 "side": "away",
 "team": "Miami Hurricanes",
-"line": 1.5,
-"cover": 0.5448,
-"gap": 1.6,
-"raw": 3.2,
+"line": -1.5,
+"cover": 0.5042,
+"gap": 0.1,
+"raw": 0.3,
 "check": false,
 "tier": "pass",
-"stretch": 0.78
+"stretch": 0.8
 },
 "espn_id": "401874299",
 "teams": {
@@ -313,7 +315,13 @@
 "sys_ranks": [
 11,
 5
+],
+"system": {
+"side": "home",
+"reasons": [
+"defense"
 ]
+}
 }
 ]
 }
