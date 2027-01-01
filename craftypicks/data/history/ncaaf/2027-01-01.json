@@ -9,15 +9,17 @@
 "home": "Notre Dame Fighting Irish",
 "away": "Iowa Hawkeyes",
 "model": {
-"home_win_prob": 0.7630263775990125,
-"away_win_prob": 0.23697362240098752
+"home_win_prob": 0.7592391283367644,
+"away_win_prob": 0.24076087166323556,
+"market_home_prob": 0.7819063004846527,
+"disagreement": -2.3
 },
 "line_note": [
 "Spread: Notre Dame Fighting Irish -10.5 \u00b7 Total 43.5",
-"FPI line: Notre Dame Fighting Irish -10.0"
+"FPI line: Notre Dame Fighting Irish -9.9"
 ],
 "spread_home": -10.5,
-"fpi_margin": 10.024999999999999,
+"fpi_margin": 9.854,
 "total": 43.5,
 "team_stats": {
 "away": {
@@ -25,21 +27,21 @@
 "name": "Iowa Hawkeyes",
 "color": "231f20",
 "rank": 11,
-"record": "11-2",
-"games": 13,
+"record": "11-3",
+"games": 14,
 "fpi": 16,
 "power_rank": 16,
 "rank_label": "FPI",
 "stats": {
 "ats": [
 10,
-3,
+4,
 0
 ],
-"pts": 28.31,
-"opp": 12.69,
-"giv": 1.08,
-"tak": 1.38,
+"pts": 27.79,
+"opp": 14.21,
+"giv": 1.07,
+"tak": 1.5,
 "ypp": 5.8
 }
 },
@@ -47,23 +49,23 @@
 "id": "87",
 "name": "Notre Dame Fighting Irish",
 "color": "062340",
-"rank": 4,
-"record": "11-1",
-"games": 12,
+"rank": 3,
+"record": "12-1",
+"games": 13,
 "fpi": 2,
 "power_rank": 2,
 "rank_label": "FPI",
 "stats": {
 "ats": [
-7,
+8,
 5,
 0
 ],
-"pts": 39.25,
-"opp": 13.17,
-"giv": 0.58,
-"tak": 2.08,
-"ypp": 6.8
+"pts": 38.85,
+"opp": 13.77,
+"giv": 0.77,
+"tak": 2.0,
+"ypp": 6.7
 }
 }
 },
@@ -71,9 +73,9 @@
 "side": "away",
 "team": "Iowa Hawkeyes",
 "line": 10.5,
-"cover": 0.5473,
-"gap": 1.9,
-"raw": 3.7,
+"cover": 0.5447,
+"gap": 1.8,
+"raw": 3.5,
 "check": false,
 "tier": "pass",
 "stretch": 0.83
@@ -109,16 +111,16 @@
 "home": "Georgia Bulldogs",
 "away": "BYU Cougars",
 "model": {
-"home_win_prob": 0.824054743032628,
-"away_win_prob": 0.17594525696737195
+"home_win_prob": 0.825565602420497,
+"away_win_prob": 0.17443439757950296
 },
 "line_note": [
-"Spread: Georgia Bulldogs -17.5 \u00b7 Total 49.5",
-"FPI line: Georgia Bulldogs -13.0"
+"Spread: Georgia Bulldogs -18.5 \u00b7 Total 48.5",
+"FPI line: Georgia Bulldogs -13.1"
 ],
-"spread_home": -17.5,
-"fpi_margin": 13.032999999999998,
-"total": 49.5,
+"spread_home": -18.5,
+"fpi_margin": 13.114999999999998,
+"total": 48.5,
 "team_stats": {
 "away": {
 "id": "252",
@@ -170,10 +172,10 @@
 "ats": {
 "side": "away",
 "team": "BYU Cougars",
-"line": 17.5,
-"cover": 0.5951,
-"gap": 4.0,
-"raw": 8.0,
+"line": 18.5,
+"cover": 0.6057,
+"gap": 4.5,
+"raw": 9.0,
 "check": false,
 "tier": "best",
 "stretch": 0.83
@@ -199,106 +201,6 @@
 "sys_ranks": [
 1,
 15
-]
-},
-{
-"event_id": "401874321",
-"league": "ncaaf",
-"commence_time": "2027-01-02T01:00Z",
-"date": "2027-01-01",
-"home": "Wake Forest Demon Deacons",
-"away": "Texas Longhorns",
-"model": {
-"home_win_prob": 0.3824972732148097,
-"away_win_prob": 0.6175027267851902
-},
-"line_note": [
-"Spread: Texas Longhorns -3.5 \u00b7 Total 43.5",
-"FPI line: Texas Longhorns -4.2"
-],
-"spread_home": 3.5,
-"fpi_margin": -4.184999999999999,
-"total": 43.5,
-"team_stats": {
-"away": {
-"id": "251",
-"name": "Texas Longhorns",
-"color": "af5c37",
-"rank": 5,
-"record": "11-3",
-"games": 14,
-"fpi": 3,
-"power_rank": 3,
-"rank_label": "FPI",
-"stats": {
-"ats": [
-7,
-7,
-0
-],
-"pts": 30.29,
-"opp": 17.07,
-"giv": 1.57,
-"tak": 1.36,
-"ypp": 5.4
-}
-},
-"home": {
-"id": "154",
-"name": "Wake Forest Demon Deacons",
-"color": "ceb888",
-"rank": 7,
-"record": "12-1",
-"games": 13,
-"fpi": 9,
-"power_rank": 9,
-"rank_label": "FPI",
-"stats": {
-"ats": [
-10,
-3,
-0
-],
-"pts": 42.62,
-"opp": 16.69,
-"giv": 0.54,
-"tak": 1.15,
-"ypp": 7.3
-}
-}
-},
-"ats": {
-"side": "home",
-"team": "Wake Forest Demon Deacons",
-"line": 3.5,
-"cover": 0.567,
-"gap": 2.5,
-"raw": 4.9,
-"check": false,
-"tier": "lean",
-"stretch": 0.83
-},
-"espn_id": "401874321",
-"teams": {
-"home": {
-"id": "154",
-"color": "2c2a29",
-"abbr": "WAKE",
-"school": "Wake Forest",
-"short_": "Wake Forest"
-},
-"away": {
-"id": "251",
-"color": "af5c37",
-"abbr": "TEX",
-"school": "Texas",
-"short_": "Texas"
-}
-},
-"sys_neutral": true,
-"sys_ranks": [
-9,
-3
 ]
 }
 ]

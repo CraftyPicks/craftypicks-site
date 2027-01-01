@@ -9,16 +9,16 @@
 "home": "Wisconsin Badgers",
 "away": "Oklahoma Sooners",
 "model": {
-"home_win_prob": 0.3868100676921583,
-"away_win_prob": 0.6131899323078417
+"home_win_prob": 0.3858807966147936,
+"away_win_prob": 0.6141192033852064
 },
 "line_note": [
-"Spread: Oklahoma Sooners -2.5 \u00b7 Total 38.5",
-"FPI line: Oklahoma Sooners -4.0"
+"Spread: Oklahoma Sooners -1.5 \u00b7 Total 37.5",
+"FPI line: Oklahoma Sooners -4.1"
 ],
-"spread_home": 2.5,
-"fpi_margin": -4.026999999999999,
-"total": 38.5,
+"spread_home": 1.5,
+"fpi_margin": -4.061,
+"total": 37.5,
 "team_stats": {
 "away": {
 "id": "201",
@@ -50,8 +50,8 @@
 "rank": null,
 "record": "8-4",
 "games": 12,
-"fpi": 29,
-"power_rank": 29,
+"fpi": 30,
+"power_rank": 30,
 "rank_label": "FPI",
 "stats": {
 "ats": [
@@ -70,10 +70,10 @@
 "ats": {
 "side": "home",
 "team": "Wisconsin Badgers",
-"line": 2.5,
-"cover": 0.5305,
-"gap": 1.1,
-"raw": 2.2,
+"line": 1.5,
+"cover": 0.5168,
+"gap": 0.6,
+"raw": 1.2,
 "check": false,
 "tier": "pass",
 "stretch": 0.83
@@ -97,7 +97,7 @@
 },
 "sys_neutral": true,
 "sys_ranks": [
-29,
+30,
 18
 ],
 "system": {
@@ -110,20 +110,20 @@
 {
 "event_id": "401874433",
 "league": "ncaaf",
-"commence_time": "2027-01-02T20:30Z",
+"commence_time": "2027-01-02T21:00Z",
 "date": "2027-01-02",
 "home": "Louisiana Tech Bulldogs",
 "away": "Memphis Tigers",
 "model": {
-"home_win_prob": 0.4322803826708807,
-"away_win_prob": 0.5677196173291192
+"home_win_prob": 0.43222421467628214,
+"away_win_prob": 0.5677757853237179
 },
 "line_note": [
-"Spread: Memphis Tigers -10.5 \u00b7 Total 54.5",
+"Spread: Memphis Tigers -11.5 \u00b7 Total 54.5",
 "FPI line: Memphis Tigers -2.4"
 ],
-"spread_home": 10.5,
-"fpi_margin": -2.388,
+"spread_home": 11.5,
+"fpi_margin": -2.3899999999999997,
 "total": 54.5,
 "team_stats": {
 "away": {
@@ -176,10 +176,10 @@
 "ats": {
 "side": "home",
 "team": "Louisiana Tech Bulldogs",
-"line": 10.5,
-"cover": 0.6186,
-"gap": 4.7,
-"raw": 9.4,
+"line": 11.5,
+"cover": 0.6296,
+"gap": 5.2,
+"raw": 10.4,
 "check": false,
 "tier": "best",
 "stretch": 0.83
@@ -214,6 +214,106 @@
 }
 },
 {
+"event_id": "401874321",
+"league": "ncaaf",
+"commence_time": "2027-01-02T21:00Z",
+"date": "2027-01-02",
+"home": "Wake Forest Demon Deacons",
+"away": "Texas Longhorns",
+"model": {
+"home_win_prob": 0.37920423181527746,
+"away_win_prob": 0.6207957681847225
+},
+"line_note": [
+"Spread: Texas Longhorns -3.5 \u00b7 Total 49.5",
+"FPI line: Texas Longhorns -4.3"
+],
+"spread_home": 3.5,
+"fpi_margin": -4.306000000000001,
+"total": 49.5,
+"team_stats": {
+"away": {
+"id": "251",
+"name": "Texas Longhorns",
+"color": "af5c37",
+"rank": 5,
+"record": "11-3",
+"games": 14,
+"fpi": 3,
+"power_rank": 3,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+7,
+7,
+0
+],
+"pts": 30.29,
+"opp": 17.07,
+"giv": 1.57,
+"tak": 1.36,
+"ypp": 5.4
+}
+},
+"home": {
+"id": "154",
+"name": "Wake Forest Demon Deacons",
+"color": "ceb888",
+"rank": 7,
+"record": "12-1",
+"games": 13,
+"fpi": 9,
+"power_rank": 9,
+"rank_label": "FPI",
+"stats": {
+"ats": [
+10,
+3,
+0
+],
+"pts": 42.62,
+"opp": 16.69,
+"giv": 0.54,
+"tak": 1.15,
+"ypp": 7.3
+}
+}
+},
+"ats": {
+"side": "home",
+"team": "Wake Forest Demon Deacons",
+"line": 3.5,
+"cover": 0.567,
+"gap": 2.5,
+"raw": 4.9,
+"check": false,
+"tier": "lean",
+"stretch": 0.83
+},
+"espn_id": "401874321",
+"teams": {
+"home": {
+"id": "154",
+"color": "2c2a29",
+"abbr": "WAKE",
+"school": "Wake Forest",
+"short_": "Wake Forest"
+},
+"away": {
+"id": "251",
+"color": "af5c37",
+"abbr": "TEX",
+"school": "Texas",
+"short_": "Texas"
+}
+},
+"sys_neutral": true,
+"sys_ranks": [
+9,
+3
+]
+},
+{
 "event_id": "401923399",
 "league": "ncaaf",
 "commence_time": "2027-01-02T21:30Z",
@@ -221,15 +321,15 @@
 "home": "North Dakota State Bison",
 "away": "Ohio Bobcats",
 "model": {
-"home_win_prob": 0.7742965037899153,
-"away_win_prob": 0.22570349621008468
+"home_win_prob": 0.7741033150371108,
+"away_win_prob": 0.22589668496288917
 },
 "line_note": [
 "Spread: North Dakota State Bison -10 \u00b7 Total 44.5",
 "FPI line: North Dakota State Bison -10.5"
 ],
 "spread_home": -10.0,
-"fpi_margin": 10.543000000000001,
+"fpi_margin": 10.533999999999999,
 "total": 44.5,
 "team_stats": {
 "away": {
@@ -321,15 +421,15 @@
 "home": "LSU Tigers",
 "away": "Iowa State Cyclones",
 "model": {
-"home_win_prob": 0.8811702604542553,
-"away_win_prob": 0.11882973954574472
+"home_win_prob": 0.882315738228747,
+"away_win_prob": 0.11768426177125302
 },
 "line_note": [
 "Spread: LSU Tigers -7 \u00b7 Total 52.5",
-"FPI line: LSU Tigers -16.5"
+"FPI line: LSU Tigers -16.6"
 ],
 "spread_home": -7.0,
-"fpi_margin": 16.532,
+"fpi_margin": 16.613,
 "total": 52.5,
 "team_stats": {
 "away": {
@@ -339,8 +439,8 @@
 "rank": null,
 "record": "6-6",
 "games": 12,
-"fpi": 50,
-"power_rank": 50,
+"fpi": 51,
+"power_rank": 51,
 "rank_label": "FPI",
 "stats": {
 "ats": [
@@ -383,9 +483,9 @@
 "side": "home",
 "team": "LSU Tigers",
 "line": -7.0,
-"cover": 0.541,
+"cover": 0.5423,
 "gap": 1.6,
-"raw": 3.1,
+"raw": 3.2,
 "check": false,
 "tier": "pass",
 "stretch": 0.83
@@ -410,7 +510,7 @@
 "sys_neutral": true,
 "sys_ranks": [
 10,
-50
+51
 ]
 }
 ]
