@@ -92,7 +92,9 @@
       "away": "SMU Mustangs",
       "model": {
         "home_win_prob": 0.5922579552172065,
-        "away_win_prob": 0.4077420447827935
+        "away_win_prob": 0.4077420447827935,
+        "market_home_prob": 0.7477827050997783,
+        "disagreement": -15.6
       },
       "line_note": [
         "Spread: UCLA Bruins -9.5 · Total 48.5",
@@ -107,44 +109,44 @@
           "name": "SMU Mustangs",
           "color": "a80000",
           "rank": null,
-          "record": "7-5",
-          "games": 12,
+          "record": "7-6",
+          "games": 13,
           "fpi": 41,
           "power_rank": 41,
           "rank_label": "FPI",
           "stats": {
             "ats": [
               3,
-              7,
+              8,
               2
             ],
-            "pts": 31.42,
-            "opp": 26.17,
-            "giv": 1.33,
-            "tak": 1.17,
-            "ypp": 6.5
+            "pts": 29.0,
+            "opp": 26.46,
+            "giv": 1.46,
+            "tak": 1.08,
+            "ypp": 6.2
           }
         },
         "home": {
           "id": "26",
           "name": "UCLA Bruins",
           "color": "2774ae",
-          "rank": 14,
-          "record": "10-3",
-          "games": 13,
+          "rank": 15,
+          "record": "11-3",
+          "games": 14,
           "fpi": 33,
           "power_rank": 33,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              10,
+              11,
               3,
               0
             ],
-            "pts": 28.54,
-            "opp": 18.08,
-            "giv": 1.85,
-            "tak": 2.54,
+            "pts": 28.64,
+            "opp": 16.79,
+            "giv": 1.71,
+            "tak": 2.57,
             "ypp": 5.9
           }
         }
@@ -153,9 +155,9 @@
         "side": "away",
         "team": "SMU Mustangs",
         "line": 9.5,
-        "cover": 0.5872,
-        "gap": 3.4,
-        "raw": 6.8,
+        "cover": 0.5746,
+        "gap": 2.9,
+        "raw": 5.8,
         "check": false,
         "tier": "lean",
         "stretch": 0.83
@@ -170,7 +172,9 @@
       "away": "USC Trojans",
       "model": {
         "home_win_prob": 0.5633343849793805,
-        "away_win_prob": 0.4366656150206195
+        "away_win_prob": 0.4366656150206195,
+        "market_home_prob": 0.7135512302607419,
+        "disagreement": -15.0
       },
       "line_note": [
         "Spread: Ole Miss Rebels -7.5 · Total 71.5",
@@ -184,46 +188,46 @@
           "id": "30",
           "name": "USC Trojans",
           "color": "9d2235",
-          "rank": 15,
-          "record": "9-3",
-          "games": 12,
+          "rank": 12,
+          "record": "9-4",
+          "games": 13,
           "fpi": 17,
           "power_rank": 17,
           "rank_label": "FPI",
           "stats": {
             "ats": [
               4,
-              8,
+              9,
               0
             ],
-            "pts": 32.08,
-            "opp": 23.0,
+            "pts": 31.46,
+            "opp": 23.92,
             "giv": 1.08,
-            "tak": 1.33,
-            "ypp": 6.2
+            "tak": 1.38,
+            "ypp": 6.1
           }
         },
         "home": {
           "id": "145",
           "name": "Ole Miss Rebels",
           "color": "13294b",
-          "rank": 22,
-          "record": "8-4",
-          "games": 12,
+          "rank": 21,
+          "record": "9-4",
+          "games": 13,
           "fpi": 13,
           "power_rank": 13,
           "rank_label": "FPI",
           "stats": {
             "ats": [
-              5,
+              6,
               7,
               0
             ],
             "pts": 35.08,
-            "opp": 24.33,
-            "giv": 1.42,
-            "tak": 1.25,
-            "ypp": 6.1
+            "opp": 24.31,
+            "giv": 1.46,
+            "tak": 1.23,
+            "ypp": 6.3
           }
         }
       },
@@ -231,9 +235,9 @@
         "side": "away",
         "team": "USC Trojans",
         "line": 7.5,
-        "cover": 0.5799,
-        "gap": 3.0,
-        "raw": 6.1,
+        "cover": 0.5747,
+        "gap": 2.9,
+        "raw": 5.7,
         "check": false,
         "tier": "lean",
         "stretch": 0.83
@@ -865,13 +869,13 @@
     }
   ],
   "summary": {
-    "graded": 247,
-    "pending": 10,
+    "graded": 249,
+    "pending": 8,
     "brier": 0.1918,
     "market_brier": null,
     "fpi_ats": [
-      68,
-      65,
+      69,
+      66,
       3
     ],
     "ats_tiers": {
@@ -891,8 +895,8 @@
         0
       ],
       "pass": [
-        24,
-        21,
+        25,
+        22,
         0
       ]
     }
@@ -4451,7 +4455,9 @@
       "spread_home": -4.5,
       "fpi_margin": 2.508,
       "ats_side": "away",
-      "ats_tier": "pass"
+      "ats_tier": "pass",
+      "home_won": true,
+      "fpi_ats": "L"
     },
     {
       "event_id": "401874430",
@@ -4463,7 +4469,9 @@
       "spread_home": 1.5,
       "fpi_margin": 2.41,
       "ats_side": "home",
-      "ats_tier": "pass"
+      "ats_tier": "pass",
+      "home_won": true,
+      "fpi_ats": "W"
     },
     {
       "event_id": "401874431",
